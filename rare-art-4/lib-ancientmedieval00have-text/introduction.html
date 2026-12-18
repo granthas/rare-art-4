@@ -1,0 +1,735 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-art-4/rare-art-4/lib-ancientmedieval00have-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=edcc09114b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Ancient and Medieval Architecture of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-study-of-indo-aryan-civilisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+A STUDY OF INDO-ARYAN CIVILISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>ONCE upon a time a Botanist, very learned but with rather defective eyesight, went travelling in far-distant lands. And he came to a great primeval forest with lordly trees, to whose branches many kinds of creepers and curious plants were clinging. Wishing to know what kind of trees these were, he began to gather the leaves and flowers of the creepers and parasites which had intertwined themselves with the branches, without noticing that they were not the real growth of those great forest trees. And he brought them home and dried them carefully, gave them long Latin names, and sent them to other men of science as leaves and flowers of the very rare and curious trees which he had found. So he became famous as a great discoverer.</p>
+<p>But soon afterwards another traveller, not learned but loving the beauty of the forest, went the same way and saw the same lordly trees. And at first he too thought he had never seen such trees before; but, looking at them closer and pulling the creepers and undergrowth aside, he saw that the trees were really of the same species as those which grew in his native land—such as the oak, chestnut, the elm and ash tree—only in a tropical climate they grew larger and more luxuriantly. The Botanist, when he heard of this, smiled scornfully and said : "That fellow knows nothing about trees. Did I not examine every branch and give the trees their proper names? Of course, the leaves and flowers I took were of the creepers and parasites; but the trees themselves are rotten and xxi useless. The forest should be cut down, so that the soil may be ploughed and used for growing things that are useful and good for food."</p>
+<p>And the King who ruled over all those lands, wishing to know the truth, for he was building a new city and wanted good timber for it, sent some of his servants who were learned in forest lore to inquire into the matter. And they came back to the King and said : "It is true, O King, that these trees are of the same kind as those we have always used for building in our country: they are very old, but sound and fit for use. The forest should not be cut down, for if the parasites, creepers and undergrowth which are spoiling the trees are removed, the forest will be of great value to the State and give good timber for building many cities." What the King did belongs to another story; but as he was a good and wise King, I do not think he had the forest cut down as the Botanist advised.</p>
+<p>I must leave the interpretation of the parable to my readers. The present work only deals with city building incidentally, as part of a much greater subject—the history of the civilisation introduced into India by the Aryan race and its relation to empire-building. It does not profess to give more than an outline of its fundamental ideas. The materials dealt with are mainly those furnished by the ancient and medieval monuments of India-an open book for those who can read it, but one which has remained closely sealed for Europeans even to the present day. Fergusson, in his great pioneer work, "The History of Indian and Eastern Architecture," made an attempt to interpret it at a time when the difficulties of the subject were immeasurably greater than they are now. It says much for his genius as a historian that he seized at once the great cardinal truth stated so admirably in his introduction-one that cannot be repeated too often : "Architecture in India is still a living art, practised on the principles</p>
+<p>XXIIF which caused its wonderful development in Europe in the twelfth and thirteenth centuries; and there, consequently, and there alone, the student of architecture has a chance of seeing the real principles of the art in action. In Europe, at the present day, architecture is practised in a manner so anomalous and abnormal that few, if any, have hitherto been able to shake off the influence of a false system and to see that the art of ornamental building can be based upon principles of common sense; and that when so practised the result not only is but must be satisfactory. Those who have an opportunity of seeing what perfect buildings the uneducated natives of India produce, will easily understand how success may be achieved; while those who observe what failures the best educated and most talented architects in Europe frequently perpetrate, may by a study of Indian models easily see why this must inevitably be the result. It is only in India that the two systems can be seen practised side by side-the educated and intellectual European failing because his principles are wrong, the feeble and uneducated native as invariably succeeding because his principles are right."</p>
+<p>Fergusson did not always rise above prejudices which are as strong now as in his own day, and the keynote of his writings on Indian art was that "it cannot, of course, be for one moment contended that India ever reached the intellectual supremacy of Greece or the moral greatness of Rome." But, making allowances for this, the statement quoted above is as profoundly true in every respect now as when it was written over fifty years ago. If Fergusson's followers had taken it for their starting-point, they might have added much to our knowledge of one of the most important chapters of the world's history. But with a blindness characteristic of imitators they have quietly buried with his bones the one vital truth which illumines Fergusson's pages, and have only taken for their texts the fallacies which xxiv Fergusson, if he had lived in the present day, would have been the first to reject—his classifications of "styles." The history of Indian architecture has therefore remained where Fergusson left it-not a history of Indian life, but a Museum of Antiquities wrongly labelled.</p>
+<p>"Bureaucracy to me in India," said a distinguished historian of English politics, formerly Secretary of State for India, " is a great and splendid machine performing the most difficult task ever committed to the charge of any nation. Show me where it fails-no sensible man would hold it perfect in every respect—show me from day to day any point where bureaucracy has been at fault, and do you suppose I will not show my resentment at the fault and will not do all I can to remedy it?"1</p>
+<p>There is much food for reflection in the fact that the abiding cause of the failings—such as they are—of bureaucracy in India has always been, and still is, its complete ignorance of Indo-Aryan history-the only history of India which really matters. It is an axiom in British Imperial administration to trust the man on the spot. In India he is the District Officer, the eyes and ears of the Government of India, dispensing British justice under the village banyan tree. His knowledge of India is certainly extensive and peculiar-only his India is not Aryan India. It is aboriginal or prehistoric, Muhammadan India, and the India of the Government files. The India which counts most in history, Aryan India, is not on the file, and under these circumstances the District Officer would be more than human if he knew much of it.</p>
+<p>It might be supposed that the educated Indian, born in an Indian village, must know his India if any one does. But neither is his point of view, as a rule, Indo-Aryan India. He does not read the open book of Indian art for himself-he trusts to the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup></p>
+<p>XXV Anglo-Indian interpretation of it. He learns his history mostly from official text-books, and if he is an official, from the Government files.</p>
+<p>A bare recital of the historical fallacies which form the basis of European histories of India would fill a large volume, and the omission of essential facts another one. Perhaps one illustration will be sufficient. In the Session of 1913 the Under- Secretary of State for India, when presenting the Indian Budgetto Parliament, explained that the chief difficulty of British government in India lay in the fact that the great mass of the people "still lived in the fifth century A.D." These words may express a profound historical truth, but only when taken in a sense the very opposite of that which they were intended to convey. Mr. Montagu wished to paint a picture of the Cimmerian darkness in which the Indian masses dwelt, but not to revive memories of the time when Indo-Aryan civilisation reached its zenith; when Vikrâmaditya, the hero of Indian romance and legend, had saved the liberties of Aryan India from the savage barbarians who were ravaging Europe; and when Indian culture was the inspiration of the civilised world. An impartial historian might well consider that the greatest triumph of British administration would be to restore to India all that she enjoyed in the fifth century A.D.</p>
+<p>Many explanations have been given of the causes of Indian unrest, but none seem to take into account that which has always been the great disturbing cause in the history of India. It has never been a racial question. India has been as happy and contented under Scythian or Mogul rulers as under those of Aryan race. It has not been a religious question, for no people have been more open-minded in religious thought than Indians. But ever since the Aryans made India prosperous and content with the wonderful organization of their village communities and the splendid culture which grew out of them, those who have tampered with it, knowingly or ignorantly, have had to meet the active or passive resistance of all-to whatever race or sect they might belong-who had learned to love the freedom of Indo-Aryan institutions.</p>
+<p>It may seem paradoxical to those who have been taught as schoolboys that the basis of Indian polity has always been what is called "oriental despotism," to speak of India as a land of</p>
+<p>"Oriental despotism" is one of those historical freedom. fallacies upon which British administrators of India are nurtured. Of despotism like that of Imperial Rome, or of the Greek Tyrants, there are very few recorded instances in Indian history, either before Muhammadan times or after. One was the Hun king, Mihiragula, but his tyranny was short-lived. His freedom-loving Aryan subjects rebelled and escorted him beyond the confines of India. Aurangzîb was a tyrant of the Western pattern. He threw India into chaos and shattered the Mogul Empire.</p>
+<p>There were two things which most impressed the Greek Megasthenes in what he learnt of Indian politics as ambassador at the Court of Chandragupta Maurya-first, that "it was a great thing in India that all Indians were free," and, secondly, that the power of Indian kings was restrained by the "Five Great Assemblies" of the people. Taking into consideration that the Indian franchise was the franchise of intellect, not of wealth or physical force, and that it was limited to those who wore the sacred thread, i.e. the three highest castes and skilled craftsmen attached to the temple service, India, down to the time of Aurangzîb, probably enjoyed as much political liberty as any European country before the eighteenth century. Evidently the Indian system of serfdom seemed to Megasthenes like freedom compared with the helotage of Greece, and at its worst it may be questioned whether it was more cruel and tyrannical than the feudal system of Europe.</p>
+<p>It is true that Indo-Aryan liberty was not of the crude Western type represented by the formula "Liberté, Égalité, Fraternité." It was liberty for every man, whether king or peasant, to follow his own Dharma-the Dharma being that which long tradition and the wisest of Aryan law-givers, who knew Indian history and the Indian people, had taught every man within the Aryan pale to regard as his duty to God, the State, his household, and himself. And the constitution which preserved this fine ideal of liberty was the Aryan miniature Republic, with its Council of Five, which was the political unit of Indo-Aryan Government.</p>
+<p>The Dharma of Indian Emperors and Kings was to maintain this constitution. Those who did so were honoured as Aryans, whatever their race or religion might be. Those who trampled it underfoot, even those of the purest Aryan stock, were written down in Indian history as Mhlechchas-barbarians, and enemies of God and man. The Kshatriya warriors fought for this freedom-not merely for their cattle and pastures-as valiantly as their Western brothers fought at Marathon. No people were more willing to accept alien rule under these conditions. The Rajputs who defended Chitor heroically against Akbar, believing him an enemy of Aryan traditions, built him a throne as Vishnu's Vicegerent on Earth1 when they knew him as their friend ; and the Mogul dynasty had no more staunch and devoted adherents so long as it remained true to its Dharma.</p>
+<p>The history of India is the history of Aryan institutions, traditions, and culture. But what does the Anglo-Indian historian say about them? He digs up the names of forgotten dynasties-of those who failed in their Dharma-but the "Imperial Gazetteer of India," in its summary of Indian<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">2</a></sup> history, does not even mention the Aryan village community. Indo-Aryan history has dropped off the official files.</p>
+<p>The same authority declares that there is little Indian sculpture to be called art after the fourth century A.D. Similarly in its history of Indian architecture, all of Fergusson's archæological categories of "styles" are cited as he arranged them, but the one vital truth which he told in his history-which should be written up in every Public Works Office and inscribed in letters of gold over the doors of Indian universities-that the Aryan tradition of building is still a living art in India-is suppressed.</p>
+<p>Anglo-Indian bureaucracy is indeed a great and splendid machine, but the familiar proverb, Humanum est errare, is not yet written in its code. Sir George Birdwood, who for thirty years kept the conscience of the India Office in artistic matters, revealed the true spirit of bureaucracy when he declared that Fergusson had fixed "past all gainsaying" the classification of Indian styles of architecture. Any official, unless he be of the highest rank, who impugns the accuracy of Indian history, as it is written officially, is viewed with suspicion and risks his prospects in Government service. My first venture on that desperate enterprise was to question the theory, asserted in official handbooks and propagated by Government museums and schools of art, that India never had a "fine art." This suggestion was received with mild surprise and scepticism, for the highest medical authorities had said that Indian artists were totally ignorant of anatomy and perspective. But as art teaching is never taken very seriously by British statesmen, it was not considered a very dangerous doctrine. So after many years Indian fine art has at last been put on the official file, and Mr. Abanindro Nath Tagore's recent discovery that India has a very perfect and practical system of artistic<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">3</a></sup> anatomy 1-more practical than that which is taught in Western academies-has finally disposed of the old European misconceptions of that subject. Yet Western anatomy and perspective are still taught in Government schools as the correct formulæ for art education in India.</p>
+<p>With greater rashness I called attention in 1901 to another error in the summary of the District Officer's knowledge of India, the statement in the then current edition of the "Imperial Gazetteer" that "the greatest industry in India, after agriculture, is the spinning and weaving carried on in power-loom mills." I showed, by facts and figures taken from the census of India, that this industry was of infinitely less economic importance to India than one which was omitted altogether from official statistics of industry, although carried on under the eyes of every District Officer-the village hand-weaving industry.</p>
+<p>That brought me into departmental disgrace at once. Only a sentimentalist and idealist would think of mentioning an industry which was moribund and doomed to disappear before the march of Western progress. What did 5,000,000 village hand-weavers matter when 350,000 coolies were working the latest Western machinery in the mills of Bombay and Calcutta? However, as the result of my indiscretion, during the last thirteen years some knowledge of the economics of Indian village life has been slowly trickling on to the official files.</p>
+<p>Two years ago I made another offering at the shrine of Truth by calling public attention to the work of the living Indian master-builder, whose existence is ignored by the "Imperial Gazetteer." Departmentalism became seriously alarmed. He was not on the file—the District Officer had not seen him. He must be extinct, for Sir Lepel Griffin, K.C.S.I., when Agent to the Governor-General for Central India, had written that<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">4</a></sup> "the love for and practice of noble and beautiful architecture seems to have died out of India previous to the advent of the English."1 Official experts said he was a figment of my imagination. And so he remained officially, until last year the Report of special investigations into the conditions of modern Indian architecture, undertaken at my suggestion before the question of the building of the new Delhi came into the arena, was published. The inquiry, though admittedly only a very superficial one, had proved that, so far from exaggerating the facts, I had understated the capacity of the modern Indian master-builder; for besides a quantity of fine building work in many different parts of the north of India, the Report revealed the fact that, under favourable conditions, Indian master-builders can build as well as, and better than, their forefathers did in the days of Shah Jahân. For in the very district which was Sir Lepel Griffin's field of observation, a mosque larger than the famous Jâmi' Masjid of Delhi, and, so far as it is completed, a finer work of art, is now in progress, designed and carried out entirely by Indian craftsmen.</p>
+<p>Departmentalism, more suo, of course will belittle the importance of the revelation, as it did in the case of the hand-weaving industry; but the living Indian master-builder is now on the official file, though only as a "controversial subject"- for departmentalism is still incompetent to weigh artistic evidence, however convincing it may be to those who are able to do so.</p>
+<p>Just as an Act of Parliament, however bad it may be, is law to all good citizens until it is amended or repealed, so the Indian Public Works system of building, based only upon inefficiency, ruinous to Indian craftsmanship and otherwise economically vicious-equally bad in art and science-will be<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">5</a></sup> to revise it. By the irony of fate, it seems quite probable that the deus ex machina who will secure this long-deferred reform for India will be the English craftsman who is now in revolt against a system which, as Ruskin said, makes him the most pitiful form of slave-a mere machine with its valves smoothed with heart's blood instead of oil, when he might be a living, progressive, and happy human being.1</p>
+<p>In questioning the soundness of the historical basis upon which the statecraft of the British Raj is built, I am now venturing still further into the depths. The Indo-Aryan village community, which has dropped off the Government file, was many years ago a very thorny question. The agents of the East India Company were the first European officials to come into direct relations with the political organisation of Aryan India, so far as it had survived the chaos which followed the disruption of the Mogul Empire. It occupied the close attention of British officials until long after the events of 1857 brought India under the direct control of the Government of Great Britain. But during all the years it remained on the Government file, it was only regarded from one standpointthe collection of revenue. The officials who occupied themselves with the subject knew as much, or as little, of Indian political history before Muhammadan rule as they do now. The religion and culture of the people they were dealing with were even less understood. Hinduism was to them an idolatrous superstition which all good Christians must wish to uproot, though as officials it was expedient to be tender with the feelings of the heathen. Indian art seemed strange and wonderful in its heathen way, but wholly incompatible with the ideas of decent, cultured, Christian gentlemen. It never occurred to them that the very institution with which they were tampering in a British businesslike way (and only with an eye to business) was the<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">6</a></sup> most sacred thing in India-the fountain head of all her culture and religion, that its plan was built into the fabric of Indian temples, and that its daily life and very name were consecrated in Indian religious ritual by the tradition of five thousand years.</p>
+<p>And it has never since occurred to Anglo-Indian historians that the great upheaval of 1857, when Hindu and Musalmân joined in a desperate effort to overthrow the British Raj, probably had its root cause, not in greased cartridges, but in what seemed to the British official purely a matter of business. Or was it a mere coincidence that the years immediately before the Mutiny were those in which the agents of the East India Company were most active in dealing with this question, and when the effects of their activities were most keenly felt?</p>
+<p>The net result of the organisation of Anglo-Indian administration effected since 1857 is that British officers, giving up their lives to India, working honestly and whole-heartedly for her good, according to their lights, rarely come into touch with Indo-Aryan civilisation except in the process of uprooting it, in which most of them are engaged. And the political reforms of recent years, from the grant of municipal self-government to the establishment of Legislative Councils, have been conceived in the same profound ignorance of the Indian point of view with which the art which reveals the people's innermost soul has been always regarded. Is it necessary to look further for the cause of Indian unrest? Is not that unrest merely a symptom that the ancient spirit of India-which by the law of heredity runs in the blood of every Indian man, woman, and child, though they may be unconscious of it-reviving under the benign influence of the pax Britannica, is beginning to reassert itself? If so, are legislative machines of Western pattern, constructed with a total disregard of Indian conditions, likely to allay Indian unrest, or to add fuel to the fire?</p>
+<p>The fact that Indians who come into closest touch with Europeans like these machines, just as they like gramophones, pianolas, oleographs, and other mechanical devices, may be taken too seriously. The renaissance of Indian culture, of which there are many evident signs, is indirectly the effect of British administration. It might become its greatest strength, if instead of the pinchbeck Imperialism and spurious Nationalism which are now so rampant everywhere, a wiser policy informed by the sympathetic study of Indian history and Indian traditions ruled the Councils of the Empire. At present both Anglo-India and Nationalist India are equally out of touch with the spirit which has ruled India for five thousand years, and still remains unaffected by two centuries of contact with Western materialism. If Anglo-India or the Calcutta University had awarded a prize for literature, open to the world, neither would have discovered a Bengali poet.</p>
+<p>Lord Curzon at the end of his Viceroyalty, in an eloquent speech, declared that the highest aim of the Government of India was and had been the interest of the Indian peasant. That must be taken to be more a matter of intention than of achievement, otherwise the interest of the Indian village would have been considered before the interest of the town and city; the interest of the handicraftsman before the interest of the mill-owner; village culture before town culture; and the restoration of the real Constitution of India-the most perfect organisation of village life the world has known-would have been considered before the grant of Western forms of government which neither satisfy Indian aspirations nor are adapted to the genius of Aryan civilisation.</p>
+<p>The Anglo-Indian argument against the extension of self-governing powers to the people of India is the so-called "illiteracy" of the Indian masses-another of the fallacies arising from the misapplication of Western standards to Eastern conditions. A people who have for thousands of years handed down an oral tradition of the highest philosophy and the finest literature are not illiterate; though they use not pen and ink, they are not less cultured or intelligent than the majority of those who enjoy the franchise in Western countries. But when their own instruments of culture are taken from them, and replaced by others which they cannot or will not use, they tend to become illiterate and uncultured both in an Eastern and Western sense. The Anglo-Indian pedagogue has been sterilising Indian soil, so that he may plant in it seeds of a Western culture which will not grow. The Anglo- Indian statesman digs up the roots of Indian civilisation and expects to maintain law and order upon principles totally foreign to the Indian mind. The Indian masses are unfitted for Western forms of self-government, and will remain so as long as the British Raj endures; but they are not unfitted for self-governing functions which their fathers (and mothers) exercised for countless generations while the British Raj was yet unborn.</p>
+<p>The study of Indo-Aryan civilisation throws much needed light upon another vital question-Indian religion. Christianity will not suffer by a sympathetic attitude towards Indian religious convictions. Can the Christian teacher who regards his duty otherwise be said to be fulfilling his Master's mission in the Vineyard where Christ Himself laboured? It is a fatal misconception to consider Aryan India as idolatrous or polytheistic. No religion has been more careful to discriminate between the Symbol and the Reality behind it than that which has been taught by Indo-Aryan teachers; and if its principles have not been fully understood by the masses of the people, can it be said that Christianity has been more successful in this respect in its own special field? But that the teachings of Aryan India have been far more successful than is generally supposed is proved by a remarkable paragraph in the Indian Census Report for 1901, one of those flashes of insight which occasionally appear in Anglo-Indian records. The Census Commissioner had asked the Superintendents to make special inquiries into the actual beliefs of the ordinary man, his standards of right and wrong, and his ideas of a Supreme Deity. The result is summarised in the words of Mr. Burn, I.C.S., one of the Superintendents, as follows</p>
+<p>"The general result of my inquiries is that the great majority of Hindus have a firm belief in One Supreme God, called Bhagwan, Parameshwar, Ishwar, or Narain. Mr. Baillie made some inquiries which showed that this involved a clear idea of a single personal God, and I am inclined to think that this is distinctly characteristic of Hindus as a whole."1</p>
+<p>If Indian art throws any light upon Indian history, religion, sociology and the inner working of the Indian mind, it demands the careful study of all who are concerned in the administration of India, whatever their functions may be. One of the greatest artists of our age, M. Rodin, has truly said that the word "artist" in its widest acceptation means the man who takes pleasure in his work. My aims as an art teacher will be fulfilled if through my interpretations of Indian art I succeed in adding a new intellectual pleasure to Anglo-Indian work and in strengthening the bonds of sympathy between the Eastern and Western branches of that great Aryan family which has done so much<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">7</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">8</a></sup> Bamian Hupiun Charikar I ARA KRabul W Charikar I ARA KKAN Charikar Juli Bahan A SKAN Reshawar Shahuazgarhi</p>
+<p>∞ ° 100</p>
+<p>Shahaneri Manikyala</p>
+<p>Sialkat Qandahar</p>
+<p>Jalandhar<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">9</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">10</a></sup> THE ANCIENT AND MEDIEVAL ARCHITECTURE OF INDIA: A STUDY OF INDO-ARYAN CIVILISATION</p>
+<p>CHAPTER I THE MAURYAN DYNASTY AND THE FOUNDATIONS OF INDIAN</p>
+<p>CIVILISATION-INDIAN VILLAGE AND TOWN PLANNING It is almost as difficult now as it was when Fergusson wrote to carry the starting-point of Indian architectural history much farther back than the reign of Asoka, 263-226 B.C., the famous emperor, missionary, and saint, who, after his conversion to Buddhism, then only one of many contending schools of Hindu thought, made it the state religion, and began that zealous propaganda of its doctrines which spread over Asia to the farthest east, and as far westwards as Alexandria. His grandfather Chandragupta, nearly sixty years earlier, had founded the Mauryan dynasty by consolidating the numerous republican confederations and petty kingdoms of Northern India, whose quarrels had made Alexander's opportunity, into an empire strong enough to bar further invasions from the north-west for many generations. Seleukos, Alexander's general, who seized the eastern portion of the Macedonian conquests after the death of the latter, made a vain attempt to repeat the glorious campaign in which he had assisted. Chandragupta Maurya not only drove him back across the Indus, but extended the north-western boundary of his own dominions so far as to include Kabûl, Herât, and Kandahâr, which formerly belonged to the empire Alexander had wrested from Darius. This disaster made Seleukos anxious to come to terms with his Indian antagonist, and after sending one of his officers, Megasthenes, as an envoy to the Mauryan Court, he turned his arms westwards.</p>
+<p>The account which Megasthenes has left of the splendour of Chandragupta's imperial capital, Pâtaliputra, the modern Patna in Eastern Bengal, are of little practical value to the architectural student.</p>
+<p>The excavations recently undertaken, through Mr. Ratan Tata's public-spirited liberality, on the site of Pâtaliputra will doubtless produce material of great archæological interest, but they will never establish any new theory or confirm any old one concerning the origins of Indian art. These are already so decisively indicated by the great mass of material accumulated in many other places in India that the question whether Asoka or Chandragupta Maurya planned their palaces on Persepolitan models, or built them with foreign craftsmen, becomes entirely a side-issue and a matter of local interest only. It will doubtless be used as an argument for British architects in India importing modern Western methods of building-though there is a difference between those which stimulate the craftsman's ideas and those which sterilise them; but it is foolish to argue that Persepolitan fashions at Pâtaliputra prove that all the great art of India in early Buddhist times was inspired by foreigners<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">11</a></sup> Western scholars seem to make it necessary to abandon the theory that the early Aryan invaders of India were only nomads whose practice in the arts was chiefly confined to war and agriculture. If it be true-as the Russian scholar, Sheftelovich, asserts-that the Kassites, who took Babylon in 1746 B.C., and established a dynasty there which lasted 600 years, were Aryans speaking Vedic Sanskrit, whose chief god was Sûryas, Babylon must be regarded as a half-way house of the Aryan race in its march towards the Indus Valley, and some at least of the early Aryan tribes must have acquired, before they entered India, not only the high spiritual culture which is reached in the Rig Veda, but a prolonged experience of the civic arts, including architecture.</p>
+<p>Recent German excavations on the site of Babylon show that the science of building in Vedic times had advanced much farther than has hitherto been suspected. The Babylonians had apparently perfected the construction of radiating arches centuries before Rome was founded, and it is probable that both Roman and Indian builders derived their knowledge of it from the same source in Western Asia. When the seat of imperial power was transferred from Persia to Eastern India in the fourth century B.C., it must have been as natural an inclination for Chandragupta Maurya to supplement local architectural talent at Pâtaliputra by bringing experts from Persepolis as it is for Anglo-Indian rulers in the present day to supersede it by experts from London-for Western Asia was the great culturecentre of the Indo-Aryan race.</p>
+<p>But it is a great mistake of Anglo-Indian writers to assume that Indian building under the Mauryan dynasty was wholly, or even to a large extent, an importation of "styles" borrowed from Persepolis. Chandragupta and Asoka might set Persepolitan fashions in their palaces, just as Indian princes of to-day try to imitate the fashions of London and Paris; but Indo-Aryan culture had already for many centuries planted itself deep in Indian soil, and Indo-Aryan building had acquired an Indian character as distinctive as that of Indo-Aryan philosophy and religious teaching. Just as at the present day one must look for all that is truly typical of Indian life and character in the village rather than in the town, in the same way the essential derivations of Indian architecture, in construction and in decoration, will be found not in imperial palaces, but in the life of the village folk.</p>
+<p>The village in ancient India represented a highly organised social community, far removed from the decadent modern type. The Aryan, jealous of his tribal honour and proud of his social privileges, was, as the name implies, a born aristocrat; but his ideal of government was essentially democratic. Only the urgent necessity of national or racial preservation reconciled him to the life of great towns and a centralised form of government. The philosophy of the Vedas proclaimed the highest ideal of self-government, and Aryan philosophy was not an abstract speculative theory, but a practical formula of life. The teaching of Buddha, though it disputed the divine authority which the orthodox attributed to the Vedas, only gave to this formula a different interpretation and a wider application. was a protest against sacrificial rites and the debasing practice of physical self-torture, through which certain Brahmanical sects sought to acquire spiritual wisdom and to inculcate habits of self-control; but it was in no way opposed to the esoteric teaching of Aryan philosophy. On the contrary, it laid the foundations of the latter on a wider footing and opened its doors to the whole world, instead of reserving it as the exclusive property of the Aryan race.</p>
+<p>The great bulk of the population in early Buddhist times, says Professor Rhys Davids, or at least 70-80 per cent., lived in villages, and the entire literature of early Buddhism mentions hardly a score of towns of any considerable size as existing in the whole vast territory, from Kandahâr nearly to Calcutta, and from the Himâlayas southwards to the Run of Kutch.1 Buddhism did not succeed any more than Christianity has done in effacing social and racial distinctions. The four varnas, or colours, representing so many ranks of social precedence, were recognised distinctions in early Buddhist village communities,2 though the rigid barriers of the caste system did not exist. In spite of the colour bar, however, India's melting-pot long before the third century B.C. had profoundly altered the social and political conditions which prevailed when the Aryans were disputing with Dravidians, Kolarians, and with wild aboriginals classed as Rakshasas, or demons, for possession of the soil. The former had adapted themselves perfectly to their Indian environment, and had intermarried to such an extent with the civilised tribes which had preceded their immigrations or invasions, that it only needed the moving of a common spiritual impulse to make India a nation. And this impulse came from Asoka's propaganda of the teaching of Buddha.</p>
+<p>We must, however, guard ourselves from the error of supposing that "Buddhist art," as Westerners call it, was purely sectarian, or anything else than Indian art during the ascendancy of Buddhism. Fergusson's classification of Buddhist, Jain, and Hindu temples as representing different epochs of art or different schools of artistic expression is entirely fallacious. In a village or town where Buddhists were in the majority, Buddhist shrines would naturally be the most numerous. In other localities, at the same time, Jains or followers of other sects would build similar shrines dedicated to their special divinities. Whatever school of religious doctrine the buildings might represent, the craftsmanship and principle of construction remained the same, and even the symbolism was a common vernacular language<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">12</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">13</a></sup> employed by different sects to explain the special tenets of their respective cults. When a great ruler like Asoka exercised supreme political power over the greater part of India, the wealth of the state was naturally devoted to making the buildings of his especial sect of better and more expensive materials than those of others, and consequently the record of Buddhist building which survives to this day is more complete than that of the rival schools of religious thought which had to be content with less costly and less permanent building materials. But a town or village and the buildings therein, inhabited by Buddhists, Jains, or Brahmans, were never at any time in Indian history entirely differentiated by special characteristics of style. Buddhist art was at the same time and place also Jain art and Hindu or Brahmanical art. India has never known any style that can be called architectural but one-and that is Indo-Aryan.</p>
+<p>Asoka's religious propaganda was no violent disturbance of the established customs and beliefs of his subjects : it was a policy of peaceful penetration in strict accordance with the spirit of Aryan philosophy, which proclaimed Truth to be a temple open on all sides to devout worshippers, who might choose the approach most accessible to them.</p>
+<p>Whatever Buddhism might have been as a school of philosophic speculation, Indian art of Asoka's time shows that as a popular religion it was a synthesis of contemporary Hinduism, as complete for the age to which it belonged as medieval Hinduism was for its own time. But as religion has always been essentially a part of Indian daily life, we must begin an account of the great religious architecture of India by trying to reconstruct, out of the meagre architectural records of the third century B.C., the practical planning and building of a typical Indian village. This can be done to some extent by making use of the clues given in the Hindu Silpa-sâstras, and in the sculptured representations of Indian buildings on the monuments of Asoka's time, and by comparing them with descriptions in Pâli records which Professor Rhys Davids has collected.1</p>
+<p>We may take it for granted that just as the types of houses represented in the sculptures of Bharhut and Sânchî resemble in many respects the domestic buildings of modern India, so the planning of Indian villages laid down in the Mânasâra, the Silpa-sâstra2 of which Râm Râz has given too brief a summary in his valuable essay on the architecture of the Hindus, does not differ in essential points from that which was followed in the third century B.C.</p>
+<p>The Mânasâra Silpa-sâstra, anticipating Vitruvius, first insists upon the high intellectual and moral culture necessary for a master-builder (stapathi). "He should be conversant with all the sciences; always attentive to his work; of an unblemished character; generous, sincere, and devoid of enmity or jealousy." His first assistant, who might be his son or an apprentice, was the surveyor, or sûtragrahi, who must be particularly skilled in mathematics and obedient to his master. The next was the vurdhaci, or joiner, dexterous in joining wood and in combining other constructive materials with it. "He should be of a calm disposition, and acquainted with drawing and perspective."</p>
+<p>It will probably be a revelation to modern architects to know how scientifically the problems of town planning are treated in these ancient Indian architectural treatises. Beneath a great deal of mysticism, which may be scoffed at as pure superstition, there is a foundation of sound common sense and scientific knowledge which should appeal to the mind of the European expert. The most advanced science of Europe has<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">14</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">15</a></sup> not yet improved upon the principles of the planning of the garden cities of India based upon the Indian village plan as a unit.</p>
+<p>For choosing the site of a village, the Mânasâra declares that a careful examination of its position and soil is first necessary. The best site is that which slopes towards the east, so as to get the full benefit of the first rays of the morning sun : those who have cultivated an Indian garden will appreciate the truth of this axiom. It should be near a stream running from left to right-the auspicious direction in which the sun moves across the sky-and the well-digger should be able to find water at a depth of about seven feet.1</p>
+<p>The soil must be tested by its colour, smell, taste, appearance, and feel. Four different qualities were recognised-the first would be firm, of an agreeable odour, suitable for growing various kinds of shade and fruit trees, vegetables and flowers. Sites to be avoided were those inclined to the intermediate points, as N.E., N.W.; stony ground; that in which human graves, disused wells, caves, or refuse of any kind were found.</p>
+<p>A rough practical means of testing the soil for the foundations was to dig a pit one hasta in depth, and then return the excavated soil into it. A stable foundation would be indicated by the soil at the top being higher than it was before; an indifferent one, if it were of the same level; a bad one, which must on no account be used, if the surface were lower.</p>
+<p>When the site had been determined, the ground was ploughed over. A pair of oxen, of equal size and of the same colour, strong and without blemish, was chosen for the purpose. If they were to be found, oxen with white spots on the head and knees were particularly auspicious. They were decorated with gay trappings, and gold or silver rings were placed on<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">16</a></sup> the horns and hoofs. Then the master-builder himself, garlanded and dressed in clean garments, turned the first furrow. The rest of the work was done by labourers, or súdras, hired for the purpose.1 The oxen and the plough to which they were attached were the stapathi's perquisite.</p>
+<p>The true position of the cardinal points having been carefully ascertained by means of the shadow of a gnomon, rules for the construction of which are given in the Silpa-sâstras,2 the alignment of the main street of the village was marked out. The general planning of the larger villages followed that of the cosmic cross, and the so-called magic square, representing the four quarters of the universe; but the reader must not misunderstand this association of mysticism with the practical business of the Indian craftsman. All art in ancient India was held to be magic, and the magical virtues of these figures simply lay in the fact that the experience of many generations had proved that they were the best for purposes of defence and gave the most healthy, pleasant, and practical lay-out for an Indian village or town. The easterly axis of the plan ensured that the principal streets were purified by the rays of the sun sweeping through them from morning till evening; while the intersection of main streets by shorter ones running north and south provided a perfect circulation of air and the utmost benefit of the cool breezes.</p>
+<p>The two principal streets which formed the arms of the<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">17</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">18</a></sup> cosmic cross were broad avenues, probably planted with umbrageous trees. The long one, running east and west, was called Rajapatha-King's Street; the short one, which pointed north and south, was Mahakala-Broad Street, or otherwise Vamana-South Street-from the name of the mythical ele-</p>
+<p>PATH</p>
+<p>AUSPICIOUSNESS</p>
+<p>STRI</p>
+<p>SHOR</p>
+<p>Temple</p>
+<p>MAI</p>
+<p>OUSNESS</p>
+<p>FIG. 1.-Village Plan called Dandâka (corrected from Ram Raz, Pl. XLIII). phant which represented the south quarter.1 The road or wide path running round the village inside the wall or stockade was called Mangala-vîthî-the Way of Auspiciousness, or Good<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">19</a></sup> Fortune; this being the path by which the village priests went daily in performance of the rite of pradakshina, or circumambulation. Mangala has also a secondary meaning as an epithet of Karttikeya, the god of war. In this sense the name refers to the use made of the road by the village or town sentinels whose watchfulness ensured the safety of its inhabitants from hostile attacks.</p>
+<p>The centre of the village, at the intersection of the two main streets (fig. 2), was the recognised meeting-place for the Council of Elders which regulated local affairs. A banyan or a pîpal tree planted on a mound sufficed for the mote-house or assembly-hall, except when the village was a large one, and could afford a pillared mandapam, or a pavilion of wood, brick, or stone.</p>
+<p>In this ancient Aryan village custom one can trace the root of the idea of the Bodhi tree, or Tree of Knowledge; for the tree of the village elders must have been associated with the wisdom of sages long before the forest tree became the place of meditation for the yogi who sought spiritual enlightenment. A symbolic or mystic meaning also attached itself to the Council tree; for, planted at the centre of the cosmic cross, it was the Tree of Vishnu-the sun at noon and the all-pervading cosmic force. It stood for the mystic tree of which the sun and moon and stars were fruits and the blue vault of heaven the foliage.</p>
+<p>In a small village the Council tree, or Tree of Justice, would give sufficient shelter for the general meeting of the householders, who formed the Parliament of the Indo-Aryan village. They had the power of nominating all the Ministers-the Council of Five-except the headman, whose office was hereditary, but who could be deposed by the Râja, the head of the clan, in case of any grievous offence against the laws of the Aryan community. In larger villages and towns the meeting-place of this general assembly would be in the parks or groves of sacred trees planted near the gates.</p>
+<p>The Mânasâra gives the maximum width of the main village streets as 5 dandas.1 The others varied in width from I to 5 dandas. The size of a single cottage was reckoned as from 24 feet by 16 feet to 40 feet by 32 feet. They were generally grouped together by fours, so as to form an inner square or quadrangle : the "magic" of the square depending on the fact that it afforded the best protection for the cattle of the joint household when they were driven in from the pastures every evening.</p>
+<p>Four cottages combined into a single habitation, with its own inner courtyard, was the next step in the evolution of the Indian house-plan. Such a house might belong to the chief herdsman, who was an important personage in the Aryan village communities, or to the headman of the village, both of which positions were hereditary. This was the derivation of a house-plan, eminently practical and suitable for a tropical climate, which is still universal in India for all classes, from the well-to-do ryot to the Maharajah, except when Indians prefer to make their surroundings uncomfortable and insanitary by adopting building fashions appropriate only for European climatic and social conditions.</p>
+<p>Just as the single cottage, or village hut, formed the unit of house-planning, so the village plan was the unit used to form the mahalla, or ward, in town planning.2 The Mânasâra recognises forty different classes of villages and towns, according to the extent of the lands owned by them; commencing with a village-unit which was 500 dandas, or 4,000 feet square, so that<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">20</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">21</a></sup> the extent of the largest cities would be 20,000 dandas, or about 30 English miles square. Of this area about one-third was devoted to building space, and the rest to the agricultural lands owned by the community, It should be observed that neither a village nor a town was usually square in plan, but a rectangle, with the long sides running east and west, so as to secure a proper circulation of air even in the largest cities. In the description of Ayodhya given in the Râmâyana, the proportion between its breadth and length is as one is to four. Pâtaliputra was about 9 miles in length and 1frac{1}{2} miles in breadth.</p>
+<p>Hindu Gaur was also a long rectangle. One of the long sides generally faced a lake or river, an arrangement which provided bathing facilities for all the inhabitants, and obviated the necessity of building defensive works all round.</p>
+<p>It will be interesting to examine in detail some of the village plans, of which eight standard types are given in the Mânasâra.1</p>
+<p>The simplest one (fig. 1), called Dandaka, after the staff carried by sannyasins, was specially intended for a hermitage (asrâm) or other religious community. It consisted of from one to five long parallel streets running east and west, with three shorter ones intersecting them in the middle and at the two ends. There were two bathing-tanks near the N.E. and S.W. angles of the village, and various shrines appropriate for the particular sect to which the villagers belongedthe principal one being placed at the west end of the Râjapatha, with its entrance facing the rising sun. Minor deities had their temples on the outskirts of the village, outside or inside the wall or fence, which had four large gates facing the two main streets, and smaller ones at the angle of the village. It contained from twelve to over three hundred houses. In the given plan each of the eight inside blocks had two rows of houses; the narrower outside blocks only one.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">22</a></sup></p>
+<p>The plan (fig. 2) called Nandyåvarta (the abode of happiness) was named after the mystic figure upon which it was based (fig. 3). It was intended to accommodate a mixed population of different social grades, or belonging to different religious</p>
+<p>FIG. 2.-Village Plan called Nandyåvarta (corrected from Râm Râz, Pl. XLIV). sects, e.g. Brahmans of four different schools, in which case the village had the affix -mangalam, or people of the four varnas, when the affix was -puram.1 The arrangement of the different<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">23</a></sup> social grades is shown by the relative depth of shading in the plan; the highest class, in the centre of the village, occupying the four blocks which are left unshaded.</p>
+<p>The outer blocks of houses, to which Râm Râz makes no reference, were probably the bazars placed near the gates of the town or village, both for convenience and for the purpose of collecting tolls. In the Umagga Jataka there are frequent references to the four bazars placed at the north, south, east, and west, and serving their respective quarters in the King's city. The two main streets, as always, formed the cosmic cross. In the centre of the village, at the meeting of the crossways, was, says the Mânasâra, the auspicious place for the assembly-hall, or for a temple of Brahmâ, which had four entrances.</p>
+<p>The Nandyâvarta type of village contained a great number of shrines dedicated to various deities, for the location of which the Mânasâra gives minute directions.1 This part of the subject will be considered more fully in another chapter.</p>
+<p>FIG. 3.—The Symbolic Figure</p>
+<p>Nandyâvarta.</p>
+<p>The plan called Padmáka (fig. 4), after the lotus leaf, is interesting as showing how sedulously Indian town-planners avoided the inauspicious lay-out in which the main streets run upon diagonal lines in the direction of the intermediate points of the compass, the objections to which are not merely sentimental.2 A plan with streets radiating in all directions from the centre of the village, like the spokes of a wheel, would be the first to suggest itself to an Indian designer, on account of its symbolism. He avoided it for very practical<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">24</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">25</a></sup> reasons. First, that it was bad for purposes of defence, as it gave an enemy many opportunities of establishing himself in the centre of the village by a sudden raid. Secondly, that it tended to congestion of traffic, and an uncomfortable plan of house and</p>
+<p>FIG. 4.-Village Plan called Padmâka (corrected from Râm Râz, Pl. XLIV). garden, especially in the middle of the village. Thirdly, that the streets would mostly run in the wrong direction for the sun.</p>
+<p>Another interesting village plan was based upon the Swastika, the mystic sign derived from the "magic square," which, as stated above, represented the four quarters of the world and of the universe. The magic of the swastika lay in the fact that in the Aryan military camp it was a formation used for defending the four gateways; it was also the Indo-Aryan religious compass, indicating the apparent movement of the sun across the heavens, which movement still forms part of Hindu</p>
+<p>FIG. 5.-Village Plan called Swastika (corrected from Râm Râz, Pl. XLV). religious ritual in the performance of pradakshina, or the circumambulation of a shrine, keeping the right side towards it. Philosophically the sign represents the principle of evolution; the reverse sign, associated with black magic and representing involution, was adopted by certain schools of Hindu philosophy. In this plan the direction of the blocks of houses in each quarter of the village indicated the movement from left to right.</p>
+<p>A comparison of the planning of the Tâj gardens (fig. 6) with these ancient Indian village plans will make it clear that when Babar began to lay out his fourfold field-plot at Agra he was not, as he evidently thought (and as Anglo-Indians of the present day believe), bringing fresh ideas to revive the parchedup plains of India which his ancestors had devastated; he was only unconsciously repeating the traditional Indo-Aryan garden plan, which probably Indian Buddhists had been the first to teach the Moguls.</p>
+<p>The "Mount of Felicity" in the centre of his gardens, where he and his boon companions held their music and drinking parties, was nothing but the</p>
+<p>Muhammadan secular notion of the mystic holy mountain, Meru, the pivot</p>
+<p>FIG. 6.-Plan of the Tâj Gardens.</p>
+<p>of the universe, of which the Indian Vishnu shrine is the symbol.</p>
+<p>For untold centuries before the Prophet of Mecca was born it had been the high place upon which the Indian village council tree was planted. One may even admit the possibility that the irrigated garden plan might have been a more ancient idea than the other; that the Indo-Aryan village took the lay-out of the garden plot as the basis of its organisation. But more probably the village scheme was originally the plan of the military camp of the Aryan tribes when they first established themselves in the valley of the Indus.<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">26</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1038" height="1399">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1028" height="1400">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1028" height="1400">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0064.jpg" alt="Page 64 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1018" height="1392">
+<figcaption><strong>Scan page 64.</strong> Page 64 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 27–64 of the <a href="https://archive.org/details/ancientmedieval00have">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>Mr. John Morley, M.P. (Lord Morley of Blackburn), The Times Parliamentary Report, Feb. 1, 19c8.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>In the Diwân-î-Khâs at Fatehpur-Sîkrî. See "Handbook to Agra and the Taj," by the author (Longmans).&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>"Journal of the East India Association," January 1913, p. 22.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>"Some Notes on Indian Anatomy," by Abanindro Nath Tagore, C.I.E. Published by the Indian Society of Oriental Art, Calcutta. defended by officials, as good officials, until the order is given&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Preface to “Famous Monuments of Central India.”&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>" Lectures on Architecture and Painting," p. 128.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>for the advancement of civilisation.</p>
+<p>June, 1914.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Census Report for 1901, vol. i. p. 363.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Harappa</p>
+<p>000</p>
+<p>Lalse Multan Sthanesvar</p>
+<p>Lhasa</p>
+<p>Brshmaputra Sui Vihar</p>
+<p>Shigatse 3</p>
+<p>Delhi</p>
+<p>avasti . [Skt.]</p>
+<p>A Q'S</p>
+<p>ALBhatmon Bairnth</p>
+<p>Sankisa Thal Rukhan</p>
+<p>A Kupilavastu Putna</p>
+<p>[Skt.]</p>
+<p>Mathura</p>
+<p>Kanauj</p>
+<p>Trasia S Janak</p>
+<p>Avodhya</p>
+<p>Kamakhya</p>
+<p>Gwaliar</p>
+<p>V Maisali</p>
+<p>Mogaings [Skt.] SARA</p>
+<p>Bedares Ehinnial,</p>
+<p>Bodh Gava Rajagriha</p>
+<p>Pravai</p>
+<p>Champa</p>
+<p>Thajuraho Dhunnas [Skt.] D G AnandapurKACH D G AnandapurTRA MADhar</p>
+<p>Bharaut A. G. A. D. H. A.</p>
+<p>Cold Pagan Kholvi Bhilsa L'Ijuin SanchiNarbala</p>
+<p>Irenia</p>
+<p>f Canc</p>
+<p>Tewar Dhank' Girnar Wala</p>
+<p>Sagaing Amarapura Bugh</p>
+<p>Tamluk</p>
+<p>Amarakantak Bhuroch</p>
+<p>14562 Junagadh Talaja</p>
+<p>[Skt.] Pitulkhora</p>
+<p>[Skt.]</p>
+<p>Pagan Sana</p>
+<p>Japur Ajanta</p>
+<p>aung</p>
+<p>Myo</p>
+<p>Bhandak</p>
+<p>Pyinmana Masik.</p>
+<p>Jungada</p>
+<p>[Skt.] Elura</p>
+<p>Mindon Supara Aurangabad</p>
+<p>Schanda Kanheri KarleKudu Mahadi</p>
+<p>Taungi Tunnar p</p>
+<p>r. Irawa di</p>
+<p>Salwin</p>
+<p>Kalinganagar To Ter Kalyani</p>
+<p>Srilauman Z Chipakur</p>
+<p>[Skt.]</p>
+<p>ango</p>
+<p>Jaggavapeta &gt; Kolhapur</p>
+<p>Amagavati</p>
+<p>Chanta sela</p>
+<p>SristilantCHOLA</p>
+<p>Chernta Lakkundi Banavasio</p>
+<p>Suldapura KER&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>Conjivaram</p>
+<p>Map of</p>
+<p>Taver</p>
+<p>INDIA</p>
+<p>[Skt.]</p>
+<p>Showing the Principal</p>
+<p>Buddhist Localities.</p>
+<p>Anuradhapura</p>
+<p>Miles</p>
+<p>Polonnariwa</p>
+<p>10001000</p>
+<p>200</p>
+<p>100</p>
+<p>400</p>
+<p>500</p>
+<p>200</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>We learn from Megasthenes that the imperial palace was planned on a grand scale like those of Sûsa and Ekbatana, that it was gorgeously decorated with gold and silver and placed in the midst of a fine garden with numerous water-ponds-a description which might apply equally well to the palaces of the Great Moguls. It is highly probable that Chandragupta, like his grandson, made considerable use of craftsmen from Persepolis or from Mesopotamia. Indeed, the latest discoveries of&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>“Buddhist India,” p. 50.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Ibid. chap. v.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>"Buddhist India," chaps. iii. and iv.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>The Silpa-sâstras were possibly compiled about the fifth or sixth century A.D., but the traditions they embody are of far greater antiquity.&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>It may be presumed that the time of the year would be during the monsoon or in the cold season.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>The distinction made in the Mânasâra between the stapathi and sûdras is one of the many evidences which might be cited to show that skilled craftsmen in ancient and medieval India took a much higher social position than that assigned to them in modern times. Literary references to handicraftsmen as sûdras must be taken to mean unskilled labourers only. The stapathi, in this case, was the officiating priest, and it is significant that the hereditary caste craftsmen of Southern India, who add "Achary" (religious teacher) to their name, wear the sacred thread and do not employ Brahmans for their religious ceremonies. The Râmâyana also states that the craftsmen who carved the sacrificial posts at the Vedic sacrifices were honoured equally with the officiating priests.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>See Râm Râz, pp. 19-22.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>The elephant was the rain-cloud which came with the south-west monsoon. Vamana was also the short arm of the cosmic cross-otherwise Vishnu's dwarf incarnation-the apparent distance between the sun at its zenith and its nadir being less than that between sunrise and sunset, or the long arm of the cross. This street could, therefore, also be anglicised as "Short Street."&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>A danda, rod or pole = 8 feet.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>The city of Jaipur, laid out by a Bengali architect in the eighteenth century, is the best known example of a modern Indian city planned in accordance with the ancient Hindu traditions. See "Indian Architecture : its Psychology, Structure, and History," p. 216, fig. 49.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Râm Râz, “Essay on the Architecture of the Hindus,” p. 42.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Mangalam means auspicious, and puram a fort. The implication seems to be that the Brahman village was protected by its own virtue, while the lay community defended itself by force of arms.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Râm Râz, "Essay on the Architecture of the Hindus," pp. 45-6.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>When the European experts who have planned the new Delhi are better acquainted with Indian conditions, they will, I hope, eliminate the features in their preliminary scheme which will make the lay-out of the imperial city inauspicious in Indian eyes.&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>INDIAN [Skt.] (circa 250 B.C.)</p>
+<p>(From the Bharhut reliefs)&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

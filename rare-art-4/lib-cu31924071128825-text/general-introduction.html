@@ -1,0 +1,714 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-art-4/rare-art-4/lib-cu31924071128825-text/general-introduction.html">
+<link rel="prev" href="addenda-and-corrigenda.html">
+<link rel="next" href="description-of-terms.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=edcc09114b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>GENERAL INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#general-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Elements of Hindu Iconography (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-hindu-iconography.html" class="md-nav__link">
+<span class="md-ellipsis">
+ELEMENTS OF HINDU ICONOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-and-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA AND CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="description-of-terms.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DESCRIPTION OF TERMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ganapati.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. GANAPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dasavataras-of-vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DASAVATARAS OF VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaturvimsati-murtayah.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHATURVIMSATI-MURTAYAH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-avataras-and-manifestation-of-vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MINOR AVATARAS AND MANIFESTATION OF VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="garuda-and-ayudha-purushas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GARUDA AND AYUDHA-PURUSHAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="general-introduction">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="general-introduction_1">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE origin of image worship in India appears to be very ancient and its causes are not exactly</p>
+<p>Many believe it to be the result of the known. followers of Gautama Buddha adoring their master and worshipping him in the form of images on his apotheosis after death. However, there are indications of the prevalence of image worship among the Hindus long before the time of Gautama Buddha. The employment of an external object to concentrate the mind upon in the act of meditation in carrying on the practice of Y bar{o} q a is in India quite as old as Y bar{o} g a itself. Patañjali defines dharana or fixity of attention as "the process of fixing the mind on some object well defined in space." This process is, as he says, "of two kinds, in consequence of this defined space being internal or external. The external object, defined in space consists of the circle of the navel (the nabhi-chakra), the heart and so on. The fixing the mind thereon is merely directing its existence to be there." There is indeed ample evidence to show that the practice of Y bar{o} g a is in this country much older than the time of Patañjali. Vāchaspati Miśra, a commentator on Vyāsadēva's Bhāshya on Patañjali's Y bar{o} ga-S bar{u} tras, mentions a great sage Hiranyagarbha as the founder of the Y bar{o} g a doctrine, which, he adds, was simply improved upon and promulgated by Patañjali, as evidenced by the use of the word anuśāsanam in Patañjali's first aphorism Atha yōgānuśāsanam. This old sage Hiranyāgarbha and his successor Vārshaganya Yājñavalkya are alluded to by Rāmānuja and other later teachers of Vēdānta; and Sankara actually quotes some Y bar{o} g a aphorisms which are not found in the work of Patañjali, but look older than his time. It is therefore clear that image worship among the Hindus was contemporaneous with, if not older than, the development of the Y bar{o} g a system, which, as we have seen, dates from before the age of Patañjali, who has been assigned by scholars on good evidence to the second century before Christ. There is no doubt that the Y bar{o} g a system is even older than the time of Buddha. because Buddha himself is declared to have been initiated into its practice in the earlier stages of mathbf{2} his search after enlightenment and truth; and it may be taken that this fact is evidenced by sculptured representations of Buddha in the style of the Gāndhara school as an emaciated person almost dying under the stress of the austerities he practised.*</p>
+<p>Again, Pānini, to whom certain Orientalists assign a date somewhere about the sixth century before Christ, mentions in one of his grammatical aphorisms (v. 3,99) that "likenesses not to be sold but used for the purpose of livelihood do not take the termination kan." The word he uses to denote an image in a nearly preceding (v. 6, 96) aphorism is pratikriti, the literal meaning whereof is anything made after an original. Commentators on this aphorism understand these unsellable reproductions to be divine images. Evidently then, there were images of gods and goddesses in the days of Pānini, which were apparently not sold in the bazaars, but were, nevertheless, used for the purpose of making a living. This would indicate that the possessors of these images were able to utilise them as religious objects which were so sacred as to justify the gift of alms to those who owned and<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">1</a></sup> exhibited them. Finally, images of gods, as they laugh, cry, sing, dance, perspire, crack and so forth are mentioned in the Adbhuta-Brāhmana, which is the last of the six chapters of the Shadvimśa- Brahmana, a supplement to the Panchavimsa- Brāhmana.*</p>
+<p>As regards the existence or otherwise of image worship in the Vēdic period in the history of India, opinion is divided among European savants. Prof. Max Muller, (Chips from a German Workshop, I. 35), answers the question, 'Did the Vēdic Indians make images of their gods,' in the negative. He says, "The religion of the Vēda knows no idols. The worship of idols in India is a secondary formation, a later degeneration of the more primitive worship of the ideal gods." On the other hand Dr. Bollenson finds in the hymns clear references to images of the gods, (Journ. of the Germ. Orient. Soc. xxii, 587, ff). "From the common appellation of the gods as divo naras, 'men of the sky', or simply naras (later?), 'men' and from the epithet nripēšas, 'having the form of men', R. V. iii, 4, 5 we may conclude that the Indians did not merely in imagination assign human forms to their gods, but also represented them in a sensible manner."</p>
+<p>Macdonell's Sanskrit Literature, p. 210.</p>
+<p>Image worship seems to have become common in the time of Yāska. In his Nirukta he says, "We are now to consider the forms of the gods. One mode of representation in the hymn makes them resemble men; for, they are praised and addressed as intelligent beings. They are also celebrated with limbs such as those of men."</p>
+<p>Later on Patañjali even gives in a casual manner an idea as to the images which were then commonly in use: he says in the Mahābhāshya "What about such likenesses as of Siva, Skanda and Viśākha, which are known as Śiva, Skanda and Viśākha, and not Śivaka, Skandaka and Viśākhaka?"</p>
+<p>In the Rāmāyana, we see mention of temples in Lanka, (Bk. VI. 39, 21), clearly evidencing the fact that there existed at least in S. India the worship of images enshrined in temples.</p>
+<p>Thus there appears to be evidence enough to suggest that image worship was probably not unknown even to the Vēdic Indian; and it seems likely that he was at least occasionally worshipping his gods in the form of images, and continued to do so afterwards also. Such is the evidence as to image worship to be found in early Sanskrit Literature. It is desirable to direct our attention to actual sculptures and to references to images occurring in ancient inscriptions.</p>
+<p>The oldest piece of sculpture, in South India distinctly Hindu in character, is, as far as it is known now, the Linga at Gudimallam. From the features of the figure of Siva carved thereon in half relief, from the ornaments worked out on the figure, from the arrangement of the drapery, from the battle-axe upon the shoulder, and many other characteristics, it may be put down to belong to the period of Bhaurhat sculptures, that is, to the second century before Christ.</p>
+<p>This remarkable piece of sculpture is interesting in two ways; it at once assures us of the exact nature of early Linga worship and also affords us a lower limit of time in relation to the worship of Siva in the form of a Linga. From this Linga we may safely conclude that Linga worship is at least as old as the 2nd century B.C.</p>
+<p>Then again, the inscription on a Garudastambha discovered in Besnagar quite recently, states that Heliodoros, the son of Dion, a Bhagavata, who came from Taxila in the reign of the great king Antalkidas set up that Garuda-dhvaja in honour of Vāsudēva. For this king Antalkidas various initial dates have been fixed, which range from B.C. 175 to 135. This is about the earliest known inscription mentioning Vishnu as Vāsudeva; and from this we are in a position to assert that the worship of Vāsudēva in temples in India cannot be later than the 2nd century B.C.</p>
+<p>The following are some of the noteworthy references to the iconographic aspect of the Vishnu cult in inscriptions :- The Udayagiri Cave inscription of .....dhala, son of Vishnudāsa, grandson of Chhagala and vassal of the Gupta king, Chandragupta II, dated the Gupta Era 82 (A.D. 401-2). records the dedication of a rock-cut shrine to Vishnu. The undated inscription of the Bhitari stone pillar, belonging to the reign of Skandagupta, mentions that an image of the god Śārngin was set up and a village was allotted for its worship. Certain repairs to the lake Sudarsana by the governor Parnadatta's agent Chakrapālita is said to have been made in the Gupta year 138 (A.D. 457-8). The same person also built a temple to Chakrabhrit (Vishnu). The Gangdhar inscription of Visvakarma, dated A.D. 423-4, records that a person built a temple for Vishnu and the Sapta-Mātrikās and dug a well for drinking water. Iran stone pillar inscription of the time of Budhagupta, dated Gupta Era 165 (A.D. 484-5), informs us that a Mahārāja Mātrivishņu and his younger brother Dhanyavishnu erected a dhvaja-stambha for the god Janārddana. The Khoh copper-plates of Mahārāja Samkshöbha dated G.E. 209 (A.D. 528-9), begins with the famous 'twelve-lettered mantra', bar{O}m name Bhagavate Vāsudevāya of the Bhagavatas.</p>
+<p>The following are similar references to the Śiva cult in inscriptions :---Udayagiri Cave inscription of the reign of Chandragupta II, records the excavation of a shrine for Sambhu; while another in Bilsad, belonging to the reign of Kumāragupta, and dated G.E. 96 (A.D. 415-6), makes mention of the erection of a number of additional buildings attached to the temple of Svāmi Mahāsēna.</p>
+<p>The facts disclosed by the inscriptions quoted above clearly show that the two Hindu cults of Siva and Vishnu were in an advanced condition in the 5th century A.D., so as to indicate that they must have had behind them many centuries of developement.</p>
+<p>The objects worshipped by Hindus are images. of gods and goddesses, sālagrāmas, bāņa-lingas, yantras, certain animals and birds, certain holy rivers, tanks, trees and sepulchres of saints. Besides these, there are several minor objects of local importance and personal predilection, which are also used as objects of worship.</p>
+<p>The Hindu images of gods and goddesses are broadly divisible into two classes as the Vaishnava and the Saiva. In this classification may well be included, for the sake of convenience, the images of Dēvī, Ganēśa, and other such deities since they are, according to the Puranas, related in some manner or other to Vishnu or Siva. As a matter of fact, the goddesses associated with, Vishnu and Siva represent their various divine powers and energies.</p>
+<p>The images of gods and goddesses are worshipped by the Hindus not only in temples as public places of worship but also in private households. Since the regular worship of images requires attention to a great many details in respect of ceremonial purity and piety, such worship is only occasionally conducted in many house-holds, even though the rule is that it should be conducted every day. Every Hindu household possesses its own images of the family deity (ishta-devatas and kula-devatas); and worship is offered to them in many families only occasionally. On all other days a śalagrāma, a bana-linga, a sphatika-linga or some such small object is worshipped, since nothing can be caten by a pious Hindu which has not been offered in worship to his deity. A śālagrāma is generally a flintified ammonite shell, which is</p>
+<p>Salagrama.</p>
+<p>river worn and thus rounded and beautifully polished. The river Gandaki, which is one of the well-known tributaries of the Ganges, is famous in India for its deposits of salagramas. Each of these has a hole, through which are visible several interior spiral grooves resembling the representation of the chakra or discus of Vishnu; and these are in fact considered by the people to be the naturally produced representations of the discus of</p>
+<p>The sālagrāma is in consequence looked Vishnu. upon as a representative of Vishnu. Remarkable virtues are attributed to it and fabulous prices are often offered to some particular specimens of it. There are treatises on the subject of the examination and evaluation of hat{salagramas}; and there are also, here and there, a few experts to be found even in these days for estimating their value. The number as well as the disposition of the spirals visible through the holes is utilised in ascertaining which of the many aspects and avatāras of Vishnu a given specimen represents and what the value of it is to the worshipper.* The Varāha-purāna states that<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">2</a></sup></p>
+<p>्रेग</p>
+<p>াইা</p>
+<p>रें<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">3</a></sup> the river-goddess of the Gandaki requested Vishnu to be born in her womb, to which Vishnu acceded and came to be born in the river as śālagrāmas.</p>
+<p>It is a fairly common sight to find a large collection of sālagrāmas in many important temples. in monasteries called mathas and even in certain old households. They are worshipped by Vaishnavas and also by persons of the Vaidik Saiva persuasion; but the Agamic Saivas and the Vira-Śaivas do not worship them.</p>
+<p>Bana-lingas mostly consist of quartz and are egg-shaped pebbles. They are des- Bana-lingas.</p>
+<p>cribed in the Siddhanta-saravali of Trilochana Śivacharya :--- "Bānalingas are liked by Isyara and may be in sizes ranging from the eighth of an angula (inch) to one hasta (cubit). They may be of the colour of a ripe jambu fruit, of honey, of a black beetle, or of the touch-stone, or may be blue, deep-red or green. The pitha should also be of the same colour as the bana-linga. They have to be either like the teat of a cow or like an egg in shape, and must be highly polished. These bana-lingas are said to be found in Amaresvara, on the Mahēndra mountain, in Nepal, in the Kanyātīrtha and Āśrama near the same place. is considered that each of these places contains a crore of bana-lingas, and that there are three crores of bana-lingas in each of the following places of Śaiva pilgrimage, namely, Śriśaila, Lingaśaila and Kālīgarta.</p>
+<p>Yantras are certain mystic and magical diagrams engraved upon metallic</p>
+<p>Yantras.</p>
+<p>plates, or, sometimes drawn on paper, with certain mystic letters in association. These diagrams are supposed to have the power to protect the worshipper from ills due to the influence of evil deities or evil spirits, and to bestow on him happiness, wealth and eventually even liberation from births. Sometimes they are worn about the person of the worshipper in small cylindrical gold or silver cases. The most important of the yantras and the holiest among them is the Śrichakra. (For an extensive treatment of this uantra, see under "Śrichakra"). It is held generally in very high esteem, but is especially adored by the worshippers of Devi.</p>
+<p>The pious Hindu regards the cow with the reverence due to a divine being;</p>
+<p>Cow.</p>
+<p>and to him she is as dear as a goddess-mother. Worship is offered to her by some Hindus regularly on all Fridays. On certain important occasions, she is specially worshipped, as for instance, on the day following the Makarasankrānti in South India. In North India, one often sees cows being freely fed in front of temples by visitors going there to worship. Every cow is to the pious Hindu an avatāra of Kāmadhēnu, the mythical all-bestowing cow of the god Indra.</p>
+<p>Among the birds, Garuda, the brahmany kite, is the most sacred; and when a</p>
+<p>Birds.</p>
+<p>pious Hindu happens to see one of these birds hovering in the sky, he invariably offers obeisance to it. It is considered to be a very good omen, if one of these birds happens to be seen when one goes about on any important business.</p>
+<p>Worship is also offered to holy rivers like the</p>
+<p>Ganges, the Godāvari, the Kāvēri,</p>
+<p>Rivers.</p>
+<p>The Ganges is considered to etc. be holy throughout the year; even in the case of this river, certain specific places along her course and certain times in the year are held to be very sacred; and bathing in the river in those times and places and doing pbar{u}ja to her is esteemed very meritorious. Various other rivers and even certain tanks are considered holy during particular periods and on special occasions; for instance, the river Kāvērī in South India is especially worshipped in the month of Tulā (October-November), and pilgrims from various parts of India go to Talakāvērī, Śrīrangam and Sanghamukha, which are holy places situated at the source, the middle and the end respectively of the river Kāvēri. In a similar manner, a large sacred tank at Kumbhakonam, generally held in very great veneration, is considered to become specially sacred on the occasion of the Makha-nakshatra in the month of Magha once in twelve years; and this occasion is celebrated as the Mahāmakha. The various mbar{e}las in North India in relation to sacred rivers and tanks correspond to the things described above.</p>
+<p>Tree worship is also a common feature in popular Hinduism. The asvattha</p>
+<p>Trees.</p>
+<p>tree (Ficus religiosa) is always sacred to the Hindu. The sacredness of this tree to the Buddhist is due to the fact of Buddha having obtained his religious enlightenment while meditating under it. On those mondays, on which the new-moon falls, circumambulations and offerings of various things are made to the asvattha tree by many Hindu women. In South India, each Siva temple has some particular tree which is peculiar to that temple and goes by the name of sthalavriksha or the tree of the place. For instance, the kadamba (nauclea kadamba) tree is the sthalavriksha of the famous Minākshi-Sundarēśvara temple at Madura; the jamba tree is the sthalavriksha of the temple of Jambukēśvara at Tiruvānaikkāval near Trichinopoly. The tulasi plant (ocimum basilicum) is held in high esteem in association with Vaishnavism, and regular pbar{u}ja is daily offered to this plant in many Hindu homes even to-day. The leaves of this plant are as sacred and pleasing an offering to Vishnu as those of the hael tree are to Siva.</p>
+<p>Another object of adoration to the Hindu is the sepulchre of saints. Places Sepulchres of saints.</p>
+<p>hallowed by the presence of such sepulchres, or associated otherwise with the memory of saints and sages, are venetrated all over the country. For instance, the birth places of Śańkarāchārya, Rāmānujāchārya and Madhvāchārya, and also the places where these great teachers passed away, are held in high reverence by their respective followers. The temple of the famous Vaishnava devotee Pundalik near Pandharipūr is visited by all pilgrims who go there to worship Pandharināth, the tradition being that this god appeared at Pandharipūr in response to the dutifulness and devotion of Pundalik.</p>
+<p>Many other minor objects, such as inscribed stones and even ordinary bricks, Other objects.</p>
+<p>etc., are also made into objects of worship occasionally. The conch shell is used to serve more than one purpose in the conduct of worship. But that variety of it which has its spirals running dextrally clockwise, when viewed as springing up from within is specially valued and even worshipped. Indeed, through the processes of religious sanctification and deification, any suitable object, small or large, may be made into an object of worship. In all these cases it is not the object, as such, which is worshipped in reality: the object, whatever it may be, is understood to represent the deity intended to be worshipped.</p>
+<p>TTT.</p>
+<p>Images are divided into three classes, as chala</p>
+<p>(moveable), achala (immoveable), Classifications and chalāchala (moveable-immoveof images.</p>
+<p>able).</p>
+<p>The moveable images are those which are made of metal and are easily portable ; of these the kautuka-beras are meant for archana; the utsava-beras are taken out, on festive occasions, in procession; and balibēras, and snapana-bēras, * are employed in relation to the daily services, for the purpose of offering bali to the parivāras, and for bathing respectively. The immoveable images are commonly known as the mula-vigrahas or dhruva-beras, and are generally made of stone and permanently fixed in the central shrine.</p>
+<p>Thev are invariably large and heavy images. Dhruvabēras are of three kinds called sthānaka, āsana and sayana, that is, standing, sitting and reclining. In the case of Vaishnava images each of these three kinds of images is further divided into, y bar{o} q a, bhoga, vīra and ābhichārika varieties.</p>
+<p>These varieties of the standing, sitting and reclining<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">4</a></sup> images of Vishnu are worshipped respectively by those who desire to attain yoga or spiritual self-realisation, bhoga or enjoyment and viva or military prowess.</p>
+<p>There is yet another classification of images into three kinds as chitra, chitrardha and chitrabhāsa.* Chitra denotes images in the round with all their limbs completely worked out and shown. Chitrārdha is the name given to figures in half-relief, and chitrābhāsa refers to images painted on walls and cloths, and such other suitable objects.</p>
+<p>Moreover, an image sculptured fully in the round is said to be vyakta or manifest; if it is half represented, say up to the chest, as in the case of the images on the mukha-linga, and in what is known as Trimūrti in the Elephanta Cave, it is called vyaktāvyākta or manifest-and-non-manifest; and objects like the linga, the sālagrāma, the bānalinga, etc., are said to be avyakta or non-manifest form.</p>
+<p>* अर्धाङ्गचितितं बिम्बमर्धचितमिति स्मृतम् । सर्वावयवसंदर्ष्ट.... चित्रमुच्यते ॥ The Tamil commentary on this passage runs as follows :— எல்லா அவயங்களும் ஷண்மாநத்தி னலே அளவுபட்டது சித்திரமென்று பெயராம், ‘that which is measurable by the six ways of measurement is called chitram.' निम्नोन्नतपटे भित्तौ लिखित्वामास- मुच्यते ॥</p>
+<p>The images of no gods other than Vishnu should be represented as reclining. They might all be sculptured as standing or sitting; but the inages of Vishnu alone could be in all the three postures, standing, sitting and reclining.</p>
+<p>There is still another classification of images based upon their terrific (raudra or ugra), or pacific (sānta or saumua) nature. The first class is always characterised by sharp, long tusks and nails, and a large number of 'hands carrying weapons of war. The images of terrific nature have also wide, circular eyes, flames of fire round their heads, and are in some cases adorned with human skulls and bones. The raudra form of images are worshipped for the attainment of objects requiring the use of violence. The santa or saumua form of images are peaceful looking in appearance, and are worshipped for the attainment of peaceful aims and objects. Among the images of Vishnu, the Viśvarūpa, the Nrisimha, the Vatapatraśāyin and Paraśurāma are considered to be ugra-mūrtis; and Siva as the destroyer of Kāma, of the elephant (Gajahā-mūrti), of the tripuras, and of Yama, has to be terrific in nature and appearance. The terrific images are not meant to be set up in temples in towns, but must always have their temples invariably outside.</p>
+<p>Among the aspects of Vishnu the y bar{o} g a form, be it standing, sitting or reclining, must be enshrined in a temple built far away from the bustle of the village, on the banks of rivers, or at the junction of two or more rivers, on hill tops and in forest recesses. The reason of the choice of such places is quite patent. The worshipper of the y bar{y} q a image has to be a y bar{y} q i or one aspiring to become a y bar{o} q i; he would certainly desire to have a calm place for concentrating his thoughts on the object of his worship; and naturally the temple intended for the conduct of worship by him has to be away from human habitations. The bhbar{o}ga form is the form best fitted to have the temple therefore constructed within towns and villages, as it is conceived to be the giver of all happiness to its worshippers and has therefore to be worshipped and prayed to by all sorts of men and women belonging to all conditions of life. The vira form of Vishnu, a form which is conceived to be capable of giving physical power, prowess and strength to conquer enemies, may have the temple for it built either inside or outside towns and villages.</p>
+<p>The ābhichārika form which is worshipped for the purpose of inflicting defeat and death on enemies is looked upon as inauspicious and is unfit to be set up for worship in temples built in towns and villages. Therefore, forests, mountains, marshy tracts, fortresses and other such places are prescribed as being fit for the construction of temples to enshrine this aspect of Vishnu, (vana giri jala durge rashtrante satrudinmukhe).</p>
+<p>Various kinds of places are prescribed for the building of temples to the several gods; different forms of central shrines are also described in the āgamas,* as suitable for different deities, according as their posture is standing, seated or reclining.</p>
+<p>Temples might be built near tanks, rivers, at the junction of two or more rivers, on the seashore, in villages, on the tops of hills and at their foot, and in places where great and good men live. The temple of Siva might be constructed in the north-east, north-north-east or east-north-east</p>
+<p>*The words āgama and tantra are used throughout this work as synonymous; strictly speaking an agama differs but slightly from a tantra. The former is said to deal with twenty-five subjects, such as the nature of the Brahman, Brahmavidvā. the names of the different tantras, creation and destruction of the world, etc. The latter treats of only seven out of the twenty-five subjects dealt with in the agamas.</p>
+<p>Sometimes the word yāmala is used as synonymous with āgama and tantra; and a ybar{a}mala deals with only five out of the twenty-five subjects in the agamas. corner of a village; that of Vishnu, in the west; of Sūrya, in the east of the village and facing the west; of Durgā, in the south; of Subrahmanya, in</p>
+<p>The Sapta-Mātrikās or Motherthe north-west. goddesses with Vināyaka are to be set up in the north near the fort walls, on the edge of the surrounding moat facing the north side; Jyeshthadevi is to be set up on the banks of tanks.</p>
+<p>Different sorts of vimānas or domed central shrines are mentioned in the āgamas and tantras. Some of them are square (sama-chaturaśra) or circular (vritta) in ground plan, while others are rectangular (āyatāśra) or oval (vrittāyata). Of these the square and circular varieties are prescribed for enshrining the sitting and standing figures of deities, while the rectangular and the elliptical varieties are naturally reserved for the reclining images of Vishnu.</p>
+<p>The sayana form of Vishnu may have its temple facing any cardinal point. If the temple faces the north, the head of the reclining image must be to the east; if it faces the south, the head must be placed to the west; in temples facing east and west, the head must be to the south.</p>
+<p>This means that in cases, in which the temples face the north, the south, or the east, the head of the reclining figure of the deity is to the left of the worshipper; and only in the case of temples facing the west, the head of the deity is to the right of the worshipper.</p>
+<p>It has been pointed out that the worship of the different aspects of the diety, as the The effects ofworshipping thedifferent deities.</p>
+<p>yōqa, bhōqa, vīra and ābhichārika, is intended to enable the worshipper to achieve certain desired</p>
+<p>When the diety is in the sayana or the ends. reclining attitude, the worship thereof is said to produce different results to the worshipper according as the head of the image is in the north or south or east or west. If the head is in the east, the worship grants peace (sāntidam); if in the west, it produces plenty (pushthidam); if in the south, victory (jayadam); and if in the north, ābhichārika</p>
+<p>The daily worship offered to Vishnu results. in public temples is regarded as leading to the increase of the population in the place.</p>
+<p>The worship of Indra gives plenty to the people.</p>
+<p>The worship of Subrahmanya and Chāmundā keeps children in sound health while that of Sūrva all ailments, physical and mental. removes Worship offered to Kāma bestows on the worshipper a beautiful body. Ganēśa always vouchsafes his votaries freedom from hindrances in their undertakings, while Durgā and Umā grant victory. The worship of Lakshmi brings wealth and destroys poverty, while that of Sarasvati results in enabling one to secure learning and the power of speech. The Saptamātrikās grant their worshippers wealth and happiness. Siva is said to be capable of granting, according to the Kāmikāgama, all the results that may be expected of all the various gods.</p>
+<p>Again the uqra and the sāntamūrtis of Vishnu or Siva are looked upon as granting different results according to the position in which their temples are constructed in the village. If the ugra form of a god is set up for worship in the east, the village will soon be ruined; if it is set up in the south-east, the women of the place will become immoral; if in the south, ghosts and demons in crowds will cause trouble to the people; if in the south-west, the population will dwindle through sickness; if in the west, mental unhappiness, bad conduct and mournfulness will arise; if in the north-west, bad conduct will become rampant among the people; and if in the north, they will be subjected to all sorts of affliction. It is only in the north-east that the ugra forms of gods may be enshrined harmlessly so as to grant prosperity and abundance of children. The setting up of an ugra image in the midst of a village is strictly prohibited. If there happens to be a raudra-mbar{u}rti in a village, a sāntamūrti should be set up before it to counteract the evil effects, or at least a tank must be dug in front of the temple. Such things go to pacify the terrific gods.</p>
+<p>A sāntamūrti may well have its temple in the middle of a village. Such a m bar{u} r t i grants happiness, long life, sound health to the people and victory and prosperity to the king of the country.</p>
+<p>Varāhamihira, the great Indian astronomer, states that the pratishthā of the various gods should be through the hands of persons of the caste peculiarily suited to the diety that is to be set up. Thus, a Vaishnava image should be set up in temples by a Bhagavata; that of Siva, by a Brahmana who wears the bhasma; the Maga Brāhmanas should be employed for the setting up of the image of Sūrya : Brāhmanas should be employed for the pratishthā of Brahmā; and Jainas and Bauddhas should set up the images of Jina and Buddha respectively : those who worship the Mātri-mandala should alone be employed for the setting up of the Saptamātrikās.</p>
+<p>To the Hindu, the omnipresent God, who is the father of the universe, appears to reside in everything, as much in pointabout Hindu of view the loving heart of the devotee as images.</p>
+<p>in stocks and stones.</p>
+<p>His God may or may not be conceived as anthropomorphic; the form of the conception depends upon the stage of advancement of the worshipper in the culture of divine knowledge and spiritual wisdom. a uogin, who has realised the Supreme Brahman within himself, there is no need of any temple or any divine image for worship: but to those, who have not attained this height of realisation, various physical and mental modes of worship are prescribed, and rules of various kinds are laid down in relation to conduct. The Hindu śāstras prescribe image worship to weak unevolved persons in particular.* The Jābāla-upanishad distinctly asserts that the y bar{q} q i n perceives Siva in his heart. and that images are meant for ignorant men.†<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">5</a></sup> Again, the worship of images, it is said, brings on re-births and is not therefore to be resorted to by the y bar{o} g i n, who desires to free himself from them.* Accordingly, the images of the Hindu gods and goddesses are representations of the various conceptions of divine attributes. It is plain that the thought of thinkers is made manifest and concretised by various means, such as speech, pictorial and sculptural representations, and signs and symbols. All these means have been utilised in the history of humanity for bringing divinity down to the level of the common man and lifting him up gradually to the sublime height of true divine realisation.</p>
+<p>This is indeed what the seers of India have</p>
+<p>Sculpturally it may be said, the number of done. hands in an image represents the number of attributes belonging to the deity, and their nature is denoted by the bar{a}yudha held in the hand or by the pose maintained by it. The larger the number of hands, the more numerous are the attributes conceived; and the image with many hands is considered to be tāmasic in character. Similarly, the less the number of hands, the less numerous are the gunas conceived; and the image may thus be made<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">6</a></sup> to approach as nearly as possible the description of the attributeless Brahman. Even in image worship there are thus different grades of evolution. An image, therefore, has to be understood to be a symbol meant to keep before the eve of the worshipper certain attributes of the deity he undertakes to worship and upon which he desires to concentrate his thoughts.</p>
+<p>It may well be said that images are to the Hindu worshipper what diagrams are to the geometrician. To the latter, an ill-drawn free-hand circle serves the same purpose in his demonstration as a neat compass-drawn circle. Similarly, to the Hindu even an ill-shaped image, but one made according to the directions given in his sastras serves the same object as a very artistically executed image, provided it is made in strict conformity with sāstraic rules. Hindu worshippers of images ignore beauty passively; and this negligence of artistic merit on their part has tended to make the sculptor very often a careless worker.</p>
+<p>Thus, the standpoint from which the Hindu views the images of his gods and goddesses differs very largely from that of the Greek. While symbolism has been the essential feature of Hindu sculpture, the Hindu artist was not averse to secure beauty in his images. As a matter of fact every Agama and Tantra insists upon the recessity of making the images as beautiful as possible. When they happen to be ill-made, the fault is attributable entirely to the incapacity of the artist. Neither the Hindu ideal of art nor the injunction given in the written authorities of the Hindus is responsible for ugliness.</p>
+<p>VII.</p>
+<p>The foregoing remarks lead us naturally to look at the probable causes of the decadence of the iconoplastic art in Decadence of Indian Art and</p>
+<p>India. There is no doubt that the its causes.</p>
+<p>arts of sculpture and painting attained an amount of perfection in ancient India, which could stand comparison with what was attained in other civilised countries. The Indian artist was not wanting in originality and vigour in the handling of his subjects; he was also true to nature, and in his representations of animals and birds he is often unsurpassed. In the early period of the history of Indian art, the imagination of the artist was not tied down by mechanical rules, which became the bane of art in later times. The early sculptor was guided by his own observation and imagination, and dealt with his subjects with a freedom, which made him able to produce very pleasing results. He had an eye for the beautiful as well as for the humourous, and he always gave free scope to the display of his powers, although he never forgot the religious motive behind his workmanship.</p>
+<p>The first cause that brought about a change in this natural and progressive state of Indian art was the entrance of Tantric ideas into the worship of the Hindus as well as the Buddhists.</p>
+<p>The various aspects of a divine being thus came to be represented by various heads, and its various attributes by its various hands. The sculpturing of such complicated conceptions in the form of extraordinary human beings with several heads and hands was always attended with a certain amount of unavoidable unnaturalness and clumsiness. Like all art, the Indian iconoplastic art also has to be judged from the standpoint of its motive. To those, who cannot appreciate this motive, the very ideal of the art remains hidden and inexplicable.</p>
+<p>The consequence is that such critics can pronounce their opinions only on the technical details of the artist's workmanship, but can never grasp the soul of his</p>
+<p>The mediæval period of Indian art is not art. wanting in really noble and strikingly artistic pieces of sculpture in spite of many of these having more arms and more heads than ordinary man has. It is well known that even in Europe the old mythological art presents many uncommon and unnatural combination of strange elements.</p>
+<p>The justification of these combinations is in their motive; and the art which exhibits them can certainly be artistic. It has to be granted, however, that it is far from easy for such art to be really artistic.</p>
+<p>The second and the most potent cause that has injuriously affected Indian iconoplastic art is the hard and fast rules laid down in the overline{A} gamas and the Tantras for the making of images.</p>
+<p>There is no doubt that the authors of the Agamas devoted a large amount of attention to the beauty of the human figure studied in general; and as a consequence of this they naturally laid down the proportions and measurements of the various limbs and organs of the human body. The belief that these measurements ought not to be disregarded under any circumstance came into vogue later on in recognition of the authority of the overline{A} gamas and the Tantras. The artist thus became handicapped, and his imagination had no freedom of action. Not much scope could be given to the display of the genius of the artist, under any circumstances, although there is an Agama rule to the effect that "the artist should fashion the image as best as he could."</p>
+<p>With the decline of the Hindu kingdoms, the temple building activity of the Hindus ceased; and with it, to a very large extent, the sculpturing of Hindu images also ceased. The orthodox school of sculptors, who followed the overline{A} gamic instructions, has very nearly died out.</p>
+<p>The modern set of stone masons in South India manufacture stone images of very inferior workmanship (See Pl. B.). Northern India there is a disregard of the overline{A} gamic rules; and whether it is due to want of knowledge or to other causes, it has produced certain salutory</p>
+<p>Influenced by Western Art in all probresults.</p>
+<p>Rajaputana, Central India ability.</p>
+<p>and the Bombay Presidency have been able to adopt in recent times a realistic style of sculpture ; and some of the modern marble images of Krishna and Rādhā, of Vishnu and Lakshmī, of Ganēśa and other gods and goddesses offered in the bazaars for sale, are very pleasing; a few of them are even artistic in reality. Freedom for the display of thought and feeling through art constitutes the very life of all art; and the art of image-making cannot be treated as an exception. It is not that the Hindu does not desire that the images of his gods and goddesses should be sculptured beautifully; but he will not easily tolerate any glaring departure from the rules laid down authoritatively in his Sāstras. Sankarāchārya: Bronze: Kāladı. Sāradādēvī: Bronze: Maladı, inter D 3 . S. 3: 361 192</p>
+<p>VIII.</p>
+<p>If one studies the sculpture of India from the historic point of view, he cannot Characteristic fail to notice that there have been features of the sculptures different stages in the evolution various periods.</p>
+<p>of the art here as elsewhere. be able to assign a given piece of sculpture to the particular stage of its evolution, it is necessary to know with some amount of accuracy the various peculiarities of the earlier and later sculptures. All the earlier specimens of sculpture are in general free from the cramping influence of artificial rules, and are notably realistic; a desire on the part of the artist to copy nature as faithfully as possible, is plainly visible in his work. In his human studies, the bust, though fully formed, is not stiff and severe in its contours as in the later specimens. As in later workmanship, the chest does not end abruptly, and the abdomen begins making sharp angles with the former. There is a gentle merging in of the one into the other without any marked line of demarcation between them; the outline of the whole of the body is like two gently curved brackets placed at a little distance from each other with their concave opening side turned outwards and resembles more or less the outline of the face of a cow. Whereas, in later sculptures, mathbf{E} we see the outline of the body to be the outline of the thistle flower; the lower circular portion represents the abdomen beginning abruptly and with a severe and unpleasant angle at both sides from where the thorax ends. In the earlier faces, the nose is rather short and the lips are somewhat thicker than in the later ones. The eyes are less artificial in that they are not disproportionately long. The face itself is noticeably round in outline in the earlier art, while it is oval in the later specimens of sculpture ; and the chin is invariably shown somewhat prominently, although it is really smaller in proportion than what is demanded by accurate art. In the later sculpture, the nose is simply a long triangular pyramid attached by one of its sides to the face with the apex turned upwards. It is so awkwardly attached to the face that it is alone enough to mark off the sculpture to be quite modern. The sharp upper edge running throughout the length of the nose, the acutely pointed tip at one of the junctions of three edges in the clear-cut tetrahedron making up the nose. the broad wings and the single point at which the nose ends at the top, are all very peculiar to the works of the later period. The limbs are also sculptured with severe and abrupt outlines; for example, the muscles of the upper part of the chest in male figures are so modelled as to protrude in relief with their margins rising abruptly from the general surface of the chest. The folds in the abdomen are also worked out in a very artificial manner which is at once stiff and unpleasing in effect.</p>
+<p>In the early sculptures the arrangement of the drapery is very effective and natural. The folds and creases are delicately worked out and the dress is shown to flow freely down the sides and on the person of the figures which it clothes. One cannot deny that there is a certain amount of conventionality in the arrangement of the folds even in the early sculptures; but the conventional mode of the formation and disposal of the folds in the specimens of later workmanship is very strikingly artificial. In the later sculptures, the heavy central folds of the under-garment descend in a sharp conical form down to the ankles, the lower part ending in a point which protrudes somewhat forward. The smaller folds are represented as running across the thighs and the forelegs, and are marked by a couple of deep-cut equi-distant lines slightly curved from above to indicate their descent downwards. On each side of the figure there flows down a portion of the end of another cloth worn as a girdle, which end spreads out in the form of a fan (see the figs. on Pl. XXXV and LV.) The lines representing the minor folds in the drapery of the figures of the mediæval period are less artificial and less unpleasant in effect than those of a still later period.</p>
+<p>Viewing broadly the conditions and characteristics of Hindu sculpture, it may well be said that there are four different schools representing four different regions of India. The first comprises what Mr. V. A. Smith calls the Mathura school. The second school is represented by the sculptures of the early Chālukyas of Bādāmi and also by those of the Pallavas of Kanchi. All the three groups comprised within these two schools are marked by the same characteristics of simplicity and elegance combined with much natural realism. The South Indian sculptures of a later period corresponding to the re-established dominancy of the Chōlas and Pandyas are but the continuations of the Pallava style, and may therefore be classed conveniently with it. The third school of Indian sculpture is the later Chālukya-Hoysala school, which is distinguished from the other schools by its extremely florid style of ornamentation and delicate tracery in details (See Pl. C.). In this school convention naturally holds a dominant place; and we notice a striking similarity between figures representing the Bust of Chennakēšava: Stone Bělůr. same subjects, although they may be found in different and distant parts of the country; the same kinds of ornamentation, clothing, head-gear, posture and grouping may be observed in the same subjects in a uniform manner. The fourth school, which resembles closely the third in respect of ornamentation and grouping, is chiefly represented by the sculptures of Bengal, Assam and Orissa. It is at once recognised by the human figures therein possessing round faces, in which are set two oblique eyes, a broad forehead, a pair of thin lips and a small chin (see figures 2, Pl. LXXII and 2, Pl. XCIII).* To these may be added the improved modern sculptures in marble found in the Bombay Presidency and elsewhere, and also the new characterless sculptures of the Madras Presidency. They are, however, of a miscellaneous character and are too incongruous to form anything like a school. All the images, the photographs of which are reproduced in this volume, are assignable to one or other of the first three schools above mentioned, the Bengal, Assam and Orissa school<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">7</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">8</a></sup></p>
+<p>It is an interesting phenomenon to note that there are vicissitudes in what may be called the fortune of images as Vicissitudes in the history of objects of worship. As time passes gods.</p>
+<p>on certain images somehow cease to be popular and their worship is eventually discarded.</p>
+<p>Similarly, the contrary process also takes place and images unknown to religious fame become quite famous. New images are often set up, and in time they too become popular and</p>
+<p>The three important goddess-images of famous. earlier times (from the 5th to the 9th Century A.D.) are seen to be those of Šri, Durgā and Jyeshtha. Of these the two first are still popular: but the last one is almost completely forgotten as an object of worship. That Jveshtha was once an important goddess is evidenced by the fact that in the Bodhayana-grihya-sūtras a whole chapter is devoted to the description of the worship of this goddess, and that the Śrīvaishnava Saint, Tondar-adippodi, complains in one of his Tamil hymns that people were in his days wasting their upon</p>
+<p>Jyēshthādēvī, ignoring veneration the Supreme God Vishnu, the greatest giver of all good</p>
+<p>The Jyeshthadevi group of three figuresgifts. a large female figure in the middle with a bull-headed male figure on the right and a good looking female figure on the left-(see Pl. CXXI), is now often thrown away as lumber in some corner of the temple compound; and, when rarely it is suffered to occupy its old place in the temple, it is left uncared for and no worship is offered to it. This is the case in S. India; in N. India also the goddess does not appear to be treated any better. She appears to be worshipped in Bengal, Orissa and certain other parts of India by low caste people under the name Sitalādēvi or the goddess of smallpox; there is an image of hers in the Bhūlēśvar temple in Bombay, and is worshipped on certain occasions by the women there.</p>
+<p>Another instance of such a vicissitude may be noticed in the case of the images of the Varāha (boar) and Nrisimha (man-lion) incarnations of Vishnu. Almost all the early temples have the figures of Varāha and Nrisimha set up in them: the Tantras and overline{A} gamas require the figure of Nrisimha to be set up to the west of the central shrine even in Siva temples. As a matter of fact an image of Kēvala or the Yōga form of Narasimha is found in a niche on the west of the central shrine or the vimāna in all old temples</p>
+<p>Separate temples built and dedicated wholly to Narasimha and Varāha in the palmy days of the Chālukyas of Bādāmi and the Pallavas of Conjeevaram. But no one hears in these days of the pratishthā of a new image of Nrisimha or Varāha anywhere. In a large number of the older temples Varāha and Nrisimha are even now worshipped, but in the South of India their popularity has very considerably waned. In the case of Nrisimha the belief in modern times has been that he, being an ugra mūrti, will, if not properly worshipped in due form, burn down villages or otherwise cause harm to the people.</p>
+<p>The worship of Kārtikēva or Viśākha is common in South India, where the god is known generally by the name of Subrahmanya. It may well be said that there is not a village in South India but does not possess a shrine for this favorite deity. To the Hindus of Northern India this god is known only in name. Nowhere in the north is he worshipped by decent people, and no Hindu sumangali (married woman) goes to a temple of Kārtikēya in Central India.</p>
+<p>Because Kārtikēya is not worshipped in North India at the present day, we cannot argue that his worship was always unknown in those regions. In fact we come across the figures of this deity in the rock temples at Elephanta and Ellora, in Orissa and certain other parts of the country. Probably Subrahmanya was regularly worshipped in Central and Northern India.</p>
+<p>Another such instance is the form of Vishnu as Yōgēśamūrti, that is, Vishņu in the yōga attitude. This figure is found in the famous temple at Badarināth on the Himalayas, and replicas of it are even now in a few places such as Śrirangam. One such replica was discovered recently at Bāgali in the Bellary district of the Madras Presidency. Otherwise the worship of this form is rare.</p>
+<p>The instances given are enough to show the trend of change in Hindu faith in the matter of the choice of images for popular worship.</p>
+<p>New deities and their images are also seen to come into existence from time to Creation of new</p>
+<p>This is due generally to two time. images.</p>
+<p>or three causes. One of these is the apotheosis of saints and acharyas. In S. India we find in various temples many images representing Saiva and Vaishnava saints who are known to history as having been great centres of light and leading in their respective faiths. For instance. Siruttondar was a contemporary of the Pallava king Narasimhavarman, having in fact been one of his generals. Tirujñānasambandha and Vāgiśa (Appar) were also contemporaries of this king. All these three are canonised and their images are seen in all such Siva temples as can lay any claim to any sort of importance in the Tamil land. Similarly, there are images of historical Vaishnava saints enshrined in numerous Vishnu temples in South India. Moreover, temples and shrines are erected for āchāryas like Śańkara and Rāmānuja, and for other minor qurus also like Vēdāntadēśika and Manavālamāmuni. In the bed of the river Bhimā near Pandharipūr is the pretty temple of the famous sage and devotee Pundalik, to whom god Krishna appeared at that place in the form of Purandhara Vitthala or Pundalika-Varada response to his prayers. Images like these are more or less of local interest in most cases, and not found in the common pantheon of the Hindus. The S. Indian Saiva and Vaishnava saints may be said to be practically unknown in N. India, and the Santa-sangha of N. India is indeed little understood in S. India.</p>
+<p>The fanciful rendering of the names of certain important places has sometimes given rise to a new god and his image. For instance, Kānchipura is known to ancient Tamil literature under the name of Kachchi. There is now a temple in Conjeevaram dedicated to Siva as Kachchiyappēśvara, which<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">9</a></sup> name is Sanskritised into Kachchhapēśvara.</p>
+<p>The literal meaning of the correct Tamil form of the name of the god is the 'god Kachchiyappa' or ' the İśvara set up by Kachchiyappa.' But kachchhapa is the Sanskrit word for the tortoise; and Kachchhapēśvara, the Lord of the Tortoise, must be Śiva as worshipped by Vishnu in his Kūrmāvatāra or tortoise-incarnation. This linguistic fancifulness has been perpetuated in sculpture, and an image embodying this fancy is set up under a tree in the prākāra of the temple (See Pl. D.). This newcomer into this ancient temple is, however, entirely forgotten, and even the pbar{u}jbar{a}ris in the temple are not able to say what that piece of sculpture really represents.</p>
+<p>A similar occurrence may be seen in relation to the names Chidambarēśvara and Chītsabhēśa. These names have also come into vogue as the result of the Sanskritisation of a distinctly Tamil word. The old name of the place in which the temple of this god now stands was Tillai or Tillai-vanam. In Tillaivanam, there was evidently a temple of small proportions, called Chirrambalam or the small temple. When the god of this temple became the family deity of the Chola kings, the temple began to receive much royal consideration. Gradually 'the small temple 'grew in size by the addition, by successive kings, of prakaras and gopuras, mandapas and tanks, and so on; still it retained the old name of Chirrambalam.</p>
+<p>It is in fact praised in song as Chirrambalam by Tirujñānasambandha and Appar and also by the much later Sundaramūrti. The popular pronunciation of this word Chirrambalam is generally as Chittambalam; and this became guite easily Sanskritised in form into Chidambaram, which again was paraphrased as Chidākāśa. Therefore the Linga worshipped in this temple is conceived to represent the element bar{a}kbar{a}dot{s}a or ether. There is yet another modification which Chirrambalam underwent in the hands of such Sanskritisers of Tamil names, and that is into the form Chitsabhā. The origin of this form is easily made out, if the previous modification of the name is borne in mind. The word ambalam in Tamil means a hall which is translatable in Sanskrit as sabhā. Thus arose Chitsabhā, and the god therein became Chitsabhēśa, that is, the Lord of the Mindhall. Thus the two names Chidambareśvara and Chitsabhēśa came into existence; thus also must have arisen the association of the sphatika-linga of the temple with these names.</p>
+<p>Sectarian prejudice has often created new images. A very good example of this may be seen Trimutti with Vishnu as the central figure : Stone: Nāgaļāpuram. Trimurti with Siva as the central figure : Stone : Tiruvottiyur. in the creation of Śarabhamūrti as a manifestation of Siva, considered to have taken place with a view to curb the ferocity of Narasimha, the man-lion incarnation of Vishnu. This avatāra of Śiva, if we may so call it, is a curious combination of man. bird and beast. (See Pl. E.)</p>
+<p>Another example of this tendency is seen in the case of what is known as Ekapādamūrti.</p>
+<p>This is an image of Siva represented as the chief deity having on either side the figures of Vishnu and Brahmā projecting from him. This group is meant to symbolise the idea that the Supreme God of the Universe is Siva and that from Him have evolved both Vishnu and Brahmā. In opposition evidently to this Saiva view, and with an equally strong Paurānic authority on their side, the Vaishnavas have similarly represented the Supreme God as Vishnu with Brahmā and Śiva proceeding from Him. (See Pl. F).</p>
+<p>Often in the Purānas Śiva is said to have paid homage to Vishnu and equally often is Vishnu said to have paid homage to Siva. An interesting instance is the story of Vishnu offering redemption to Śiva from the sin of Brahmahatyā or Brāhminkilling. A similar Saiva instance is the story of Siva being pleased with the devotion of Vishnu and bestowing on him in appreciation of that devotion the discus or the chakra. Images representing these events are found in more than one temple: the image of Siva as Vishnvanugrahamūrti, that is. as Siva, pleased with Vishnu and presenting to him the chakra, may be seen in the sculptures of the Kailāsanāthasvāmin temple at Kāñchi.</p>
+<p>It may be seen that the Trivikramāvatāra of Vishnu is sculptured, with the same details, and the same group- Universality of the rules of Taning of the members constituting tras and Agamas.</p>
+<p>the theme, whether the image happens to be found in Madras in the South, in Bombay in the West or in Bengal in the North- East. The only difference observable in the images belonging to the various parts of the country is in the outline of the features and the details of ornamentation. The Brihat Samhita-</p>
+<p>Varāhamihira says :- dēśānurūpabhūshanavēshālankāra-mūrtibhih kāryā pratimā lakshanayuktā sannihitā vriddhidā bhavati.</p>
+<p>This means that the ornamentation and clothing and beautification of the images should be worked out in accordance with the usage in the country in which the images are made. Images made according to the rules laid down in the Sāstras, when set up in the neighbourhood, bestow prosperity and progress. It is thus required that the outline of the faces and features and the details of clothing and ornamentation should be made to vary from place to place according to local usage. In other respects no variation was allowed or encouraged. It cannot be seen that there has been in any part of India any new canon of art other than the rules prescribed in the overline{A} gamas and the Tantras. From the uniformity observable everywhere throughout India in the arrangement, say, of the individual figures belonging to a subject, it is clear that the rules laid down in the overline{A} gamas and Tantras have had a very general application. The same rules having been obeyed everywhere in the matter of making images, it is no wonder that the same results have been produced by artists belonging to all parts of the country in so far as the art is apt to be bound down by rules.</p>
+<p>XII.</p>
+<p>In going through the descriptions of the various images, as given in this Local differenvolume, the reader will come upon ces in sculpture due to the misa few instances, in which the understanding of the descriptive sculptures of two different parts of texts.</p>
+<p>the country differ in some important details.</p>
+<p>Taking the images of the sun-god Sūrva, for example, we find that the overline{A} gamas lay down the rule that the two hands of this deity should hold two lotuses, going up to the height of the shoulders. In the sculptures of Bengal, Orissa and parts of Central India, we meet with images, wherein the hands of Sūrya are at the level of the waist, while the lotuses are made to reach the height of the shoulders. In other instances the hands themselves are invariably raised up to the level of the shoulders.</p>
+<p>This appears to be due to a difference in opinion with regard to the interpretation of certain passages in the overline{A} gamas and other allied works. In this case, it is clear that some sculptors understood the passage as referring to the hands being raised up to the shoulders, while others took it as referring to the position of the lotuses. A number of other instances in exemplification of differences in sculptures arising from differences in the interpretation of the original texts are drawn attention to in the body of this treatise.</p>
+<p>XIII.</p>
+<p>The materials recommended in the bar{a}gamas for the making of images are wood, Materials employed for mak-ing images.</p>
+<p>stone, precious gems, metals, earth and also a combination of two or more of the aforesaid materials. The precious stones enumerated in the bar{a}gamas for the purpose of making images are sphatika (crystal), padmarāga, vajra (diamonds), vaidūrya (cat's eye), vidruma (coral), pushya, and ratua (ruby). Of these, sphatika is said to be of two kinds, the sbar{u}rya-kanta and the chandrakānta. Another authority adds brick, kadi-śarkara (a preparation the chief ingredient of which is the lime-stone) and danta (ivory) to the materials noted above. Almost all the dhrūvaberas, that is, the images set up permanently in the central shrines of Indian temples, (Hindu, Bauddha or Jaina), happen to be generally made of stone. There are a few instances of such principal images being made of wood; the most famous instance is in the temple of Jagannātha of Puri. The figure of Trivikrama in the central shrine of the large Vishnu temple at Tirukköyilür, (South Arcot district, Madras Presidency), is also made of wood. Brick and mortar or kadi-śarkara images are also occasionally met with in several temples; in the famous temples at Śrirangam and Trivandram (Anantaśayanam), the main central images are understood to be of this kind. Metal is rarely employed in the making of dhruva-beras; this material is almost exclusively used for casting utsava, snapana and bali images. Instances are not unknown in which precious gems are employed as material for images. The palace of the king Theebaw of Burmah is said to have contained a large ruby image of Buddha. The temple at Chidambaram has a sphatika-linga which is about nine inches in height and has a pindikbar{a} (base) of as many inches in diameter.</p>
+<p>In regard to bronze images, it is believed by some that India could not have known the cire perdue method of making metal images earlier than about the tenth century A.D., and that India must have therefore borrowed it from Europe. That the art of casting metals in wax moulds is much older in India can be shown in more ways than one. Taking first literature, we meet in it statements like the following:-lohajatvē madhūchchhishtam agninārdrīkritantu yat vastrēņa šodhayēt sarvam dosham tuaktvā tu silpinā, which means that, if images have to be cast in metal, the wax must first be melted and poured (out of the mould) and all defects removed with cloth. (Kāranāgama, chap. 11, v. 41). Again, verse 21, chap. 34 of the Suprabhedayama runs thus :- mrinmayam yadikuryāchchēchchhūlan-tatra prakalpayēt lohajañcha viseshena madhuchchhishtena nirmitam, that is, if the image is required to be made of earth, rods (of metal or wood) must be inserted (in them); if of metals, it must first be prepared well in wax. Lastly, the fourteenth patala of the Vishnu-samhitā has this-loho sikhtamayim-archam kārayitvā mridāvritam-suvarnādīni samsodhya vidrāvyāngara-vapunah-kuśalaih karayedyatnat sampūrnam sarvato ghanam, which means that, if an image is to be made of metal, it must first be made in wax, and then coated with earth. Gold or other metals are purified and cast into (the mould) and a complete image is thus obtained by capable workmen.</p>
+<p>Secondly, there is plenty of epigraphical evidences to demonstrate that the art of metal casting was practised in South India long before the tenth century A. D. In the several inscriptions of the reigns of the Chōla kings, Rājarājadeva the great and his son, Rajendracholadeva, engraved on the central shrine of the Brihadiśvara temple at Tanjore, we meet with scores of references to images cast solid and hollow.* It is well known that the first of these kings reigned in the last quarter of the tenth century and that the<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">10</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">11</a></sup> second reigned in the beginning of the eleventh century. Hence it may be asserted without fear of contradiction that the Indians were familiar with the art of casting metals in wax moulds earlier than the tenth century. The bronze images of Mahishāsura-marddanī, Šakti, Ganēśa and Nandi portrayed on the plate preceding page 241, in the Annual of the Director-General of Archæology for India for 1902-3, are considered to be as old as the beginning of the 8th century. All these instances bear out well the statement that the art of metal casting is an old one in India and is evidently indigenous.</p>
+<p>XIV.</p>
+<p>The images in the central shrines, the dhruvabēras, whether made of stone or Images werepainted of old mortar, are in these days covered with appropriate with oil and made to look black. colours.</p>
+<p>At what period in the history of image worship this practice of smearing the images with oil came into existence, it is difficult to say; but there is not the slightest doubt that it is comparatively a recent practice. The dhruva-beras, the kautuka-beras and the utsava-beras are, according to the Agamas, not to be bathed in water. For this purpose of offering the bath the snapana-bera is particularly intended; and the bathings are prescribed in the overline{A} gamas to these images alone. In the earlier and the mediaval times, the dhruvabbar{e}ras used to be covered with a thin coat of stucco. which was painted afterwards with the colour appropriate with each god. Hence it is that we are told, in the descriptions of images, that the colour of this or that image is black or blue or red and so on. Even now there may be found a few temples in which the dhruva-beras have still the old paint on them; for instance, the Varāhasvāmin cave at Mahābalipuram contains, in its central shrine, the painted figures of Varāha and his consort. There are traces of paint to be seen on several images in the caves of Ellora and Ajanta.</p>
+<p>The rules regarding the colouring of images are applicable to mural and other paintings also. The Hindus were employing canvas for painting purposes from very early times. It is distinctly mentioned in Sanskrit works of authority that walls and cloths afford the surfaces on which chitrābhāsa images are to be painted—patē bhittau cha uõ likhyan chitrābhāsa-ihochyatē, (Suprabhēdbar{a}gama). Elaborate instructions are given for the preparation of the surface of the cloth intended to be painted upon, as also for the preparation of colours. The very name chitrābhāsa applied for painting is suggestive of the fact that the principles of light and shade also were well understood pretty early by the Indians. This word chitrābhāsa means that which resembles a chitra or solid natural image. The appearance of solidity comes to a picture painted on a flat surface only when light and shade are properly disposed in the picture. From the several instances of ancient painting found in India, it is easy to form an estimate regarding the great progress made by the Indians in the art of painting in the early times. The frescos of Ajanta and several wall paintings in the temples on the Malabar coast of the Madras Presidency, which latter have not as vet attracted the attention of scholars, disclose a notable advance made in India in this difficult art of painting.</p>
+<p>In sculpturing such objects as the air and water, certain conventional devices are employed. Air, for instance, is shown by lines resembling the outlines of a cumulus of clouds, (See Pls. XLIX and LXXXIV); and water is represented by a number of wavy lines, between which are worked out the buds, the half-blown and the full-blown flowers and the leaves of the lotus, and such aquatic animals as the fish and the tortoise and</p>
+<p>(See Pl. LII and Pl. CX). crocodiles.</p>
+<p>The device by which fire is indicated in sculptures is described elsewhere (see page 7). Mountains are shown by a number of boulders piled one upon another, (See Pls. LXV and LXVI): trees are generally shown as in nature in all schools of sculpture, (See Pl. IV), except the Chālukva- Hoysala school, wherein they are worked out in an and conventional ornamental manner, (See Pl. LIII). Celestial beings are distinguished from human beings by being sculptured as flying in the air. (See Pls. XXX and XXXI).</p>
+<p>XVI.</p>
+<p>The Sanskrit authorities relied upon in this work are mainly the overline{A} gamas, the The Sanskrit</p>
+<p>Purānas, and the early Vēdic and authorities relied upon in this</p>
+<p>Upanishadic writings. The overline{A}qawork.</p>
+<p>mas and the Tantras do not appear to have received much attention from modern scholars. Many of them are probably not older than the fifth or sixth century A. D., and some may be even later than that. The Kbar{a}mikbar{a}gama. among the Śaivāgamas, is perhaps the oldest. In the Uttara-Kāranāgama, we find it laid down that, on the seventh day of the mahotsava of Siva, the impalement of the Jainas, said to have been carried out at the instance of Tirujñānasambandha, ought to be celebrated; even now the name of that day's utsava is given as the 'impalement of the Jainas' and is celebrated in Madura, the historical scene of its occurrence. When an event of this description, associated with the life of this Saiva saint, is found mentioned in the Karanagama, need we say that it must be a work belonging to a time later than the time of Tiruiñanasamhandha? And he is understood to have lived in the middle of the seventh century, A. D.</p>
+<p>Again, in many of the other Saivagamas, as in this, we are told that the Dravida-vedas are to be recited in temples as a part of the service in the temple; by Drāvida-vēdas, the Dēvāram hymns composed by Tirujñānasambandha, Vāgīśa (Appar), and Sundaraműrti, are meant. It is known that the last of them lived not earlier than the middle of the ninth century. Consequently the majority of the Saivagamas have to be looked upon as being later than the ninth century. Several of the words employed in them in describing the ragas used in the singing of the Dravida-vedas, belong to the Tamil language.</p>
+<p>The prose recension of the Vaikhansagama is perhaps the oldest among the overline{A} gamas of the Vaishnavas. The same work is also in verse; and this is distinctly of a later date. This latter version requires the Drāvida-vēdas, that is, the Prabandhas of the Śrivaishnavas, to be sung in front of divine processions during festivals, while the Sanskrit Vēdas are to be recited at the end of the procession; in fact both the elements of this rule are observed among the Śrīvaishnavas even at the present day. The age of the Álvārs, or the Śrivaishnava saints, has been fairly satisfactorily established to be between the beginning of the 8th and the end of the 9th century of the Christian era. When we meet with a reference to the works of these overline{A} lyars, as the Dravida-velas, there is nothing to prevent us from concluding that the Vaikhānasāgama, as it is in verse, is certainly not older than the 9th century, A.D.</p>
+<p>We have another collection of Samhitās called the Pāncharātra Ágama. This also belongs to the Vaishnavas, and is said to comprise as many as 108 samhitās. Many of these are not forthcoming and are perhaps lost. A very large number out of the extant samhitās are quite modern. For instance, the Isvara-samhitā mentions the saint Sathakopa and the acharya Ramanuja, who lived about 800 and 1000 A.D. respectively. Similarly the Brihad-brahma-samhitā also mentions Rāmā-</p>
+<p>The samhitās that mention this great nuja. Vaishnava teacher and reformer have necessarily to be later than the eleventh century after Christ.</p>
+<p>Thus it may be seen that the age of the overline{A} gamas and the Tantras is mainly between the 9th and the 12th centuries of the Christian era. But the descriptions of the images as contained in them may, nevertheless, be older than this period. It is well to bear in mind that these descriptions were most probably not invented by the authors of the overline{A} gama works under consideration, but were collected from previous authoritative sources. proof of this, it may be mentioned that Varāhamihira, who is known to have lived in the 6th century, gives descriptions of certain images, and that his descriptions are not in any way different from those found in these later overline{A} gama works. The rules for the making of the images must have indeed been formulated at a much earlier time, and must have long remained unwritten. Varāhamihira, in his Brihat-Samhitā, mentions a certain Nagnajit as the author of a treatise on Silpa-sbar{a}stra, in which the rule is laid down that the face of an image should be fourteen angulas in length. A figure with this measurement for the length of the face Varāhamihira calls a Drāvida figure. (According to Varāhamihira the length and breadth of a human face should be the same, that is, twelve angulas). The author, Nagnajit, quoted by Varāhamihira, must certainly be older than the middle of the sixth century A.D.: the quotation also incidentally informs us that Nagnajit was possibly a Drāvidian author on Śilpa-śāstra, and indicates the existence of a school of sculpture in South India then. Varāhamihira refers also to another ancient author, Vasishtha.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0051.jpg" alt="Page 51 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 51.</strong> Page 51 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0052.jpg" alt="Page 52 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 52.</strong> Page 52 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0079.jpg" alt="Page 79 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 79.</strong> Page 79 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0080.jpg" alt="Page 80 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 80.</strong> Page 80 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0085.jpg" alt="Page 85 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 85.</strong> Page 85 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0086.jpg" alt="Page 86 of the scan: a picture, a plate or a page with little text." loading="lazy" width="697" height="960">
+<figcaption><strong>Scan page 86.</strong> Page 86 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0087.jpg" alt="Page 87 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 87.</strong> Page 87 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0088.jpg" alt="Page 88 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 88.</strong> Page 88 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0095.jpg" alt="Page 95 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 95.</strong> Page 95 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0096.jpg" alt="Page 96 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 96.</strong> Page 96 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0097.jpg" alt="Page 97 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 97.</strong> Page 97 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0098.jpg" alt="Page 98 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 98.</strong> Page 98 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0101.jpg" alt="Page 101 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 101.</strong> Page 101 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0102.jpg" alt="Page 102 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 102.</strong> Page 102 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0103.jpg" alt="Page 103 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 103.</strong> Page 103 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0104.jpg" alt="Page 104 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 104.</strong> Page 104 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0120.jpg" alt="Page 120 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 120.</strong> Page 120 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 41–120 of the <a href="https://archive.org/details/cu31924071128825">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p43-1">
+<p>See fig. 61, on p. 110 of V. A. Smith's History of Fine Arts in India and Ceylon.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>A good or auspicious salagrama is one which has a chakra, which resembles a nbar{a}ga (cobra) reposing in a spiral; the spirals of the chakra in the salagrama should have in them delicate traceries running across them. Those salagramas which are of the size of an āmalaka fruit or smaller, are very efficacious. Sālagrāmas may be of the following colours: brownish black, green, white, red, blue, dark brown, jet-black, yellow or multicoloured. They are said to belong respectively&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>सिप ন্থি</p>
+<p>स्वाहा.</p>
+<p>[Skt.] A group of salagramas and an image of Rama made of a</p>
+<p>piece of salagrama. [To face page XI.] to Narasimha, Vāmana, Vāsudēva, Samkarshana, Dāmodara and Aniruddha, Narayana, Kshetra-Vaishnava (?), and Śrīdhara. A śālagrāma with three chakras is said to belong to Lakshmi-Narayana. Fine spiralled ones grant all the desires of the worshipper, whereas black ones would give fame (kirti); white salagramas destroy sin, and yellow ones confer sons. Salagramas of blue, etc., colours grant peace and wealth, while red bestows enjoyment (bh bar{o} g a). Even pieces of the auspicious sālagrāmas, might be worshipped. The following specimens must be avoided: badly mutilated, and rough surfaced ones, those having a large number of holes or pits, or scarred with many lines, porous, unusually large sized, those having too many spirals, or having only one loop in the spiral (?), big mouthed or large spiralled, down-looking and burnt ones, very red ones, ill looking ones, and those with a number of chakras in a line; worshipping these brings only misery to the worshipper.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>ध्रुवं तु प्रामरक्षार्थमर्चनार्थं तु कौतुकम् । स्नानार्थं स्नपनं प्रोक्तं बल्यर्थ बलिबेरकम् ॥ उत्सवं चोत्सवार्थं च पञ्चबेराः प्रकल्पिताः ।</p>
+<p>(भग्रप्रोक्तवैखानसागमे) mathbf{C}&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>अज्ञानां साक्षाद्धगवत्पुजायाः कत्त्रैमशक्यत्वेन प्रतिमायामेव कर्तव्य- त्वात्तदर्श्व प्रतिमा निर्मातव्या । Chhalāri's commentary on Madhvācharva's Tantra-sāra.</p>
+<p>† शिवमात्मनि पश्यन्ति प्रतिमासु न योगिनः । अज्ञानां भावनार्थाय प्रतिमाः परिकल्पिताः ।&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>पाषाणलोहमणिमृन्मयविष्रहेषु पूजा पुनर्जननभोगकरी मुमुक्षोः । तस्माद्यतिस्स्वहृदयार्चनमेव कुर्याद्वाह्यार्चनं परिहरेदपुनर्भवाय ॥&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>being referred to only very occasionally.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>We are informed by Mr. Abanindranath Tagore that this sort of face is known in Bengal as of the pbar{a}n type (See Mod. Review for March, 1914, p. 261).&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Vishnu bathing Kachchhapēśvara: Stone: Conjeevaram. [To face page 43.]&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>elundaruluvitta&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>‘ ahanam ·āga</p>
+<p>Chandeśvara-prasādadevar,' that is, the god Chandesvara-prasada-deva cast solid and set up; (S. I. I. Vol. II, p. 134). 'ghana-pollal-āgachcheyda rishabham', a bull cast hollow, (S. I. I. Vol. II. page 178).&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="addenda-and-corrigenda.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ADDENDA AND CORRIGENDA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ADDENDA AND CORRIGENDA
+</div>
+</div>
+</a>
+<a href="description-of-terms.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. DESCRIPTION OF TERMS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. DESCRIPTION OF TERMS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

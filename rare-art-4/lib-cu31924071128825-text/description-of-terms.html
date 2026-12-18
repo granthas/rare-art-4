@@ -1,0 +1,734 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-art-4/rare-art-4/lib-cu31924071128825-text/description-of-terms.html">
+<link rel="prev" href="general-introduction.html">
+<link rel="next" href="ganapati.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=edcc09114b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. DESCRIPTION OF TERMS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-description-of-terms" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. DESCRIPTION OF TERMS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Elements of Hindu Iconography (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-hindu-iconography.html" class="md-nav__link">
+<span class="md-ellipsis">
+ELEMENTS OF HINDU ICONOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-and-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA AND CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. DESCRIPTION OF TERMS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="description-of-terms.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. DESCRIPTION OF TERMS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-description-of-terms" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DESCRIPTION OF TERMS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ganapati.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. GANAPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dasavataras-of-vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DASAVATARAS OF VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaturvimsati-murtayah.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHATURVIMSATI-MURTAYAH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minor-avataras-and-manifestation-of-vishnu.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MINOR AVATARAS AND MANIFESTATION OF VISHNU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="garuda-and-ayudha-purushas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. GARUDA AND AYUDHA-PURUSHAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-description-of-terms" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DESCRIPTION OF TERMS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-description-of-terms">Chapter 1: DESCRIPTION OF TERMS<a class="headerlink" href="#chapter-1-description-of-terms" title="Permanent link">&para;</a></h1>
+<h2 id="11-description-of-terms">1.1 DESCRIPTION OF TERMS<a class="headerlink" href="#11-description-of-terms" title="Permanent link">&para;</a></h2>
+<p>DESCRIPTION OF TERMS. AN EXPLANATORY DESCRIPTION OF THE TECHNICAL TERMS EMPLOYED</p>
+<p>IN THE WORK. THE explanation of a number of technical terms which are usually employed in the description of images may well precede their systematic description. These terms relate first to the objects which images of Hindu Gods are shown to bear in their hands, such as weapons, musical instruments, animals, birds, etc.; secondly, to the various attitudes in which the hands of images are shown; thirdly, to the postures which the bodies of the images are made to assume; and lastly, to the costume, ornaments and head-gear in which they are represented. The most important among the weapons are :---</p>
+<p>Śańkha</p>
+<p>Khētaka</p>
+<p>Khatvānga</p>
+<p>Ankuśa</p>
+<p>Chakra</p>
+<p>Dhanus</p>
+<p>Tanka</p>
+<p>Pāśa</p>
+<p>Vaira</p>
+<p>Gada</p>
+<p>Bāna</p>
+<p>Agni</p>
+<p>Śakti</p>
+<p>Śūla</p>
+<p>Paraśu</p>
+<p>Khadga</p>
+<p>Hala</p>
+<p>Musála</p>
+<p>The sculpturing of the several objects shown in the hands of Hindu images differs from place to place; sometimes they are not alike even in the</p>
+<p>The simple, yet striking, representasame place. tions of these in the early Chālukya, Pallava, and other styles of sculpture are no less artistic than the minute and elaborate carvings of the later Chālukya-Hoysala school.</p>
+<p>In the detailed description of these objects given below, only their important variations are noticed.</p>
+<p>Of these weapons dot{s}ankha, chakra and qadbar{a} are peculiar to Vishnu. In rare instances, the images of that deity are found carrying other weapons also, and this feature is noticeable in the Weapons.</p>
+<p>representations of several of Vishnu's avatāras; for instance, in images representing the Trivikramāvatāra, the image is shown to carry, in addition to the three weapons mentioned above, the dhanus, the bāna, the khadga and the khētaka. But paraśu, khatvānga, śūla and agni are generally associated with Siva, while ankusa and pasa are held by Ganēśa, Sarasvatī and other deities. Śakti, vajra and tanka are Subrahmanya's characteristic weapons. Musala and hala are found in association with Balarāma, Vārāhī and a few other deities. These are all briefly described in the order in which they have been mentioned above.</p>
+<p>Sankha is the ordinary chank shell which is almost always found in one of the hands of the images of Vishnu. The sankha of Vishnu is known by the name of Pāñchajanya, being supposed to have been derived from the body of the asura named Pañchajana. It is declared to have been employed by Vishnu in war; by the blowing of this powerful conch-shell, he often struck terror into the hearts of his enemies. The conch represented in sculptures is either a plain conch. held in the hand with all the five fingers by its open end (Pl. I, fig. 1), or an ornamented one, having its head or spiral-top covered with a decorative metal cap, surmounted by the head of a mythical lion, and having a cloth tied round it so that portions of it may hang on either side (Pl. I, fig. 2). There are also tassels of pearls hanging on the sides. Curiously enough a sankha of this description is shown so as to be held between the first two fingers, which is indeed a difficult task to perform. In a few instances, attached to the lower end of the sankha, there is a thick jewelled ribbon which is made to serve as a handle. (Pl. I, fig. 3). Sometimes this ornamental variety of sankha is shown with jvbar{a}lbar{a}s or flames of fire on the top and the sides.</p>
+<p>Chakra is also a characteristically Vaishnava weapon. It is also carried by Durgā, who is said to be the sister and as such the female form of Vishnu. It is shown in sculptures in two different forms. In the first variety, it is shaped like the wheel of a cart, with spokes, nave and all, and is meant to be grasped by the rim. But in the other form, it is highly ornamented, the spokes are made to resemble the petals of a lotus so that the internal parts appear like a full blown lotus in the tout ensemble (Pl. I, fig. 4). As in the case of the sankha, the chakra also has ornamentations on the top and sides and a jewelled ribbon running around it (Pl. I, fig. 5). It is in some cases held in the hand by means of this ribbon, and in other cases between the first two fingers. It is a weapon resembling the modern quoit and must have been used as a missile to be thrown against the enemy to cut him through and kill him.</p>
+<p>Gadbar{a} is the ordinary Indian club. It is held in the hand by the images with all the five fingers. In some cases, however, one of the hands of the image is placed upon the top of the qadbar{a} which rests on the floor. In the earlier sculptures, its representation is always plain; it has a tapering</p>
+<p>1. 1.0. top and a stout bottom (Pl. I, fig. 6). In comparatively later instances, it is more or less elaborately ornamented (Pl. I, figs. 7 and 8).</p>
+<p>It is a weapon meant to strike the enemy at close quarters and does not therefore leave the hand of its owner.</p>
+<p>Khadga is a sword, long or short, and is used along with a khētaka or shield made of wood or hide. The khadqa is either single-edged or double-edged and has a handle which is not different from the handle of swords seen in the pictures of the Crusaders and the early kings of Europe (Pl. I, figs. 9 and 10). Khētaka is either circular or quadrangular and has a handle at the back, by which it is held (Pl. I, fig. 11). Sometimes there are curious emblems and devices depicted on the face of the khbar{e}taka (Pl. I, fig. 12).</p>
+<p>Musala is the name of the Indian wooden pestle, which is an ordinary cylindrical rod of hard wood. It is quite capable of being used as an offensive weapon. There is no scope for the introduction of various shapes in relation to this plain weapon, and consequently it has remained unaltered in its form from early times (Pl. II, fig. 1).</p>
+<p>Dhanus is the bow. It has three different shapes. The first is like an arc of a circle, with the ends joined by a string or thong taking the place of the chord (Pl. II, fig. 2). In the second variety, it has three bends, the top and bottom bends being smaller and turned in a direction opposite to that of the middle bend which is the larger one (Pl. II, fig. 3). The third variety has five bends and belongs to a much later period in the evolution of this weapon (Pl. II, fig. 4).</p>
+<p>Bana or the arrow is so represented as to appear to be made of wood, and is tipped with a metallic point, its tail-end having a few feathers stuck in it (Pl. II, fig. 5). The arrows are put into a quiver slung on the back. An arrow is extracted from it for use with the aid of the fore-finger and the middle-finger.</p>
+<p>Paraśu is the battle axe. The earlier specimens of this are light and graceful. The paraśu of the archaic type consists of a steel blade which is fitted on a turned, light, wooden handle. The handle is sometimes fixed in a ring which is attached to the blade of the axe.</p>
+<p>Sometimes. however, the blade is fixed in a hole bored in the handle (Pl. II, fig. 6). The later forms consist of a heavy club, closely resembling the gadbar{a}, into which the head of the paraśu is fitted. The blade is disproportionately small in these later forms (Pl. II, fig. 7), but is of proper proportion in the earlier types.</p>
+<p>T.A.G</p>
+<p>Hala.</p>
+<p>This is the ordinary Indian plough. probably extemporised as a weapon of war (Pl. II, fig. 8).</p>
+<p>Khatvānga is a curious sort of club, made up of the bone of the forearm or the leg, to the end of which a human skull is attached through its foramen. (Pl. II, fig. 9). From this description it must be clear that this peculiar weapon comes from very remote antiquity. In the ornate style of the later Chālukya-Hoysalas, the osseous shaft of this old weapon is dispensed with and a well-turned wooden handle is substituted in its place (see Pl. II, fig. 10).</p>
+<p>Tanka. The small chisel used by the stonemason is called the tanka. Its shape, as found in sculptures, is given in Pl. II, fig. 11.</p>
+<p>Agni. This is represented in two varieties according as it is used as a weapon of war or employed for the purpose of making offerings. the first case agni is represented as in Pl. II. figs. 12 and 13; and this form of agni is commonly met with in the hands of Siva. Agni used for the purposes of religious offerings is sculptured as in Pl. II, fig. 14.</p>
+<p>Sulta is the trident which is the favourite weapon of Siva. It is represented in many forms; and the essential feature of all these is the triple metal pike ending in sharp points and mounted upon a long wooden handle (Pl. III, figs. 1 and 2).</p>
+<p>Ankuśa or the elephant goad is a weapon consisting of a sharp metal hook attached to a wooden handle (Pl. III, figs. 3 and 4).</p>
+<p>Pbar{a}dot{s}a. As the word indicates, it is a noose of ropes employed in binding the enemy's hands and legs. It is represented in scupltures as consisting of two or even three ropes made into a single or a double loop (see Pl. III, figs. 5 and 6).</p>
+<p>Vaira is the thunder-bolt. This has a long history beginning from the Buddhistic period.* In later Hindu mythology, it is shown in almost the same form which it had in earlier times.</p>
+<p>It is made up of two similar limbs, each having three claws resembling the claws of birds; and both its parts are connected together by the handle in the middle (see Pl. III, fig. 7).</p>
+<p>Śakti is the name applied to the spear. consists of a metallic piece, either quadrangular or elliptical in shape, with a socket into which a long wooden handle is fixed (see Pl. III, figs. 8 and 9).</p>
+<p>The second class of objects which are met with in the hands of the images Musical instruof gods consist of certain musical ments.</p>
+<p>instruments.<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">1</a></sup></p>
+<p>Some images, as, for instance, those of Dakshināmūrti and Sarasvatī, are shown with a vīņā held in the left hand the right hand being made to play upon it. The Damaru is another instrument generally found in the hands of the images of Siva and of his manifestations such as Bhairava. Murali, also called Vēņu is the flute peculiar to Krishna. Śankha is more properly a natural bugle than a weapon of war, and is treated as such in the representations of Vishnu. Ghantā or the bell is another musical instrument, which is generally found in the hands of Vīrabhadra and Kāli.</p>
+<p>Vbar{imath}nbar{a}. It consists of a long hollow semi-cylindrical body handle with a number of keys on its sides. From each of these keys proceeds a string or wire which is stretched over the long body of the instrument and tied at the lower end. At this lower end is a square sounding box, and to the upper end a hollow gourd is attached to serve as a resonator. It is played with the left hand by passing the fingers lightly over the strings and pressing them down a little in required positions. The right hand plucks the various strings periodically to suit the requirements of the musician (see Pl. III, figs. 18 and 11).</p>
+<p>Damaru is a small drum with a hollow body open at both ends. Over each of the open ends of this hollow body is stretched a membrane which is held in position firmly by means of a string passing to and fro over the length of the body of the drum. By pressing these strings, the tension of the membranes may be altered at will so as to produce different notes by striking thereon, or by rubbing one of the membranes with a resided</p>
+<p>Sometimes there is a string attached to the stick. middle of the body of the drum; and to the end of this string is attached a bead. By holding the drum in the middle and shaking it suitably, this string with the bead may be made to strike against the membranes alternately and produce the required sound (see Pl. III, figs. 12 and 13).</p>
+<p>Murali or Vēnu is a flute made, as its name indicates, from a thin and hollow bamboo.</p>
+<p>In a piece of bamboo, suitably chosen holes are bored in proper places. By blowing in the hole which is near to the closed end and stopping one or more of the other holes with the fingers as required, music of a very high standard of perfection is often elicited from this simple instrument (see Pl. III, fig. 14).</p>
+<p>Ghantā is the common bell (see Pl. IV, figs. 1 and 2.)</p>
+<p>There are certain other objects shown as held in the hands of the images of Hindu gods. Among these are to be found the representations of certain animals and birds. Siva is almost always shown as carrying a mriga Other objectsheld in the heads or deer, and his son Subrahmanya of images.</p>
+<p>is made to hold a kukkuta or cock in his hand. Parrots and beetles are represented as being carried in the hands of Durgā and other goddesses. The earliest known image of Siva, that on the Linga at Gudimallam, carries a ram. Later sculptures show a buck. In the case of the ram, it is held by the hind legs, with the head hanging downwards, whereas in the case of the buck though held by the hind legs, it is represented in the actual pose of "bucking" up (see Pl. III, figs. 15 and 16). We see, moreover, certain utensils in the hands of the images. The chief ones among them are the kamandalu, the sruk, the sruva, the darpana and the kapāla. The ājya-pātra, or the vessel to contain ghee is sometimes found in association with the figure of Brahmā, who is, however, more generally seen to carry a pustaka or book in one of his hands. The book is also held as an emblem by his consort Sarasvatī.</p>
+<p>Kamandalu. This is an ordinary vessel to hold water and is of different shapes. It has in some cases a spout. The earlier specimens are simple in design, though not very handsome in appearance. The later forms are more symmetrical and beautiful in design and workmanship (see Pl. IV, figs. 3, 4, 5 and 6).</p>
+<p>Sruk and sruva are two different kinds of spoons, used to take out ghee from the ghee-pot and pour it out to the sacred fire in the sacrifices. The former of these has a hemispherical bowl, while the other is shaped very much like a modern spoon. A sruk of large proportion is generally carried by the goddess Annapūrnā (see Pl. III, figs. 17, 18 and 19).</p>
+<p>Darpana means a mirror. In ancient times, when glass was either unknown or was not employed for making mirrors, highly polished metal plates of various designs were utilised to serve as mirrors. It may be remarked by the way that this old speculum industry has not yet died</p>
+<p>In a place called Āramula in out in India. Travancore, such mirrors are still manufactured; and the mirrors made by the workmen of this place are so true that they do not show distortion in reflection. Glass mirrors are not allowed to be used in temple service in Malabar, and it is not rare to find in wealthy temples in this part of the country speculum mirrors even as large as three feet by two feet. In sculptures the darpana is</p>
+<p>Fıg. 11</p>
+<p>T. A.G. either circular or oval in form, and is mounted on a well-wrought handle (see Pl. IV, fig. 7.)</p>
+<p>Kapāla denotes the human skull. It is used by Siva as a receptacle for food and drink. Later on the word came to mean the cut half of an earthen pot, and then a basin or a bowl. sculpture the kapbar{a}la occurs as a common spherical or oval bowl (see Pl. IV, fig. 8).</p>
+<p>Pustaka means a book. It is made up either of palm leaves or of paper, the latter variety being, however, comparatively modern. In older sculptures it is always a palm leaf book that is represented as being held in the hand by Brahmā and other deities (see Pl. IV, fig. 2).</p>
+<p>Akshamālā is the rosary of beads. The beads are either rudrāksha or kamalāksha in variety, and the rosary is found in the hands of Brahmā, Sarasvatī and Śiva, though rarely in association with other deities (see Pl. IV, fig. 10).</p>
+<p>Flowers, such as the padma, (lotus), and the nbar{imath}lbar{imath}tpala, (the blue lily) are to be seen in the hands of the images of goddesses in general, though more especially in the hands of the goddesses Lakshmi and Bhūmi.</p>
+<p>Figures of goddesses sculptured in company with their consorts are always represented as having only two arms. In one of their hands they hold a</p>
+<p>However, when there are two Devis, one flower. on either side of a god, the goddess on the right holds a padma, (see Pl. IV, figs. 11, 12 and 13), while the goddess on the left, holds a nbar{l}bar{o}tpala (see Pl. IV, fig. 14).</p>
+<p>We next come to the terms used in connection with the various poses in The pose of the which the hands of images are hands shown. Each pose has its own designation, and the most common hastas or hand-poses are the varada, the abhaya, the kataka, the sbar{u}chbar{iota}, the tarjani, the katyavalambita, the danda and the vismaya.</p>
+<p>There are also certain other hand-poses which are adopted during meditation and exposition. They are known by the technical name of mudrbar{a}; and those that are commonly met with are the chin-mudrā or the vyākhyānamudra, the jnana-mudra and the yaga-mudra.</p>
+<p>The varada-hasta shows the pose of the hand while conferring a boon. In this pose the palm of the left hand, with the fingers pointing downwards is exposed to the observer, either as fully opened and empty or as lightly carrying a small bolus (see Pl. V, figs. &#36;, &#36; and &#36;).</p>
+<p>Abhaya-hasta means the protection-affording hand-pose. Here the palm of the hand, with the fingers pointing upwards, is exposed as if</p>
+<p>Fig. l engaged in enquiring about the welfare of the visitor in the Hindu fashion (see Pl. V, figs. 4) 2, 5 and 6).</p>
+<p>Kataka-hasta or simha-karna is that pose of the hand wherein the tips of the fingers are loosely applied to the thumb so as to form a ring or, as somewhat poetically expressed by the latter name, so as to resemble a lion's ear (see Pl. V, figs. 7 and 8). The hands of goddesses are generally fashioned in this manner for the purpose of inserting a fresh flower every day in them. This is also the manner in which one of the hands of a standing or a reclining figure of Vishnu is fashioned.</p>
+<p>Sbar{u}chbar{i}-hasta has been misunderstood by some Sanskrit scholars to mean the hand that carries a sūchī or needle. For example, Mr. Nāgēndranātha Vāsu in giving a description of the goddess Mārīchī, as found in the Sādhanamālātantra, renders the expression vajrānkuśa-śara-sūchidhārī-dakshinakarbar{a}m as "the goddess who holds in her right hands" a vajra, a goad, an arrow and a sbar{u}chbar{iota}." But, like the tarjanbar{iota}-hasta, the sbar{u}chbar{iota}-hasta, also denotes a hand-pose, in which the projected forefinger points to an object below (see Pl. V, fig. 9), whereas in the tarjani-hasta the forefinger has to point upwards, as if the owner of the hand is warning or scolding another (see Pl. V, figs. 10).</p>
+<p>Katyavalambita-hasta. In this the arm is let down so as to hang by the side of the body, and the hand is made to rest on the loin, indicating thus a posture of ease (see Pl. V, fig. 11).</p>
+<p>Danda-hasta and gaja-hasta are terms which have misled scholars, some of whom have understood them to mean a hand that carries a staff. Literally, the word danda-hasta may have such a meaning, but in Sanskrit iconographic works, it is used to denote the arm and hand thrown forward and held straight like a stick or like the trunk of an elephant (see Pl. V, fig. 12).</p>
+<p>Añjali-hasta. In this hand-pose the palms of the hands are kept close to each other and the folded-hands are made to rest on the chest</p>
+<p>This hand-pose is indicative of worship and prayerfulness (see the picture of Hanuman given elsewhere).</p>
+<p>Vismaya-hasta indicates astonishment and wonder. In this pose the fore-arm is held up with the fingers of the hand pointing up and the palm turned away from the observer (see Pl. V, figs. 13 and 14).</p>
+<p>Among the mudras, in the chin-mudrā, the tips of the thumb and the forefinger are made to touch each other, so as to form a circle, the other fingers being kept open. The palm of the hand is made to face the front. This is the mudrbar{a} adopted when an explanation or exposition is being given; hence it is also called vyākhyāna-mudrā and sandarśanamudrā (see Pl. V, fig. 15).</p>
+<p>In the jbar{n}ana-mudra, the tips of the middle finger and of the thumb are joined together and held near the heart, with the palm of the hand turned towards the heart (see Pl. V, fig. 16).</p>
+<p>In the y bar{o} qa-mudrā, the palm of the right hand is placed in that of the left hand and both together are laid on the crossed legs of the seated image (see Pl. V, fig. 17).</p>
+<p>Sitting Postures and Seats.—The Science of Yoga describes various postures of sitting, as suitable for meditation and mental concentration. These sitting postures are technically known by the name of asanas; and the kurmasana, the padmasana, the bhadrāsana, the utkutikāsana and the makarāsana, are some of the varieties thereof. A few of them occur in sculpture, as well.</p>
+<p>The names of some of these sitting postures have been interpreted to mean particular forms of seats, owing to the ambiguity of the word āsana, and such seats have been worked out in sculpture; as instances the kbar{u}rmbar{a}sana, the makarāsana and the padmāsana may be noted.*<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">2</a></sup></p>
+<p>In the padmāsana the two legs are kept crossed so that the feet are brought to rest upon the thighs (see Pl. V, fig. 17). In the kbar{u}rmbar{a}sana, the legs are crossed so as to make the heels come under the gluteals, while the virāsana requires the left foot to rest upon the right thigh and the left thigh upon the right foot. In the bhadrāsana the legs are crossed as in the kbar{u}rmbar{a}sana, and the right and the left big toes are caught hold of by the right and the left hands respectively. In the simhbar{a}sana the legs are crossed as in the kbar{u}rmbar{a}sana; and the palms of the hands, with the fingers kept stretched out, rest supinely upon the thigh, while the mouth is kept open and the eyes are fixed upon the tip of the nose.*<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">3</a></sup> " officients</p>
+<p>Besides the above āsanas there are some others. also assumed by the images, such as the alidhasana and utkuțikāsana. Of these, the ālīdhāsana is defined as a particular attitude adopted while shooting, the right knee being thrown to the front and the left leg retracted. This attitude is assumed by Siva as Tripurāntaka while destroying the three cities, and also by the goddess Marichi.* The Utkutikāsana is a peculiar posture in which the person sits with his heels kept close to the bottom and with the back slightly curved (see the figure of Kevala Narasimha elsewhere).</p>
+<p>The word āsana means also a seat or a pedestal. In this sense pbar{t}tha is often used as its synonym. Descriptions of some material āsanas of this kind are met with in Sańskrit works treating of the make-up of images. Suprabhēdāgama mentions five different kinds of āsanas, namely, anantāsana, simhāsana, yogāsana, padmāsana and vimalā-</p>
+<p>According to Chandrajũāna, anantāsāna is sana. a triangular seat, simhāsana rectangular, vimalāsana hexagonal, yōgāsana octagonal, and padmāsana</p>
+<p>The same Suprabhēdāgama adds that circular. anantāsana should be used as the seat for the image<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">4</a></sup> when it has to witness amusements, simhāsana when it has to be bathed, yogāsana during invocation, padmāsana during the conduct of worship, and vimalāsana when the offerings are offered. The height of the padmāsana consists, according to the same work, of sixteen parts, of which two form the thickness of the lowest layer, five make up the lower lotus, two the intervening neck, and four the upper lotus and two more the uppermost layer (see Pl. VI, figs. 1 and 5).</p>
+<p>Padmāsana should always be circular or oval, but never rectangular. In the absence of authoritative information as to its length and breadth, it is left to the sculptor to choose them so as to suit his purpose. Bhadrapitha is another seat, the height whereof is also divided into sixteen parts, of which one forms the thickness of the upāna or the basal layer, four of the jagati or the next higher layer, three of the kumuda, one of the pattika, three of the kantha, one of the second pattika, two of the broader mahāpattika and one of the ghritavāri the topmost layer (see Pl. VI, fig. 6). Bhadrapitha may be either circular or rectangular. A description of the wooden seat known as kūrmāsana is given in the Tamil work called Śaivasamaya-neri. The timber used for making this seat is the iluppai, karungāli (ebony) or bilva (bael). The kūrmāsana must have the oval shape proper for a mirror (Pl. IV, fig. 7). The height of it has to be four angulas, its breadth twelve, and it should be provided with the face and feet of a tortoise, these latter being one mushti or seven angulas in girth (see Pl. VI, figs. 3 and 4).* In the description of Chāmundā a prēta or a human carcass is mentioned as a seat for her.</p>
+<p>Prétasana is the posture in which the y bar{o} q i lies flat on his back, with his arms outstretched; evidently this attitude is meant for the perfect relaxation of all the muscles of the body to secure complete ease in breathing, and in it one is certainly apt to appear as though he were dead. It may be surmised that this yogic asana has been materialised into the above curious carcass-seat. The simhasana is a four legged seat, circular or rectangular in shape and one hasta or cubit in height. The four legs of this seat are made up of four small lions.</p>
+<p>இருப்பைகருங் காலிவில் வாதியினுற் செய்க</p>
+<p>தருப்பணம்போற் கூர்மா தனம்.</p>
+<p>உன்னத நாலங் குலமென் நுணர்ந்திடுக</p>
+<p>பன்னிடண்டென் றேவிரிவைப் பார்.</p>
+<p>(முகமும் பதநான்கு முட்டியள விற்செய்</p>
+<p>யகமதனுக்குக்குழிபோ லாக்கு.</p>
+<p>பருமைதா னேழங் குலம்பகர்ந்த முட்டிக்</p>
+<p>குரிமைமா னங்குலமென் றோர். (Verses 57-60, பொதுவிலக்கணம், சைவசமயகெறி).</p>
+<p>Images are clothed in different materials, such as cotton and silk, the skin of the Costumes. Ornatiger or the deer. The cotton and ments and Headgear.</p>
+<p>silk clothings are dyed in various</p>
+<p>The tiger's skin is worn over the silk or colours. the cotton clothing, while the deer-skin is thrown over the body. One manner of wearing the deer-skin is what is known as the upavīta fashion. it the skin goes over the left shoulder across the body, and below the right arm and comes again to the left shoulder right up the back. The head of the deer is made to hang in front over the chest as shown in fig. 18 on Pl. V. These costumes are shown distinctly in almost all castings and sculptures of images. Some of the sculptured images are even painted so as to show the intended colours of their chiselled costumes. In almost all the later representations of Hindu gods and goddesses we may see the yajñopavīta running across the chest from left to right.</p>
+<p>In the Gudimallam Linga, which is probably the earliest known Hindu sculpture, the yaj tilde{n} bar{o} pav bar{v} ta is not found; and the image of Siva is given only two arms instead of the usual four. At what stage of the history of Hindu sculpture the representation of the yaj n bar{o} pavita came into vogue is not quite clear; it is found in what, according to Mr. Vincent A. Smith, is known as the Gupta period, and also in the early Chālukva- Pallava period. It is represented in these later sculptures as a ribbon going round the body in the manner required and tied in front in a knot. It is obviously the sacred-thread of the higher castes among the Hindus. Hbar{a}ra means a necklace and is seen in many different patterns. In the earlier periods, it is somewhat short and forms a broad band made up of several pieces. Kbar{e}ybar{u}ra is a flat ornament worn on the arm just over the biceps muscle; the kankana or the bracelet is worn at the wrist. At the junction of the thorax and the abdomen also is worn a broad belt of good workmanship; it is called udara-bandha. The belt going round the hip is called katibandha, and the zone employed to support and keep in position the breasts of feminine figures is called kucha-bandha. Hindus are forbidden by the rules of the Dharma-śāstras from wearing stitched clothes. Hence arose probably the practice of women employing this kucha-bandha. Bhujanga-valaya is an ornament worn at the wrist by Siva. It is a bracelet shaped like a coiled snake. Its circumference has to be at least a fourth larger than that of the wrist on which it is worn; at the junction of the tail with the body of the snake, the hood rises; it has to be twelve angulas high, seven in width and one in thickness. Two fangs have to be shown in the mouth so as to be visible outside.</p>
+<p>A very large number of ornaments are mentioned as useful for adorning the images of gods. There are ornaments for the ear, the neck, the shoulder, the forearm, the trunk, the breasts, the loins, the ankles and the fingers.</p>
+<p>Different kinds of head-gears are also described. These ornaments and headgears are noticed here as briefly as possible. The ear-ornament is known by the general name of kundala. At least five different kinds of kundalas are known, namely, the patrakundala, the nakrakundala, which is the same as the makara-kundala, the sankhapatra-kundala, the ratnakundala, and the sarpa-kundala. It appears to be probable that in the early periods of Indian civilization men and women considered it a beauty to have large ear-ornaments attached to the ear-lobes, which were often specially bored and dilated for the purpose. Even today we may see on the Malabar Coast ladies with specially bored pendant ear-lobes, in which there shine large, but light, golden discs. In the earlier stages of causing the dilatation of the lobes of the ear, cylindrical rolls of cotton cloth or flattened spirals of cocoanut-leaf or palmyra-leaf are thrust in to produce the required internal pressure. In course of time, these spirals came to be made of a thin sheet of gold in imitation of the leaf. This form of golden ear-ornament is known, rightly indeed, by the name of patra-kundala (see Pl. IV, fig. 15). Its Tamil name olai is interesting in this connection. Again conch shells were extensively employed in making ornaments for the ear as well as the forearm. When the shell is cut cross-wise, it produces a spiral ring which may be thrust into the distended ear-lobe.</p>
+<p>This kundala is called the sankha-patra (see Pl. IV, fig. 16). A jewelled circular ear-ring is called a ratna-kundala. (see Pl. IV, fig. 17). Ear-ornaments made in the form of the mythical makara and in the form of a cobra are called respectively the makara-kundala and the sarpa-kundalas (see Pl. IV, figs. 18 and 19).</p>
+<p>One or two ornaments are peculiar to Vishnu and they are the śrivatsa and vaijayanti. We are aware that on the chest of Buddha there is the mark known as śrīvatsa; it is perhaps introduced here in the belief that Buddha is an incarnation of Vishnu. Srivatsa is a mark, a sort of mole, which is conceived to adorn the chest of Vishnu in association with the kaustubhamani which is a jewel. In sculpture this mole is represented by a flower of four petals arranged in the form of a rhombus, or by a simple equilateral triangle, and is invariably placed on the right side of the chest.</p>
+<p>The vaijayanti is a necklace composed of a successive series of groups of gems, each group wherein has five gems in a particular order; it is described in the Vishnupurāna thus :-- " 'Vishnu's necklace called vaijavanti is five-formed as it consists of the five elements, and it is therefore called the elemental necklace.' Here five-formed points to five different kinds of gems, namely, the pearl, ruby, emerald, blue-stone, and diamond. The Vishnurahasya also says, 'From the earth comes the blue gem, from water the pearl, from fire the kaustubha, from air the cat's eve and from ether the Pushparāga.' "*</p>
+<p>Head-gear. The commonly known Sanskrit name for the head-gear is mauli.+ There are<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">5</a></sup> various well-known varieties of head-gear such jatā-makuta, kirīta-makuta, and karanda-makuta; and the minor varieties thereof are śirastraka, kuntala, kēśabandha, dhammilla and alaka-chūdaka. In the formation of these minor varieties the plaits of hair are bound by what are called patra-patta, pushpa-patta and ratna-patta.</p>
+<p>The jatā-makuta is, as the name indicates, made up of twists of matted hair done into the form of a tall cap. The Uttara-kāmikāgama gives the following rather long and somewhat unintelligible description of the ushnisha in which the jata-</p>
+<p>अथवा सर्वशक्तीनां करण्डमकुटान्वितम् ।</p>
+<p>किरीटं सार्वभौमस्य (चातिराज्यस्य ?) चाधिराजस्य योग्यकम् ॥</p>
+<p>नरेन्द्रस्य करण्डस्स्यात्पार्धिंगकस्य शिरस्त्रकम ।</p>
+<p>चकवर्त्त्यादिभपालैः करण्डं मकटं सदा ॥</p>
+<p>पत्नपटं पट्टधरो रत्नपटं च पार्ष्णिकः ।</p>
+<p>पटमाक पुष्पपटं च चोक्तमेवं पुरातनैः ॥</p>
+<p>प्रभाकरास्त्रग्राहौ च पुष्पमाल्या प्रकीर्तितः ।</p>
+<p>चकवर्तिमहिष्यस्य (?) कुन्तलं मकुटं भवेत् ॥</p>
+<p>अधिराजनरेन्द्रस्य महिष्याः केशबन्धनम् ।</p>
+<p>पार्षिणकश्च पट्टधरो मण्डलेशश्व पट्टभाकु ॥</p>
+<p>एतेषां च महिष्याश्च धम्मिललकमाहृतम् ।</p>
+<p>प्रभाकरास्त्रग्राहाभ्यां महिष्यालकचुडकम् ॥</p>
+<p>(मानसारे ॥) makuta is included. "The ushnisha-bhūshana* should be made so as to be of three angulas in height. On its four sides there must be four pbar{u}ris. In the middle of the ushnisha there must be a makarakūta with seven holes. On each side there has to be a patra-kūta and on the back, a ratna-kūta.</p>
+<p>The breadth of the ushnisha must be ten angulas at the top, while at the base it has to be the same as that of the face of the wearer. A crescent of the moon has, in the case of the image of Siva, to be attached to it either on the left or on the right side, and there is to be a cobra on the left side.</p>
+<p>The jatāmakuta is in fact as described below: five jatās or braids of matted hair are taken and tied into a knot three inches in height by coiling them into one or three loops, the remaining braids being bound and<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">6</a></sup></p>
+<p>ITTE HITT taken through to be left hanging on both sides" (see Pl. VII, figs. 1, 2 and 3). This jatā-makuţa is prescribed for Brahmā and Rudra among the gods, and for Manonmani among the goddesses.</p>
+<p>Kirīta-makuta is a conical cap sometimes ending in an ornamental top carrying a central pointed knob. It is covered with jewelled discs in front or on all sides, and has jewelled bands round the top as well as the bottom. The kirīta-makuta should be worn exclusively by Nārāyana among the gods. Among human beings the kirīta may be worn by sārvabhauma chakravartins4 or emperors and by adhirājas or superior governors of provinces (see Pl. IV. figs. 20 and 21).</p>
+<p>For all the other gods what is called the karanda-makuta is prescribed. It is a crown made in the shape of a karanda which is generally a bowl-shaped vessel (see Pl. VIII, fig. 2). It is short in height and small in size, and is, as pointed out above, indicative of subordination in status. This is the headgear of all the various kinds of<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">7</a></sup> goddesses; it is prescribed, among human beings, to adhirājas also. Sometimes even chakravartins are seen to wear only the karanda-makuta.</p>
+<p>The remaining kinds of head-gear mentioned above are mostly modes of dressing the hair.</p>
+<p>The mode called kēśabandha is employed in relation to Sarasvati among divine beings, and in relation to the queens of adhirājas among human beings, and the style known as kuntala is meant for the goddess Lakshmi and also for the queens of emperors and adhirājas and narēndras. (see Pl. IV, figs. 22, 23 and 24).</p>
+<p>Śirastraka is said to be meant for generals (parshnikas) of kings. It is much like an ordinary turban.</p>
+<p>The wives of mandalikas or appointed governors of small provinces should wear their hair done in the form of a knot which is technically known as dhammilla. But the women who carry torches before a king and the wives of the king's swordbearers and shield-bearers, had to wear their hair in a knot called alaka-chbar{u}daka. The different kinds of knots of hair as described above seem to have been bound by wreaths of flowers called pushpa-patta or by strings of leaves like those of the cocoanut palm called patra-patta, or by a jewelled golden band called ratna-patta.</p>
+<p>From this somewhat minute description of the head-dresses and from the known assignment of particular forms of gear to particular classes of divinities and human beings, it is easy to make out without mistakes the status of the divinity or the human being having a particular head-gear; and to a knowing observer these head-gears form an instance of the definiteness which prevails in the conventional language of symbolism.</p>
+<p>Chhannavīra appears to be a flat ornament, a kind of jewelled disc, meant to be tied on the makuta or hung round the neck by a string so as to lie over the chest. This ornament is mentioned pretty frequently but what kind of thing it means is not quite easily understood.</p>
+<p>Sańskrit iconographic treatises insist that the śiraśchakra, or the halo surrounding the head of every divine being, is a necessary part of the image thereof. It should have the form of a circle or a full-blown lotus (see Pl. IX, figs. 4 and 5), eleven angulas in diameter, and should be away from the head by a distance equal to a third of its diameter. This halo-circle is attached to the back of the head of images by means of a rod whose thickness is equal to one-seventh of the diameter of the śiraśchakra. The śiraśchakra has theoretically to be something which is aloof and unconnected (see Pl. IV, figs. 25 and 26); but in material representations, it is impossible to have a straschakra which is not attached to the head : hence the need for this connecting piece. This piece is covered with and hidden in wreaths of flowers, which appear to adorn the hair-knot of the image at the back, so as to make the siraschakra appear to be projecting distinctly behind the head. The siraschakra of the sculptures is considered to correspond to the prabhamandala or the halo of light which surrounds all divine beings. In other words, it is intended to serve as a material representation of the glory or circle of light shining around the head of gods.</p>
+<p>The prabhāvali represents something similar to the prabhā-mandala; the former is, however, a ring of light that surrounds the whole person of a god, while the latter is a circular halo that is shown close to the head. The prabhāvali is an ornamental circular or oval ring, with a number of jvalas or protruding tongues of flame. Very often the special emblems of the god to whom the prabhavali belongs are sculptured on each side of it; for example, saidtha and chakra are found in association with the prabhāvali of Vishnu, parašu and pāša with that of Siva or Ganesa. In some instances, the prabhārali of Vishņu contains his ten aratāras carved on it in the usual order from right to left. Fig. 3. Jațā-bhāra. Fig. 2. Jațā-bhāra. Fig. 1. Jațā-bandha orJațā-valaya.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0121.jpg" alt="Page 121 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 121.</strong> Page 121 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0122.jpg" alt="Page 122 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 122.</strong> Page 122 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0127.jpg" alt="Page 127 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 127.</strong> Page 127 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0128.jpg" alt="Page 128 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 128.</strong> Page 128 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0129.jpg" alt="Page 129 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 129.</strong> Page 129 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0130.jpg" alt="Page 130 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 130.</strong> Page 130 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0133.jpg" alt="Page 133 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 133.</strong> Page 133 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0134.jpg" alt="Page 134 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 134.</strong> Page 134 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0135.jpg" alt="Page 135 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 135.</strong> Page 135 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0136.jpg" alt="Page 136 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 136.</strong> Page 136 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0139.jpg" alt="Page 139 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 139.</strong> Page 139 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0140.jpg" alt="Page 140 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 140.</strong> Page 140 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0141.jpg" alt="Page 141 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 141.</strong> Page 141 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0142.jpg" alt="Page 142 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 142.</strong> Page 142 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0147.jpg" alt="Page 147 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 147.</strong> Page 147 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0148.jpg" alt="Page 148 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 148.</strong> Page 148 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0149.jpg" alt="Page 149 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 149.</strong> Page 149 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0150.jpg" alt="Page 150 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 150.</strong> Page 150 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0153.jpg" alt="Page 153 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 153.</strong> Page 153 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0154.jpg" alt="Page 154 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 154.</strong> Page 154 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0155.jpg" alt="Page 155 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="990">
+<figcaption><strong>Scan page 155.</strong> Page 155 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0156.jpg" alt="Page 156 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 156.</strong> Page 156 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0161.jpg" alt="Page 161 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 161.</strong> Page 161 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0162.jpg" alt="Page 162 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 162.</strong> Page 162 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0164.jpg" alt="Page 164 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 164.</strong> Page 164 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0175.jpg" alt="Page 175 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 175.</strong> Page 175 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0176.jpg" alt="Page 176 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 176.</strong> Page 176 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0177.jpg" alt="Page 177 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 177.</strong> Page 177 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0178.jpg" alt="Page 178 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 178.</strong> Page 178 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0179.jpg" alt="Page 179 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 179.</strong> Page 179 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0180.jpg" alt="Page 180 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 180.</strong> Page 180 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0185.jpg" alt="Page 185 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 185.</strong> Page 185 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0186.jpg" alt="Page 186 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 186.</strong> Page 186 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0187.jpg" alt="Page 187 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="1004">
+<figcaption><strong>Scan page 187.</strong> Page 187 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0188.jpg" alt="Page 188 of the scan: a picture, a plate or a page with little text." loading="lazy" width="679" height="960">
+<figcaption><strong>Scan page 188.</strong> Page 188 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 121–188 of the <a href="https://archive.org/details/cu31924071128825">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p138-1">
+<p>See Elura Cave Temples by Burgess, p. 12. Fig. 3 Fig. 2 Fig. 16 [Skt.] Fig. 4 Fig. 6 Fig. 15 T.A.G. Fig. 1 Fig. 5 Fig. 7 Fig. 19 Fig. 12 [Skt.] Fig. 18 Fig. 17 Fig. 10 Fig. 11 Fig. 14 Fig. 8 Fig. 9 Fig. 13 To face page 8.&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>See Pl. VI, figs. 1, 2, and 3. In fig. 1 the padmāsana is represented as a lotus, in fig. 2, the makarāsana as a mythical makara and in fig. 3, the kurmāsana as a tortoise.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>चक्रं पद्मासनं कूर्मं मायूरं कौक्कुटं तथा । वीरासनं स्वस्तिकं च भद्रं सिंहासनं तथा ॥ मुक्तासनं गोमुखं च मुख्यान्येतानि नारद ! ।..... ऊर्वोहपरि संस्थाप्य उमे पादतले सखम॥ पद्मासनमिदं प्रोक्तं सर्वकिल्बिषनाशनम। गुदं निपीड्य गुल्फाम्यां व्युत्कमेण समाहितः॥ एतत्कूर्मासनं प्रोक्तं योगसिद्धिकरं परम् । ......पद्मासनमधिष्ठाय जान्वन्तरविनिस्सतौ । करौ भूमौ निवेइयैतद् व्योमस्थः कुक्कुटासनम् ॥ एकत्रोरुणि संस्थाप्य पादमेकमथेतरत् । ऊरं पादे निवेश्यैतद्वीरासनमुदाहृतम् ॥ .....साविन्याः पार्श्वयो- ग्र्रेल्फो निवेक्याग्रपदे टढम् । बध्वा कराभ्यां तत्प्रोक्तं भद्रासनमधापहम् ॥ सीविन्याः पार्श्वयोर्गुल्फो व्युत्कमेण निवेइय च । करौ जान्वोर्निधायोमौ प्रसार्य निखिलाङ्गुलीन् ॥ नासायन्यस्तनयनो व्यात्तवक्त् ऋजुस्सुधीः । एतर्तिसहासनं प्रोक्तं सर्वदेवाभिपूजितम् ॥</p>
+<p>(अहिर्बुध्न्यसंहितायां त्रिंशाध्याये ॥) [Skt.] (ELLORA)Fig. 1 [Skt.] Fig. 2 Niew Ton and a second Side View म् जीर्म KURMÁSANA (2) (MALABAR) [Skt.] - Fig. 4 Fig. 3 [Skt.] CONTRACTOR AND AND AND AND AND AND AND AND AND AND Fig. 5 Fig. 6 To face page 18,&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>See fig. 49 opposite page xcii in Mr. Nagendranath Vasu's Arch. Surv. of Mavurabhania.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>See Bhaskararaya's commentary on Lalita-sahasranama. † देवानां भपतीनां च मौलिलक्षणमच्यते । जटामौलि: किरीट च करण्डं च शिरस्त्रकम ॥ कुन्तलं केशबन्धश्व धम्मिल्लालकचुडकम् । मकुटं च इति ख्यातं तत्तदाकारमानतः ॥ पतपटं पुष्पपटं रत्नपटं तिधा मतम । पितामहस्य रुद्रस्य जटामकुटयोग्यकम ॥ किरीटमकुटं चैव नारायणस्य योग्यकम । अन्यदा देवतानां च करण्डमकुटान्वितम ॥ जटामौलिर्मनोन्मन्याश्वेन्दिरा कुन्तलं तथा । सरस्वत्याश्व सावित्र्याः केशबन्धश्व कुन्तलम् ॥&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>उष्णीषभूषणं कुर्यात्त्रिमात्रेण विशेषतः । पार्श्वयोः पुरतः षृष्ठे चतुष्पूरिसमन्वितम् ॥ मध्ये मकरकटं स्यात्सप्तकोटरसंयतम् । पार्श्वयोः पत्नकटं स्यात्प्रघे स्यादत्नकटकम ॥ अग्रे दशाङ्गलं तस्य मुले तु मुखाविस्तरम् । तत्तत्त्रिगुणनाहं तु वामे वामेऽर्धचन्द्रकम् ॥ वामे महाफणिं (?) तस्य सर्वालङ्कारभाषितम् । जटाभिः पञ्चभिग्रंन्थिं त्रिमात्रेण विशेषतः ॥ एकधा तु त्रिधावृत्य शेषाभिः पार्श्वलम्बनम् । जटामकुटमेतदि सर्वालङ्कारमीरितम् ॥</p>
+<p>(उत्तरकामिकागमेऽष्टचत्वारिंशत्तमपटले ॥)&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>चतुस्समुद्रपर्यन्तं पृथिर्वा यः प्रपालयेत् चकवर्ता समाख्यातस्सप्त- राज्यं प्रपालयेत अधिराजस्समाख्यातस्त्रिराज्यं यस्तु पालयेत् नरेन्द्रस्सत् विज्ञेयस्त्वन्येपि बहवोमताः ॥ He is a chakravartin whose rule extends to the shores of the four bounding oceans; he who holds sway over seven provinces is called an adhiraja, while one who reigns over three provinces is a Narendra.&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="general-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: GENERAL INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+GENERAL INTRODUCTION
+</div>
+</div>
+</a>
+<a href="ganapati.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. GANAPATI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. GANAPATI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

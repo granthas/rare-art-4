@@ -1,0 +1,666 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-art-4/rare-art-4/lib-cu31924071128841-text/siva.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="lingas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=edcc09114b"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. ŚIVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-siva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. ŚIVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Elements of Hindu Iconography (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-hindu-iconography.html" class="md-nav__link">
+<span class="md-ellipsis">
+ELEMENTS OF HINDU ICONOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-important-works-consulted.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF IMPORTANT WORKS CONSULTED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. ŚIVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="siva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. ŚIVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-siva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ŚIVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lingas.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LINGAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lingodbhavamurti-and-chandrasekharamurti.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LINGODBHAVAMŪRTI AND CHANDRASÉKHARAMŪRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sukhasanamurti-umasahitamurti-somaskandamurti-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SUKHĀSANAMŪRTI, UMĀSAHITAMŪRTI, SOMASKANDAMŪRTI AND UMAMAHĒŚVARAMŪRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samharamurtis.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SAMHARAMURTIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-ugra-forms-of-siva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. OTHER UGRA FORMS OF SIVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anugrahamurtis.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ANUGRAHAMURTIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nrittamurtis.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. NRITTAMURTIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dakshinamurti.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DAKSHINAMURTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kankalamurti-and-bhikshatanamurti.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. KANKALAMURTI AND BHIKSHATANAMURTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-important-aspects-of-siva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. OTHER IMPORTANT ASPECTS OF SIVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-siva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ŚIVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-siva">Chapter 1: ŚIVA<a class="headerlink" href="#chapter-1-siva" title="Permanent link">&para;</a></h1>
+<h2 id="11-siva">1.1 ŚIVA<a class="headerlink" href="#11-siva" title="Permanent link">&para;</a></h2>
+<p>NE of the most interesting chapters in Hindu</p>
+<p>Mythology is the history of Siva, the god of destruction among the Hindu Trinity. In the Rigvēda, the Vājasanēyi-samhitā of the</p>
+<p>White Yajur-veda and in the Early referen-ces to Rudra.</p>
+<p>Atharvana-vēda, the word Śiva, meaning the auspicious, occurs as an epithet of Rudra. It is only Rudra, (and not Śiva) who is praised in all hymns; he is represented in these hymns as a malevolent deity causing death and disease among men and cattle and is therefore specially prayed to by the hymnists for allaying his wrath towards them, sparing them and cattle, and attacking and their families damaging their enemies and their belongings. The physical description of Rudra is found in a number of hymns in great detail.</p>
+<p>For instance. in some places he is said to be tawny in colour and in others of a very fair complexion, with a beautiful chin, wearing golden ornaments, youthful and having spirally braided hair on his head. He carries in his hands a bow and arrows and is described, in some hymns, as wielding the thunderbolt. He is, throughout the Vēdic period, identified with Agni and is also said to have given birth, by his contact with Prishni (the earth), the Maruts (the winds). In the Atharvana-vēda it is stated. that "Bhava (Rudra) rules the sky, Bhava rules the earth and Bhava hath filled the vast atmosphere"; in the same work we come across the names Bhava, Sarva, Sahasra-bāhu, Mahādēva, Paśupati, Rudra the slaver of Ardhaka (the Andhaka of the Purānic period), Ugra and Īśāna used as synonyms of Rudra; these names are also found in the Śatarudrīya along with Aghōra, Girīśa, Nilagrīva, Kapardin, Sabhāpati, Ganapati, Sēnāni, Bhima, Sitikantha, Sambhu and Sankara. It might be remarked here that all the names given above are applied at the present time to Siva-Rudra, who is a later addition to the Hindu triad. In the Śatapatha-Brāhmaņa we learn "Agni is a god. These are his names: Sarva, as the eastern people call him, Bhava, as the Bāhikas call him, Paśūnāmpati, Rudra and Agni. The names other than Agni are ungentle (aśānta), Agni is his gentlest designation (sāntatma)."</p>
+<p>From the descriptions of Rudra given above it is patent that Agni, who is the same as Rudra, had his abode in the sky as the sun, in the atmosphere as the lightning and on the earth as fire; in other words, the sky, the atmosphere and the earth give birth to Agni in his triple aspect of the sun, the lightning, and fire; hence he receives the name Tryambaka or Three-mothered. By the heat of the sun received by the earth winds are produced. a physical fact well-known even to school-boys. It is this natural phenomenon, the production of winds on the surface of the earth by sun's heat, that is poetically expressed in the Vēdic hymns as the sun begetting on the earth the Maruts.</p>
+<p>The winds cause the clouds to accumulate in the atmosphere and lightning and storm follow next; all these phenomena are traceable to Agni or Rudra. The stormy winds, the dark masses of clouds with flashing lightning in their midst are all sufficiently terrifying in their effect, and Rudra or Agni who is the cause of all these fearful phenomena is naturally treated as a terrific and malevolent deity always requiring propitiation. The sufferings caused to man and beast by storms, thunder and rain should naturally have induced the Vēdic bards to have attempted to appease the wrath of this fearful deity and to protect themselves and their possessions by praises and offerings.</p>
+<p>The identity of Agni and Rudra also appears from the Mahābhārata. In nar- References toRudra in the rating the birth of Skanda. it Mahabharata.</p>
+<p>stated in the Vana-parvan, that Svāha, the wife of Agni, assumed on six consecutive days the forms of the wives of six out of the seven rishis and enjoyed the company of her husband, who had previously abandoned her and retired to the forest, because he could not succeed in securing for himself the company of the wives of the rishis with whom he had fallen in love. The seed of Agni gathered on the six days by Svāha was deposited in a pit and covered with kuśa grass. On the sixth day the seed assumed the form of Kumāra (that is, Skanda). Again, later on, it is also said that Rudra, who was dallying with his consort Umā for a long time, was prayed to by the gods to assume his other functions; he let drop his seed on the earth. Agni was asked to take it in and develope it, but its burning effect was so great that he could not bear it; he dropped it in the river Ganga and Skanda was born therefrom. From these two statements, the only conclusion possible is that Rudra, who was the same as Agni was the father of Skanda.</p>
+<p>From occupying the minor position of Agni in the Vēdic period, Rudra emerges into one of the supreme deities in the Puranic period; and he is often found to claim superior- Rudra in the ity over Vishnu and Brahmā. Puranic period.</p>
+<p>the Puranic period also Rudra re-tains his attributes as the destroyer and the terrific; he is described as "assuming the forms of the gods Vishnu and Brahmā, of men, of bhbar{u}tas and other beings, of beasts and of birds; he is the soul of the universe; and pervades through it; he dwells in the heart of all creatures and knows all their desires; he carries a discus, a trident, a club, an axe and a sword; he wears a girdle of serpents, ear-ornaments composed of serpents and an Yajnopavita of serpents; he laughs, sings and dances in ecstacy, and plays on a number of musical instruments; he leaps, gapes and weeps and makes others weep; speaks like a mad man or a drunkard, as also in and wives of the rishis; he has erect hair, looks obscene in his nakedness and has an excited look." "Rudra has braided hair and matted locks, frequents cemeteries and performs awful rites; he is now a mild y bar{o} g i and is also very terrible. He is said to possess in every age the nature of Nārāyana, that is, his tāmasic nature." Such descriptions form the basis of the several puranic legends regarding Siva, as also of the various images of this</p>
+<p>For instance, Siva is represented deity. dancing in an ecstacy; he is then known by the name of Nataraja; as a naked figure engaged in begging for cooked rice, when he is called the Bhikshātana-mūrthi; and so forth. We are therefore concerned immediately with the various aspects of Siva described in the Purānas.</p>
+<p>The birth of Rudra is given in the Satapathabrāhmaņa as follows: "Prajāpati Birth of Rudra</p>
+<p>(the lord of beings), who is identiin the Brahmanas.</p>
+<p>fied with the Sun and also the year, (the beings of whom he is lord being the seasons), desired to have a son; he consorted, for that purpose, with Ushas and a son (Kumāra) was born. As soon as he was born the boy wept. The father asked why he wept. He replied he had got no name to take away the evil from him. Prajāpati gave him the name Rudra. Inasmuch as he gave him the name, Agni became his form, for Rudra is Agni; he was Rudra because he wept (arodit, from rud, to weep). The boy said 'I am greater than one who does not exist, give me another name'. Prajāpati replied 'thou art Śarva'. Thus he obtained from Prajāpati the names Rudra, Śarva, Paśupati, Ugra, Aśani, Bhava, Mahāndēva, and Īāśna—eight names which are associated respectively with the tattvas of agni, (the fire), jala (the water), the plants, vāyu (the winds), vidyut (the lightning), parjanya (the rain), chandramas (the moon) and bar{a}ditya (the sun). These are the eights forms of Agni and Kumāra is the ninth. This is the threefoldness (trivritta) of Agni. Since there are eight forms of Agni and the Gāyatri metre has eight syllables, men say 'Agni pertains to Gāyatri'. This boy Kumāra entered into the</p>
+<p>Men do not see Agni as a boy : it is these forms. forms that they see: for he entered into these forms." The same story is found in the Sankhayana and the Kaushītaki-Brāhmanas. This story forms the foundation for all the later accounts given in the Purānas of the birth of Rudra, as also of the Ashta-mūrtīśvaras of the Śaivāgamas.</p>
+<p>The account of the birth of Rudra as found in the Vishnu-purāna which is almost In the Puranas.</p>
+<p>identical with that given in the Mārkaņdēya-purāņa runs thus: At the beginning of the kalpa (zon) Brahmā was meditating upon begetting a son similar to himself. At once a boy of blue and red colour was seen sitting on his lap and weeping loudly. Brahmā asked him why he was weeping. The boy answered 'Give me a name'. Brahmā conferred upon him the name Rudra. But the boy wept again and again for seven times more and obtained seven more names. Bhava, Śarva, Īśāna, Paśupati, Bhīma, Ugra and Mahādēva.</p>
+<p>Another version of the birth of Rudra is also given in the Vishnu-purāna. Sanandana and others who were first created by Brahmā for the purpose of creating the various beings became absorbed in meditation, attained all kinds of knowledge and became free from love and hatred.</p>
+<p>They neglected the business for which they were brought into existence by Brahmā. Seeing the indifference of his sons towards the creation of the worlds, Brahmā grew very angry and from the frowned forehead of this deity was born a son as resplendent as the</p>
+<p>The body of this newly born being was half sun. male and half female and it was terrific and large in size. Brahmā, commanding him to divide, disappeared. This being, known as Rudra, divided himself into two parts, of which one was male and the other female. The male portion further divided itself into eleven bodies of which some were pacific and some terrific in nature; in a similar way, the female portion divided itself in many forms some of black and others of white colour. Here is the origin of the Ekādaśa Rudras and the multiform Śaktis of the later period of Hindu Mythology.</p>
+<p>A third account of the birth of Rudra is as follows: When Madhu and Kaitabha, the two demons, attempted to kill Brahmā when he was created by Vishnu in the lotus that issued from his navel, Brahmā prayed to Vishņu that he might be saved from the demons.</p>
+<p>Pleased with the prayers of Brahmā, Vishnu grew fiercely angry with the Rākshasas: from the frowned brows of Vishnu sprang forth a being named Sambhu, wielding a trident and possessing three eyes.</p>
+<p>Thus we see, as in the case of many other deities, there are various accounts of the birth of Rudra.</p>
+<p>Before proceeding with the systematic description of the images of Siva, it will be well to look into the import of the various names given to this god. When Siva was besought by Explanation of the gods to destroy the demons who the different names of Siva.</p>
+<p>were the dwellers of three castles, the Tripurāsuras, he sought and obtained one half of their strength from all the gods; Mahadeva.</p>
+<p>he was thenceforth known among the gods as Mahādēva or Mahēśvara, because he became the greatest among them.</p>
+<p>Since he consumes flesh, blood and marrow Rudra, Dhur-</p>
+<p>(as Agni), is fiery and glorious, he jati. Siva.</p>
+<p>is called Rudra.</p>
+<p>He is termed Dhūrjati from his smoky colour, and since he makes men prosper in all their actions, he bears the appellation Siva (the auspicious). Siva is known as Nilakantha and Sitikantha. The following are the stories connected with these names:</p>
+<p>When the ocean of milk was churned for obtaining ambrosia for the gods, the first thing that came up from it was the all-destroying poison; the gods afraid of this dreadful poison withdrew from Nilakantha.</p>
+<p>the churning ; Śiva in his kindness to the gods, took up the poison and swallowed it; but Pārvatī who was near her consort would not permit the poison to get into the stomach of Śiva lest it should kill him; she pressed the throat of Siva and the poison remained there. From that time the blue poison became visible through the fair skin of the throat of Siva, and lent it a blue lustre, which accounts for his being known as Nilakantha.* Again it is said in the Mahābhārata that when Siva destroyed the sacrifice of Daksha, he<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">1</a></sup> thrust his flaming trident again and again at</p>
+<p>Daksha and the assembled gods, Sitikantha.</p>
+<p>and thus burnt everything with it. The trident having done its duty flew and fell near the āśrama (hermitage) of the rishis Nara and Nārāvaņa at Badari with terrific force.</p>
+<p>The glow of the weapon was so great that the hair on the head of Nārāyana turned green like the munja grass. Nārāvana thereupon repelled the trident. which returned to its owner howling. Sankara, in anger, ran up to Nārāyaņa, when the latter, fearing injury at the hands of Siva, seized him by his throat. Hence the name Sitikantha (mamapānyankitaś-chāpi śrīkantas tvam bhavishyasi).</p>
+<p>Siva has three eyes; the third eye came into under the following existence Trinetra.</p>
+<p>circumstances. Siva was sporting with his consort Pārvatī on the slopes of the Himālavas, when she playfully closed with her hands the two eyes of Siva. The whole universe was at once submerged in cosmic darkness and all activity was suspended; sacrifices stopped and gods became quiescent. Mahādēva dispelled the darkness, by the fire bursting out of his forehead, in which a third eye, as luminous, as the sun, was formed.</p>
+<p>In a number of places in the puranic literature we see a sort of fierce denunciation of Siva and the Śaiva cult; this is perhaps on account of some of the revolting rites connected with the Conflict between worship of Śiva. A graphic descripthe Vedic and the Saiva cults.</p>
+<p>tion of these rites as has already been mentioned, is given by Bhavabhūti in his Mālati-Mādhava.</p>
+<p>At the time of the Mahābhārata, animals seem to have been offered systematically mathbf{as} sacrifices in the temple of Siva, for, we hear Krishna admonishing Jarasandha for his cruelty to other kings: says he, "what pleasure can those princes have in existence, when they have been consecrated for slaughter and kept as victims in the temple of Paśupati....Thou king, hast set apart for sacrifice to Mahādēva Kshatriya princes......In so far as you have resolved to offer these kings to Rudra, the guilt committed by you by slaughtering them will also attach to us......and we have never seen such a thing as offering human beings in sacrifice and thou seekest to sacrifice to Sankara human victims." Daksha in his rage, denounces Siva as the "Proud abolisher of rites and demolisher of barriers, such as by teaching the word of the Vēda to the Śūdras....," as "roaming about in cemeteries attended by the host of bhbar{u}tas (goblins), like a mad man, naked and with dishevelled hair. He is seen laughing, weeping, covered with ashes gathered from the funeral pyres and wearing a garland of human skulls and ornaments of human bones: he pretends to be the auspicious (dot{S}iva) while in reality he is asiva; he is insane and is liked by the insane; and he is the lord of the Pramathaganas, beings whose nature is essentially darkness.....Let this Bhava, the lowest of the gods, never receive at the worship of the gods like Indra, Upendra and others, any portion of the oblations with them." It might be noted here that the conscious neglect of Daksha to offer a portion of the sacrifice to Siva in his great yajña was certainly due to his hatred for Siva and his cult.</p>
+<p>Mahādēva himself admits that from the beginning he was not given any oblations in sacrifices : addressing Uma, he says "the old practice of the gods has all along been that no portion should be offered to me in any sacrifice. By this custom, which is established by the earliest arrangement, the gods legitimately (dharmatah) decline to give me a share in the sacrifices." From these statements we are led to infer that the Vedic Indian looked upon Siva as a low class deity and was not offering him any oblations along with Indra and other gods. By the entreaties of his wife Pārvatī,<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">2</a></sup> at a later period and is reconciled with the Vēdic</p>
+<p>That the ways of the adorers of Siva were Hindu. indeed revolting is seen in the imprecation of Bhrigu found in the Sri Bhagavata. He says "Let those performers of the rites of the Saiva cult be heretics and opponents of the true Vedas. Having lost their purity and misled in their understanding, wearing matted hair, ashes and bones, let them undergo the Saiva initiation, in which liquor is the deity.</p>
+<p>Since you, the followers of the Siva cult, revile the Vbar{e}da and the Brāhmanas, who are the only safeguards keeping intact the straying humanity, you have become heretics. For, the Vbar{e}da is the auspicious (Siva) and the eternal path of the people, which has been followed by the ancients and of which Janarddana is the authority." We obtain a glimpse of the real state of affairs at that time from the quotation from the Sri Bhagavata given above. People, including some Brāhmanas, left the fold of the Vēdic religion and joined the cult of Siva, reviled the Vēdic religion, took to spirituous liquors and became celibate mendicants, daubing their bodies with the ashes of the cemeteries and adorning themselves with bones. They threw off the study of the Vbar{e}das and violated their sanctity by teaching them to Śūdras and others. The conditions of the Vēdic Brähmanas of that period is mirrored in the counter imprecation pronounced by Nandiśvara, a devout follower of the Siva cult. He tells us that the revilers of Siva are sunk, out of the love of carnal pleasures, in domestic life, in which bad morals are not infrequent; they practise a number of ceremonies without understanding their real import and are degraded by the rules of the Vbar{e}das.</p>
+<p>Thev smell strongly of liquor. Nandiśvara heaps up on the heads of the followers of the Vēdic religion the curse that these be ever sunk, deluded by the words of the Vēdas, in the mire of ceremonial ignorance. The complaint of the Saiva against the vaidika is that the latter pays greater regard to the life of a house-holder and that he performs a number of ceremonies without understanding their meaning. It is in fact a rebellion against the ignorance of Vēdic rites and a denunciation of family life.</p>
+<p>With the admission of Siva into the fold of the higher gods, there seems to have come over the followers of both the Vedic and Saiva cults a strong desire for a sort of reconciliation.</p>
+<p>Thus, we see Arjuna praising Siva, in the Vana-parvan of the Mahābhārata, as follows: "Adoration to Siva in the form of Vishnu, to Vishnu in the form of Śiva.....to Hari-Rudra." Again, in the Śantiparvan, we see it stated by Krishna that, when the god of gods, Mahēśvara, is worshipped, the god Nārāvana, the Lord, will also be worshipped, that he who knows and loves Rudra knows and loves Nārāvanā and that Rudra and Nārāvanā are but one in principle, divided into two and operating in the world in manifested forms. The same spirit of conciliation, by which Hari and Hara are viewed as one, is also found in the Harivamsa wherein we hear Mārkandēya saying to Brahmā: "When you show me this auspicious vision, I perceive that there is no difference between Śiva who exists in the form of Vishnu and Vishnu in the form of Siva.......He who appears as Vishnu is Rudra.....Bestowers of boons, creators of the worlds, self-existent, they are the (composite being) half male and half female (Ardhanārīśvara)....And just as fire entering into fire becomes nothing other than fire, so Rudra entering into Vishnu should possess the nature of Vishnu......Vishnu, the highest manifestation of Rudra, and Siva, the highest manifestation of Vishnu, are only one god, though divided into two and move continually in the world. Vishnu does not exist without Śańkara nor Śiva without Kēśava; hence, these two, Rudra and Upendra (Vishnu) have formerly attained oneness." This reconciliation of Siva with Vishnu seems to be based upon the re-discovery of the identity of Rudra, Agni with Aditya, another modification of Agni, as found residing in the sky. The Vēdic Agni becomes Rudra or Siva and the Vedic Aditya becomes Vishnu, in the Puranic period.</p>
+<p>The hatred of the followers of the Vedic cult towards the Saivas seems to have been also attributable to the worship by the latter of the phallic</p>
+<p>The very touch of the Saiva was conemblem. sidered by the Vaidika as imparting pollution, because the former set up, from the earliest known times, material representations of the phallus in their temples and offered worship to them. That the phallic worship is foreign to the Vedic religion becomes quite clear from the references we meet with in the Rig-Vēda. In one place it is stated "The glorious Indra defies the hostile kings; let not those whose god is the śiśna approach our sacred ceremony" and in another we read "Proceeding to the conflict, and desiring to acquire them, he has gone to, and in hostile array besieged, inaccessible places, at the time when, irresistible, slaving those whose god is the śiśna, he by his craft conquered the riches of the city with a hundred gates."* The worship of the Phallus<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">3</a></sup> which the non-Arvans of India shared with other nations who inhabited on the borders of the Mediterranean sea. has survived in India to this day. The Dhruvabēras in all Śiva temples is the Linga surmounted upon the Yoni or the pindikā (pedestal). It is only in very rare instances we meet with the anthropomorphic representations of Siva set up as the principal deity in Siva temples. This non-Āryan phallic emblem seems to have been identified at a later period with Skambha of the Vēdas, wherein Skambha is conceived as co-extensive with the universe and comprehends in him the various parts of the material universe, as also the abstract qualities, such as, tapas, faith, truth and divisions of time. He is distinct from Prajāpati, who founds</p>
+<p>"The thirty-three gods the universe upon him. are comprehended in him and arose out of non-entity, which forms his highest member, as well as entity is embraced within him ". The gods who form part of him do homage to him. In the praise of Skambha we meet with the following passages, namely, "Where Skambha, generating, brought Puranapurusha into existence" and "Skambha in the beginning shed forth that gold (hiranya, out of which Hiranyagarbha arose) in the midst of the world" and lastly "He who knows the golden reed standing in the waters is the mysterious Prajāpati." From the first two of the three passages quoted above, we see that one of the functions</p>
+<p>Skambha is to beget Hiranyagarbha, or Purānapurusha, the god of reproduction.</p>
+<p>He pours forth his golden seed in begetting Prajāpati.</p>
+<p>The original of the third passage runs thus: Yo vetasam hiranyayam tishthantam salilē vēda sa vai guhyah Prajāpatih. In the Rig-vēda and the Śatapatha- Brāhmana, the word vaitasa has the sense of membrum virile. Hence the word vētasa in the present passage also might be understood to refer to Linga and the non-Aryan worshippers of the phallus might have based the identity of the Linga with the Skambha of the texts of the Atharvana vēda quoted above. It is this same Skambha that has given birth to the purānic story of Siva's appearance as a blazing pillar between Brahmā and Vishnu when they were quarrelling about the superiority of the one over the other. At a later time a sort of philosophical clothing is given to the primitive Linga; by a section of scholars the Linga and its pedestal are viewed, with some justification, as the representation of the aranis, the two pieces of wood which were rubbed together by the Vēdic Indian in making fire. At that period the upper stick was considered as male and the lower as female, by the co-operation of which fire was generated. If this explanation is to be taken, the object generated is the fire, which the Vēdic Indian identified with Rudra, same as Siva of the later mythology and the objects that gave birth to Rudra cannot represent the hermaphroditic form of Rudra. Hence, it is undoubted that the Linga and the Yoni represent the Great Generative Principles of the Universe, Purusha and Prakriti.</p>
+<p>That in its earlier stages Linga worship was purely phallic can be established by means of a number of Sanskrit texts from various works of authority.</p>
+<p>The earliest references to the phallic worship are, as we have seen above, to be found in the Riqvbar{e}da, where the phallus is called References to Linga worship.</p>
+<p>dot{s}idot{s}nadbar{e}va. When we come to the later or the purānic period the references are fuller and more explicit. In the Markandeya-Purana there occurs the following story : Markandeya says that Rudra and Vishnu are the creators of the Universe and they form the Ardhanāriśvara aspect of the former deity. Here the allusion is to the Harvardha form of Siva, in which the female generative principle is identified with Vishnu. That the male and the female principles are inseparable and are ever found together in cosmic evolution is the real import of the Ardhanāriśvara or Harvardha forms of Siva ; the same idea is also conveyed in a brief way by the symbols the linga and the y bar{o} ni. In the Bhāgavata-Purāna (second skanda) Mahādēva is described by Brahmā as, "the Parabrahman, the lord of Sakti and Siva, who are the womb and seed respectively of the universe, who, like a spider, forms it in his sport, through the agency of Śakti and Śiva, (who are one with himself), preserves and re-absorbs it." The Linga-purāna also states that Pradhana (nature) is called the Linga and Paramēśvara is called the</p>
+<p>Lingin</p>
+<p>(the sustainer of the Linga) and that the pedestal of the Linga is Mahādēvī (Umā) and the Linga is the visible Mahēśvara. A more express allusion to the generative power of the Linga and the ybar{o}ni. the emblems of the Saiva cult, is found in the Vishnu-purāna, wherein we are told that Brahmā asked Rudra, born of his anger, to divide himself; thereupon Rudra divided himself into two, a male and a female portion. The epithet mahāśēpha in ar{U}rddha-kēśō mahāśēphō nagnō vikrita lochanah occurring in the Mahābhārata is also worth noting in this connection. A further quotation from the same work is also to the point: "And since, standing aloft, he consumes the lives of men, and since he is fixed, and since his Linga is perpetually fixed, he is called Sthanu . . . and when his Linga remains continually in a state of chastity, and people reverence it, this is agreeable to the great God Mahādeva. The worshipper of the Linga who shall adore the image (vigraha) or the Linga of Mahādēva, enjoys continually great prosperity. It is the Linga, raised up, which the rishis, gods, gandharvas and apsarases worship;" and "He whose seed is raised up, whose Linga is raised up, who sleeps aloft, who abides in the sky...... The Lord of the Linga, the lord of the suras (gods).....the lord of the seed, the producer of the seed." Śańkarāchārya in his Saundaryalahari (verse 1) also says "When Śiva is united with Sakti, he is able to create, otherwise he is unable even to move." The Kuvalayānanda of Appayya Dikshita begins with "We praise the ancient pair, the parents of the universe; each is the end attained by the penance of the other." a work called overline{A} nandānubhava it is stated that Śakti is of the form of the pleasure derivable from Guhya (the female organ) and that Siva is the Linga; from the union of these two is the cause of</p>
+<p>STVA. the joy that is found in the universe.* Again, in an inscription found in the Mysore State, the following salutation to Siva and his Devi is given.† "The only god, victorious is Siva, the</p>
+<p>*गुह्यानन्दात्मिका शक्तिः लिङ्गरूपः शिवः परः ।</p>
+<p>तयोर्मिथुनकौशल्यं जगदानन्दकारणम् ॥</p>
+<p>†एको देवः स जयति शिवः केवल्ज्ञानमूर्तिः</p>
+<p>देवी सा च तिभुवनमिदं यद्विभूतेः प्रपञ्चः ।</p>
+<p>यत्कूटस्थं मिथुनमविनाभावसम्बन्धयोगात्</p>
+<p>मिश्रीभूतं तदखिलजगज्जन्मवीजं नमामि ॥</p>
+<p>No. 242, Shikaripur Taluk, Shimoga District, Mysore. Other references to the phallic nature of the linga are :---</p>
+<p>1. वचनाद्वो महाभागाः प्रणम्योमां तथा भवत् ।</p>
+<p>सा भगाख्या जगदाती लिङ्गमूर्तेस्रिवेदिका ॥</p>
+<p>लिङ्गस्तु भगवान्द्राभ्यां जगत्सष्टिर्द्विजोत्तमाः ।</p>
+<p>लिङ्गमूर्ति: शिवो ज्योतिस्तमसश्चोपरि स्थित: ॥</p>
+<p>लिङ्गवेदिसमायोगादर्धनारीश्वरोऽभवत् ॥</p>
+<p>Lingapurāna, ch. 100, Vv. 6 &amp; 7.</p>
+<p>2. जाने त्वं ईशमीशं विश्वस्य जगतो योनिविजयो: ।</p>
+<p>शक्तेः शिवस्य च परं यत्ताद्रह्म निरन्तरम् ॥</p>
+<p>त्वमेव भगवन्नेचच्छित्वराक्तचोः सरूपयोः ।</p>
+<p>विश्वं सजसि पास्यत्सि कीडन्नूर्णपटो यथा ॥</p>
+<p>Bhāgavatapurāņa.</p>
+<p>3. योनिलिङ्गप्रकारेण जगत्म्रष्ट्रचर्थकारणम् ।</p>
+<p>तथासंयोगभावेन कर्मरूपमुदाहृतम् ॥</p>
+<p>Vatulasuddhagama. form of all wisdom, and also Devi; whose possession are the three worlds, unchangeable in the universe, ever united, through whose union the essence of all things is mingled, the seed from which the world is born-do I reverence." In the Śiva-Linga-Pratishthā-vidhi, the author Aghorā- Śivāchārya gives a mantra which runs thus: Umāyai bhaga-rūpinyai linga-rūpadharāya cha hat{S}ankaraya namastubhyam.....; and which means I salute Umā who is in the form of bhaga and Śańkara is in the form of Linga. We learn from the Siddhantasaravali that the bringing about the union of the pbar{imath}tha which is the symbol of Sakti and the linga, that of Siva, in accordance with the rules laid down in Śaiva śāstras is called pratishthā.* We</p>
+<p>4. In marking the lines (soverline{u}tras) on the surface of the stone linga, it is stated that the part marked out thus should resemble the nut of the (human) linga :---</p>
+<p>“.....लिङ्गमूर्देव मुर्दा ”</p>
+<p>Similarly in describing the form of the pitha for the Linga, it is required to be made in the shape of the bhaga (the human pudendum) :---<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">4</a></sup> can quote several such texts, but those already given are more than ample to show the phallic nature of linga worship. So much about the evidences gathered from literature. Let us now turn our attention to sculptural evidences.</p>
+<p>The earliest known Lingas, so far as we know at present, are two; one comes from Bhita and is, now preserved in the Lucknow Museum.</p>
+<p>It has been described in a brief account contributed by Mr. R. D. Banerii to the Annual of the Director General of Archaeology for 1909-1910.</p>
+<p>About this linga of Bhita Mr. Banerji writes, "The top of it is shaped as the bust of a male holding a vase in his left hand, while the right is raised in the abhaya mudrā posture. Below this bust, where the waist of the figure should have been, are four human heads, one at each corner. From the mode of dressing the hair and the large rings worn in the lobes of the ears, it appears that these are the busts of females. They are more or less defaced, but still retain sufficient detail to admit of identifi-</p>
+<p>The upper part of the head of the male is cation. broken, only the portion below the nose being extant. The male figure wears a cloth which is thrown over the left shoulder, the folds being shown by a double line running over the breast. The vase held in the left hand resembles to some extent, the ointment vessel found in the figures of Bodhisatvas of the Gāndhāra school. The left ear of the male figure bears the circular pendants, which may be earrings. In front, immediately below the heads of two females, the phallus is marked by deeply drawn lines. To the proper left of this is the inscription to which I have already referred.</p>
+<p>The lower part of the stone has been shaped as a tenon to be fitted in a mortice.</p>
+<p>"The inscription is in a good state of preservation, and with the exception of the last three letters, can be deciphered very easily." The translation of the inscription is given by Mr. Banerji as follows: "The Linga of the sons of Khajahuti, was dedicated by Nāgasiri, the son of Vāsēthi. May the deity be pleased."*</p>
+<p>From the description given by Mr. Banerji it is evident that it is a Mukhalinga having five faces corresponding to the Iśāna, Tatpurusha, Aghōra, Vāmadēva and Sadyojāta aspects of Śiva. In the description of Mukhalingas given elsewhere in this book, it will be seen that the face representing Isana should be on the top, while the other four should face the east, south, west and north respectively.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">5</a></sup> Three different views of the Bhița Lingam : Stone.</p>
+<p>The four faces on the four corners which are believed by Mr. Banerji might be of females are really those of male figures. (See Pl. I.)</p>
+<p>The palæography of the inscription found engraved at the bottom of this Linga is its most important feature, for, it enables us to determine the approximate age of this most interesting anti-quarian object. With the help of the characters, Mr. R. D. Banerji has correctly guessed the age of the Linga to be the first century B.C.</p>
+<p>The second most ancient Linga is the one discovered by me at Gudimallam some years ago and which has not been described in detail hitherto. It is one of the most perfect pieces of sculpture of its class and is of great value in connection with the history and nature of the linga worship. Gudimallam is a village situated at a distance of six miles to the north-east of Renigunta, a railway junction station on the Madras and Southern Maharatta Railway. In this place, there is an ancient temple with several inscriptions in it; the god of that temple, the Linga under consideration, is known from ancient times by the name of Paraśurāmēśvara and the linga is still in pbar{u}jbar{a}. Being a badly managed temple, scarcely any oil is spent upon bathing the images, a fact which accounts for the linga being in the same condition as when it was carved ; there is no oily dirt on it and the high polish is in no way lost; but there are a few chips here and there, and it is not known if they have existed from the beginning or came into existence at a later period. It is very probably the latter. The linga is made of a reddish igneous rock, very brittle and compact in its composition which takes very high polish and which is found in the Tirupati hills which pass near the temple of Paraśuramēśvara. The Linga is set directly on the floor of the central shrine and the pindikā or the pedestal is cut out in the form of a quadrangular ridge on the ground; it is exactly five feet in height and bears upon its front portion a beautiful figure of Siva. This figure of Siva has two arms, in the right one of which a ram is held by its hind legs and with its head hanging downwards (see fig. 4, Pl. V); in the left one is held a water-pot (fig. 3, Pl. V), and a battle-axe (paraśu) rests upon the left shoulder (fig. 2, Pl. V). On the head of the figure of Siva is a covering, resembling a turban, of plaited,-not matted,-hair (see Pl. III and fig. 9, Pl. IV). The face is distinctly Mongoloid in its features, with a somewhat snub nose, high cheek-bones, narrow forehead and oblique eyes. This last item agrees well with Virūpāksha (he with oblique eyes), one of the SECTION AB.<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">6</a></sup> Details of ornaments in the Gudimallam Sculpture. Fig. 1. Fig. 2.</p>
+<p>Fig. 5. Fig. 3.</p>
+<p>Fig. 6. Fig. 4.</p>
+<p>Fig. 7. names of Siva. There are kundalas in the ears (fig. 1, Pl. IV), the lobes of which are distended so as to hang down as far as the shoulders; on each of the upper-arms is a highly finished ornamental band (angada) and on the forearms five bracelets of different patterns (see figs. 2-7, Pl. IV). Round the neck is to be seen a necklace of rare workmanship (fig. 8, Pl. IV); it is noteworthy that there is no yajtilde{n}bar{o}pavbar{i}ta, the Brāhmanical sacred thread, which is insisted upon in all overline{A} gamas. The image wears a cloth on the loins, which, from its sculpture, appears to be of a very fine texture, for the thighs and the organ are visible through it very distinctly. The creases and smaller folds of the cloth running across the thighs are very well executed, and the larger and heavier folds flow down between the two legs.</p>
+<p>The figure of Siva stands astride upon the shoulders of a Rākshasa-the Apasmāra-purushawho is sitting on the ground on his haunches and supporting himself with his hands which are planted on the ground near the feet. He too has a sort of jatāmakuta on his head and a hbar{a}ra of beads round his neck. He is swarthy and burly in the build of his body, possesses a pair of pointed animal ears and is, withal, jolly and happy, as is evidenced from the broad grin on his face.</p>
+<p>The Linga itself is composed of two parts, the nut and the shaft of the membrum virile, each of them shaped exactly like the original model, in a state of erection. On Pl. II are given the front, the side and the back views of the Linga, a reference to which will enable the reader to form an excellent idea of the exactitude with which the sculptor has modelled this Linga in imitation of the human phallus. The longitudinal facets on the erect organ (bar{u}rddhava-rbar{e}tas) are also represented in this Linga.</p>
+<p>There is a very close resemblance of the figure of Siva on this Linga to that of a yaksha in the Śāñchi Stūpa, figured on page 36 of Grunwedel's "Buddhist Art in India" (translated by Gibson and Burgess); the face, the ear and the ear-ornament, the arms and the ornaments thereon, the necklace the details of the workmanship of these jewels and the peculiar arrangement of the drapery, particularly the big folds that descend between the legs,—all these are exactly alike both in the image of Siva on the Linga at Gudimallam and in the picture of the Yaksha referred to above.</p>
+<p>The date of the sculpture represented in the latter picture has been fixed to be the second century B.C.*<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">7</a></sup></p>
+<p>(Fig. 4.)</p>
+<p>(Fig. 3.)</p>
+<p>(Fig. 2.)</p>
+<p>Hasar -</p>
+<p>(Fig. 1.)</p>
+<p>STVA. This naturally leads us to the inference that the image of Siva might also belong to the first century at least of the Christian era, if not to a still earlier period. Again, from the exact likeness of the Gudimallam Linga to the human phallus, it is certain that Linga worship was not of a mere symbol (linga), nor of a simple pillar (sthānu), but is beyond doubt phallic in its nature.* That this is the real origin of Linga worship even at the present day is easily seen from the rules laid down in the overline{A} gamas for making a Linga, as also from the innumerable sculptures of Linga, found throughout the length and breadth of India. (For an exhaustive treatment of Linga, see the Chapter on Lingas).</p>
+<p>Because it is established to be phallic in its nature, some may be inclined to consider Linga worship obscene and immoral. There is nothing in it to be ashamed of; the two great Generative Principles of the Universe, Siva and Sakti, or Purusha and Prakriti, the father and mother of all creations, the energy and matter of the physical scientist, is symbolised briefly in the form of the<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">8</a></sup> linga and the y bar{o} ni. For the past two thousand years at least, the Hindus, males and females, have been offering worship to this symbol of the Great Architect of the Universe, without in the least adverting to or feeling conscious of the so-called obscenity of this pure symbol of the fatherhood and motherhood of the supreme deity; to them it is a symbol and nothing more; there is nothing obscene in connection with its worship; the simplest and the purest materials, such as water from a well reserved for ceremonial purposes, flowers, incense and freshly cooked rice and cakes, are used in the worship of the Linga. If there be any the slightest lack of cleanliness and purity on the part of the officiating priest, it would be passed over unnoticed in a Vishnu temple; but never in a Siva temple, where absolute purity and cleanliness are rigorously demanded from the pbar{u}jbar{a}ri. Thus, whatever might have been the original setting and the import of the symbolism, at the present time they are forgotten and lost; and the worship of the<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">9</a></sup></p>
+<p>STVA. free from even the remotest associations of any kind of immorality or indecency.</p>
+<p>The great antiquity of Siva worship is established by a number of references in ancient inscriptions; some of these references are given on page 8 of the General Introduction in Volume I of this publication.</p>
+<p>Having considered at some length the history and nature of Siva worship, I now proceed to a systematic description of the various images of Siva in the subsequent chapters.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0077.jpg" alt="Page 77 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 77.</strong> Page 77 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0105.jpg" alt="Page 105 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 105.</strong> Page 105 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0106.jpg" alt="Page 106 of the scan: a picture, a plate or a page with little text." loading="lazy" width="702" height="1048">
+<figcaption><strong>Scan page 106.</strong> Page 106 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0109.jpg" alt="Page 109 of the scan: a picture, a plate or a page with little text." loading="lazy" width="695" height="975">
+<figcaption><strong>Scan page 109.</strong> Page 109 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0110.jpg" alt="Page 110 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 110.</strong> Page 110 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0111.jpg" alt="Page 111 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 111.</strong> Page 111 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0112.jpg" alt="Page 112 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 112.</strong> Page 112 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0114.jpg" alt="Page 114 of the scan: a picture, a plate or a page with little text." loading="lazy" width="695" height="1048">
+<figcaption><strong>Scan page 114.</strong> Page 114 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0117.jpg" alt="Page 117 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 117.</strong> Page 117 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0118.jpg" alt="Page 118 of the scan: a picture, a plate or a page with little text." loading="lazy" width="699" height="956">
+<figcaption><strong>Scan page 118.</strong> Page 118 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0122.jpg" alt="Page 122 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="956">
+<figcaption><strong>Scan page 122.</strong> Page 122 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 77–122 of the <a href="https://archive.org/details/cu31924071128841">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p88-1">
+<p>In the Aitareya-brahmana, Rudra is said to have drupk water (visha, which also means poison). Of the two meanings of the word visha, the latter seems to have given birth to the puranic legend of the later period. The statement made in the Brahmana is a poetic rendering of the physical phenomenon of Rudra, that is, the Sun or the fire drying up water.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Siva establishes for the first time in the ybar{a}ga of Daksha, his right to receive oblations ; this " lowest of the gods " gets up to the level of the Vēdic gods&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>"But, Śāyana, following Yāska, interprets the word sisnadeva of these two passages as referring to those who sport with the śiśna, i.e., unchaste men. Durgāchārya also gives the same meaning: he says that the name is applied to those who are always dallying carnally with prostitutes, forsaking Vēdic observances."&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>पीठेलक्ष्म भगाकृतिस्तु पुरतस्तूर्ध्वांत्रकं पिण्डिका रन्ध्रस्यापि गुणांश- भागयुगळे मूले भ्रमद्वंदुयुक्.....''</p>
+<p>Siddhantasaravali.</p>
+<p>उमाये भगरूपिण्ये लिङ्गरूपधराय च ॥</p>
+<p>Kāmikāgama. *पीठं लिङ्गममाशिवस्तयोर्थोगः प्रतिष्ठोदिता विष्युक्तः.....&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>The text of this inscription reads as follows : Khajahutiputanam l[īm]go patițhāpito Vāsēțhi-putena Nāgasirinā piyayta[dot{m}] d[bar{e}]vatbar{a}.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Bust of the image of Siva on the Gudimallam Linga.</p>
+<p>[To face page 66 ]&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>"143 Before Christ (cir.). Probable date of Sanchi gateways." Grunwedel, p. 5.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>For a third ancient linga which is also sculptured like the human phallus, see fig. 1, Pl. V. It is set up in the central shrine of the Siva Temple at Chennittalai, a village in Central Travancore. Linga and the ubar{o}ni, is absolutely* and thoroughly&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>The attention of the reader may here be drawn to a little book entitled "Primitive Symbolism as illustrated in Phallic Worship" by Hodder M. Westrop, published by Messrs. Geo. Redvay in London. In this, the author has collected information about the existence, in the past and present, of phallic worship in several countries-Greece, Egypt, Rome, Assyria, Ancient Amercia, &amp;c. Linga worship or worship of Priapus, or fascinum or Pripe-gala continued to exist, according to Boudin, till the 12th century A.D. in Germany. Slavonia and France. In France a document entitled Sacerdotal Judgments on Crimes, of the 8th century A.D. is said to contain the following: "If any one performs enchantments before the fascinum, let him do penance on bread and water during three lents."&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="lingas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. LINGAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. LINGAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
